@@ -5,73 +5,96 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Julio&#x27;s Family Restaurant | American diner in Kankakee, IL (preview)</title>
-<meta name="description" content="Julio&#x27;s Family Restaurant - American diner in Kankakee, IL. Hours, menu highlights, call and directions.">
+<meta name="description" content="Julio&#x27;s Family Restaurant - American diner in Kankakee, IL. Menu, hours, call and directions.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "Julio's Family Restaurant", "servesCuisine": "American diner", "telephone": "(815) 523-7696", "address": {"@type": "PostalAddress", "streetAddress": "2005 West Court Street", "addressLocality": "Kankakee", "addressRegion": "IL", "postalCode": "", "addressCountry": "US"}}</script>
 <style>
-:root{--a:#c2541b;--b:#7a2e0e;--ink:#1d1d1f;--mut:#5b5b66;--bg:#fbfaf7;--card:#fff}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
+:root{--a:#c2541b;--b:#7a2e0e;--ink:#1b1b1f;--mut:#5b5b66;--bg:#fbfaf7;--card:#fff;--nav:60px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav) + 8px)}
 body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
-.pv{background:#111;color:#fff;font-size:13px;padding:8px 14px;text-align:center}
+img{max-width:100%;display:block}
+.pv{background:#111;color:#fff;font-size:12.5px;padding:7px 14px;text-align:center}
 .pv b{color:#ffd166}
-header.hero{background:linear-gradient(135deg,var(--a),var(--b));color:#fff;padding:56px 20px 64px}
-.wrap{max-width:980px;margin:0 auto;padding:0 20px}
-nav{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;margin-bottom:34px;opacity:.95}
-nav a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4)}
-h1{font-size:clamp(32px,7vw,56px);line-height:1.05;margin:0 0 10px;letter-spacing:-.5px}
-.tag{font-size:clamp(17px,3.4vw,21px);max-width:640px;margin:0 0 24px;opacity:.95}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid #e8e4dc;height:var(--nav)}
+.nav .in{max-width:1100px;margin:0 auto;height:100%;padding:0 14px;display:flex;align-items:center;gap:10px}
+.nav .brand{font-weight:800;color:var(--a);text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-right:auto;font-size:16px}
+.nav a.l{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:10px 8px;white-space:nowrap}
+.nav a.call{background:var(--a);color:#fff;text-decoration:none;font-weight:700;padding:9px 14px;border-radius:999px;font-size:14px;white-space:nowrap}
+@media(max-width:560px){.nav a.l{font-size:13.5px;padding:10px 5px}.nav .brand{display:none}.nav .in{justify-content:space-between}}
+.hero{position:relative;min-height:min(78vh,640px);display:flex;align-items:flex-end;color:#fff;background:#222 center/cover no-repeat;background-image:url('../../assets/julios-hero.jpg')}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,.45) 45%,rgba(0,0,0,.82) 100%)}
+.hero .wrap{position:relative;padding-top:60px;padding-bottom:48px;width:100%}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.kicker{display:inline-block;font-size:13px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;opacity:.9;margin-bottom:10px}
+h1{font-size:clamp(36px,8vw,68px);line-height:1.02;margin:0 0 12px;letter-spacing:-.5px;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.tag{font-size:clamp(17px,3.2vw,21px);max-width:640px;margin:0 0 18px;opacity:.96}
+.badges{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.badge{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:6px 12px;border-radius:999px;font-size:14px}
 .cta{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-block;padding:14px 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px}
-.btn.p{background:#fff;color:var(--a)}.btn.s{border:2px solid #fff;color:#fff}
-.chips{margin-top:22px;display:flex;gap:8px;flex-wrap:wrap}
-.chip{background:rgba(255,255,255,.18);padding:6px 12px;border-radius:999px;font-size:14px}
-section{padding:48px 0}
-h2{font-size:28px;margin:0 0 18px}
-.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 24px;border-radius:999px;font-weight:800;text-decoration:none;font-size:17px;min-height:52px}
+.btn.p{background:#fff;color:#151515}.btn.s{border:2px solid #fff;color:#fff}.btn.o{background:var(--a);color:#fff}
+section{padding:52px 0}
+h2{font-size:clamp(26px,4.5vw,34px);margin:0 0 8px;letter-spacing:-.3px}
+.sub{color:var(--mut);margin:0 0 22px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.feat{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.fcard{background:var(--card);border-radius:18px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.07),0 10px 30px rgba(0,0,0,.06)}
+.fcard img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.fcard .tx{padding:18px 20px 20px}.fcard h3{margin:0 0 6px;font-size:20px;color:var(--a)}.fcard p{margin:0;color:#3c3c44}
+.cap{font-size:13px;color:var(--mut);margin:14px 0 0;font-style:italic}
 .card{background:var(--card);border-radius:16px;padding:20px;box-shadow:0 1px 3px rgba(0,0,0,.07),0 6px 24px rgba(0,0,0,.04)}
 .card h3{margin:0 0 10px;color:var(--a);font-size:19px}
 .item{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px dashed #e4e1da}
 .item:last-child{border-bottom:0}
 .item small{display:block;color:var(--mut)}
 .price{font-weight:700;white-space:nowrap}
-.note{color:var(--mut);font-size:14px;margin:6px 0 0}
-table{width:100%;border-collapse:collapse}td{padding:9px 4px;border-bottom:1px solid #eee}
-tr.today td{font-weight:700;color:var(--a)}
-.loc p{margin:4px 0}
-footer{background:#111;color:#cfcfd4;font-size:13px;padding:28px 0 90px}
+.note{color:var(--mut);font-size:14px;margin:14px 0 0}
+.alt{background:#f3f0e9}
+table{width:100%;border-collapse:collapse}td{padding:10px 4px;border-bottom:1px solid #eee}
+tr.today td{font-weight:800;color:var(--a)}tr.today td:first-child:after{content:" (today)";font-weight:600;font-size:13px}
+.loc p{margin:4px 0}.loc a{color:var(--a)}
+footer{background:#111;color:#cfcfd4;font-size:13px;padding:28px 0 96px}
 footer a{color:#fff}
-.bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;padding:10px;background:rgba(255,255,255,.96);box-shadow:0 -2px 12px rgba(0,0,0,.12)}
-.bar a{flex:1;text-align:center;padding:13px;border-radius:12px;font-weight:700;text-decoration:none;background:var(--a);color:#fff}
-.bar a.alt{background:#eee;color:var(--ink)}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;gap:8px;padding:10px 10px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);box-shadow:0 -2px 14px rgba(0,0,0,.14)}
+.bar a{flex:1;text-align:center;padding:14px 6px;border-radius:12px;font-weight:800;text-decoration:none;background:#eee;color:var(--ink);font-size:15px}
+.bar a.main{background:var(--a);color:#fff}
 @media(min-width:800px){.bar{display:none}footer{padding-bottom:28px}}
 </style>
 </head>
 <body>
-<div class="pv"><b>Preview mockup</b> made by OUVIA for Julio&#x27;s Family Restaurant, unsolicited. This is not Julio&#x27;s Family Restaurant's official website. Info comes from public listings as of Dec 17, 2026 and is for the owner to review.</div>
-<header class="hero"><div class="wrap">
-<nav><a href="#menu">Menu</a><a href="#hours">Hours</a><a href="#visit">Visit</a></nav>
+<div class="pv"><b>Unofficial Preview Mockup</b> made by OUVIA for Julio&#x27;s Family Restaurant, unsolicited. Not Julio&#x27;s Family Restaurant's official website. Info from public listings as of Dec 17, 2026, for the owner to review.</div>
+<nav class="nav" aria-label="Quick navigation"><div class="in">
+<a class="brand" href="#top">Julio&#x27;s Family Restaurant</a>
+<a class="l" href="#menu">Menu</a><a class="l" href="#hours">Hours</a><a class="l" href="#location">Location</a><a class="l" href="../../">All Previews</a>
+<a class="call" href="tel:+18155237696">Call</a>
+</div></nav>
+<header class="hero" id="top"><div class="wrap">
+<span class="kicker">American diner &middot; Kankakee, IL</span>
 <h1>Julio&#x27;s Family Restaurant</h1>
 <p class="tag">A friendly corner diner on West Court Street. Skillets, biscuits and gravy, pancakes and lunch plates.</p>
-<div class="cta"><a class="btn p" href="tel:+18155237696">Call (815) 523-7696</a><a class="btn s" href="https://www.openstreetmap.org/search?query=2005+West+Court+Street%2C+Kankakee%2C+IL" target="_blank" rel="noopener">Directions</a></div>
-<div class="chips"><span class="chip">American diner</span><span class="chip">Kankakee, IL</span><span class="chip">Breakfast &amp; lunch</span><span class="chip">Family owned</span></div>
+<div class="badges"><span class="badge">&#128338; Mon 7 AM - 2 PM &middot; Tue Closed &middot; Wed-Sun 7 AM - 2 PM</span><span class="badge">Breakfast &amp; lunch</span><span class="badge">Family owned</span></div>
+<div class="cta"><a class="btn p" href="tel:+18155237696">Call Now &middot; (815) 523-7696</a><a class="btn s" href="https://www.openstreetmap.org/search?query=2005+West+Court+Street%2C+Kankakee%2C+IL" target="_blank" rel="noopener">Directions</a></div>
 </div></header>
-<main class="wrap">
-<section id="about"><h2>About</h2><p>Julio&#x27;s is a family diner on West Court Street in Kankakee, run by owner and cook Julio. Breakfast and lunch, seven to two, every day but Tuesday. Guests on public listings single out the breakfast skillets and the stuffed biscuits and gravy.</p></section>
-<section id="menu"><h2>Menu highlights</h2><div class="grid"><div class="card"><h3>Breakfast skillets</h3><div class="item"><span>Meat Lovers Skillet</span></div><div class="item"><span>New Mexico Skillet</span></div></div><div class="card"><h3>Griddle &amp; classics</h3><div class="item"><span>Stuffed Biscuits and Gravy</span></div><div class="item"><span>Pancakes</span></div><div class="item"><span>French Toast</span></div><div class="item"><span>Omelettes</span></div></div><div class="card"><h3>Lunch</h3><div class="item"><span>Fried Chicken Salad</span></div><div class="item"><span>Sandwiches</span></div></div></div><p class="note">Dishes guests mention most on public listings. Prices and the full menu get added once the owner signs off.</p></section>
-<section id="hours"><h2>Hours</h2><div class="card"><table><tr data-day="Monday"><td>Monday</td><td style="text-align:right">7 AM - 2 PM</td></tr><tr data-day="Tuesday"><td>Tuesday</td><td style="text-align:right">Closed</td></tr><tr data-day="Wednesday"><td>Wednesday</td><td style="text-align:right">7 AM - 2 PM</td></tr><tr data-day="Thursday"><td>Thursday</td><td style="text-align:right">7 AM - 2 PM</td></tr><tr data-day="Friday"><td>Friday</td><td style="text-align:right">7 AM - 2 PM</td></tr><tr data-day="Saturday"><td>Saturday</td><td style="text-align:right">7 AM - 2 PM</td></tr><tr data-day="Sunday"><td>Sunday</td><td style="text-align:right">7 AM - 2 PM</td></tr></table></div></section>
-<section id="visit" class="loc"><h2>Visit</h2><div class="card">
+<main>
+<section id="featured"><div class="wrap"><h2>Featured dishes</h2><p class="sub">Highlights from Julio&#x27;s Family Restaurant's menu.</p>
+<div class="feat"><article class="fcard"><img src="../../assets/julios-skillet.jpg" alt="Breakfast Skillets (sample photo)" width="1000" height="667" loading="lazy" decoding="async"><div class="tx"><h3>Breakfast Skillets</h3><p>Meat Lovers and New Mexico skillets are among the dishes guests mention most.</p></div></article><article class="fcard"><img src="../../assets/julios-biscuits.jpg" alt="Stuffed Biscuits and Gravy (sample photo)" width="1000" height="667" loading="lazy" decoding="async"><div class="tx"><h3>Stuffed Biscuits and Gravy</h3><p>A guest favorite on public listings, served with breakfast and lunch.</p></div></article></div>
+<p class="cap">Sample food photography &mdash; swapped for your real photos at launch.</p></div></section>
+<section id="about"><div class="wrap"><h2>About</h2><p>Julio&#x27;s is a family diner on West Court Street in Kankakee, run by owner and cook Julio. Breakfast and lunch, seven to two, every day but Tuesday. Guests on public listings single out the breakfast skillets and the stuffed biscuits and gravy.</p></div></section>
+<section id="menu" class="alt"><div class="wrap"><h2>Menu highlights</h2><div class="grid"><div class="card"><h3>Breakfast skillets</h3><div class="item"><span>Meat Lovers Skillet</span></div><div class="item"><span>New Mexico Skillet</span></div></div><div class="card"><h3>Griddle &amp; classics</h3><div class="item"><span>Stuffed Biscuits and Gravy</span></div><div class="item"><span>Pancakes</span></div><div class="item"><span>French Toast</span></div><div class="item"><span>Omelettes</span></div></div><div class="card"><h3>Lunch</h3><div class="item"><span>Fried Chicken Salad</span></div><div class="item"><span>Sandwiches</span></div></div></div><p class="note">Dishes guests mention most on public listings. Prices and the full menu get added once the owner signs off.</p></div></section>
+<section id="hours"><div class="wrap"><h2>Hours</h2><div class="card"><table><tr data-day="Monday"><td>Monday</td><td style="text-align:right">7 AM - 2 PM</td></tr><tr data-day="Tuesday"><td>Tuesday</td><td style="text-align:right">Closed</td></tr><tr data-day="Wednesday"><td>Wednesday</td><td style="text-align:right">7 AM - 2 PM</td></tr><tr data-day="Thursday"><td>Thursday</td><td style="text-align:right">7 AM - 2 PM</td></tr><tr data-day="Friday"><td>Friday</td><td style="text-align:right">7 AM - 2 PM</td></tr><tr data-day="Saturday"><td>Saturday</td><td style="text-align:right">7 AM - 2 PM</td></tr><tr data-day="Sunday"><td>Sunday</td><td style="text-align:right">7 AM - 2 PM</td></tr></table></div></div></section>
+<section id="location" class="alt loc"><div class="wrap"><h2>Location</h2><div class="card">
 <p><strong>2005 West Court Street</strong></p><p>Kankakee, IL </p>
 <p><a href="tel:+18155237696">(815) 523-7696</a></p><p><a href="https://www.facebook.com/people/Julios-family-restaurant/100063858751488/" target="_blank" rel="noopener">Facebook page</a></p>
-<p style="margin-top:14px"><a class="btn p" style="background:var(--a);color:#fff" href="https://www.openstreetmap.org/search?query=2005+West+Court+Street%2C+Kankakee%2C+IL" target="_blank" rel="noopener">Open in maps</a></p>
-</div></section>
+<p style="margin-top:14px"><a class="btn o" href="https://www.openstreetmap.org/search?query=2005+West+Court+Street%2C+Kankakee%2C+IL" target="_blank" rel="noopener">Open in maps</a></p>
+</div></div></section>
 </main>
 <footer><div class="wrap">
 <p>Preview built by OUVIA. Sources checked Dec 17, 2026: <a href="https://www.restaurantji.com/il/kankakee/julio-s-family-restaurant-/" rel="nofollow noopener" target="_blank">restaurantji.com</a> &middot; <a href="https://www.facebook.com/people/Julios-family-restaurant/100063858751488/" rel="nofollow noopener" target="_blank">facebook.com</a></p>
-<p>All names and menu details belong to Julio&#x27;s Family Restaurant. No reviews, photos or logos were used. Nothing here is live until the owner approves it.</p>
+<p>All names and menu details belong to Julio&#x27;s Family Restaurant. Photos are samples, not the restaurant's own. No reviews or logos were used. Nothing here is live until the owner approves it. <a href="../../">See all previews</a></p>
 </div></footer>
-<div class="bar"><a href="tel:+18155237696">Call</a><a class="alt" href="https://www.openstreetmap.org/search?query=2005+West+Court+Street%2C+Kankakee%2C+IL" target="_blank" rel="noopener">Directions</a></div>
+<div class="bar" aria-label="Quick actions"><a class="main" href="tel:+18155237696">Call</a><a href="https://www.openstreetmap.org/search?query=2005+West+Court+Street%2C+Kankakee%2C+IL" target="_blank" rel="noopener">Directions</a><a href="#menu">Menu</a></div>
 <script>
 (function(){var d=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"][new Date().getDay()];
-var r=document.querySelectorAll("tr[data-day]");for(var i=0;i<r.length;i++){if(r[i].getAttribute("data-day").indexOf(d)>-1){r[i].className="today";}}})();
+var r=document.querySelectorAll("tr[data-day]");for(var i=0;i<r.length;i++){if(r[i].getAttribute("data-day")===d){r[i].className="today";}}})();
 </script>
 </body>
 </html>
