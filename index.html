@@ -1,111 +1,367 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OUVIA Websites | See your restaurant's new site before you pay</title>
-<meta name="description" content="We build your restaurant a fast, mobile-first website first. You look at it. You only pay if you want it.">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>OUVIA Studio — Websites for Independent Restaurants</title>
+<meta name="description" content="We build your restaurant's new mobile-first website before you pay a cent. Real photos, real menu, zero risk.">
 <style>
-:root{--a:#1f4d3a;--b:#e8a33d;--ink:#18181b;--mut:#5d5d68;--bg:#faf8f3;--nav:62px}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav) + 10px)}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: italic;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(assets/fonts/playfair-0.woff2) format('woff2'); 
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(assets/fonts/playfair-1.woff2) format('woff2'); 
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(assets/fonts/playfair-2.woff2) format('woff2'); 
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(assets/fonts/playfair-3.woff2) format('woff2'); 
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(assets/fonts/jakarta-0.woff2) format('woff2'); 
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(assets/fonts/jakarta-1.woff2) format('woff2'); 
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(assets/fonts/jakarta-2.woff2) format('woff2'); 
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(assets/fonts/jakarta-3.woff2) format('woff2'); 
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+:root{
+  --dark:#12100E;--dark-2:#1C1916;--cream:#FAF7F2;--cream-2:#F1EBE1;
+  --gold:#C89B54;--gold-soft:rgba(200,155,84,.15);--ink:#191614;--muted:#665E57;
+  --line:rgba(25,22,20,.10);--line-dark:rgba(255,255,255,.12);
+  --serif:'Playfair Display',Georgia,'Iowan Old Style',serif;
+  --sans:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  --nav-h:62px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 12px)}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid #e6e2d8;height:var(--nav)}
-.nav .in{max-width:1080px;margin:0 auto;height:100%;padding:0 14px;display:flex;align-items:center;gap:4px}
-.logo{font-weight:800;letter-spacing:2px;color:var(--a);text-decoration:none;margin-right:auto;font-size:18px}
-.nav a.l{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:10px 10px;white-space:nowrap;border-radius:8px}
-.nav a.l:hover{background:#f0ede5}
-@media(max-width:560px){.nav a.l{font-size:13px;padding:10px 6px}.logo{font-size:16px}}
-@media(max-width:430px){.logo{display:none}.nav .in{justify-content:space-between;padding:0 8px}.nav a.l{font-size:13px;padding:10px 4px}}
-@media(max-width:340px){.nav a.l{font-size:12px;padding:10px 3px}}
-.hero{position:relative;color:#fff;background:#222 url('assets/hero-offer.jpg') center/cover no-repeat;min-height:min(82vh,680px);display:flex;align-items:center}
-.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,25,18,.86) 0%,rgba(10,25,18,.62) 55%,rgba(10,25,18,.3) 100%)}
-.hero .wrap{position:relative;padding-top:56px;padding-bottom:56px;width:100%}
-.kicker{display:inline-block;font-size:13px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;opacity:.9;margin-bottom:12px}
-h1{font-size:clamp(34px,6.8vw,62px);line-height:1.04;margin:0 0 16px;max-width:780px;letter-spacing:-.5px}
-.lead{font-size:clamp(17px,3vw,21px);max-width:640px;opacity:.96;margin:0 0 26px}
-.cta{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--b);color:#1a1a1a;padding:15px 26px;border-radius:999px;font-weight:800;text-decoration:none;font-size:17px;min-height:52px}
-.btn.ghost{background:transparent;color:#fff;border:2px solid #fff}
-.btn.dark{background:var(--a);color:#fff}
-section{padding:60px 0}h2{font-size:clamp(26px,4.5vw,34px);margin:0 0 8px;letter-spacing:-.3px}
-.sub{color:var(--mut);margin:0 0 24px}
-.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
-.card{background:#fff;border-radius:16px;padding:22px;box-shadow:0 1px 3px rgba(0,0,0,.06),0 8px 26px rgba(0,0,0,.04)}
-.n{display:inline-block;width:34px;height:34px;border-radius:50%;background:var(--a);color:#fff;text-align:center;line-height:34px;font-weight:800;margin-bottom:8px}
-ul{padding-left:20px;margin:8px 0}li{margin:4px 0}
-.previews{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
-.pc{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.07),0 12px 32px rgba(0,0,0,.07);display:flex;flex-direction:column}
-.pc .thumb{position:relative;display:block}
-.pc .thumb img{width:100%;aspect-ratio:3/2;object-fit:cover}
-.pc .thumb .tag{position:absolute;left:12px;top:12px;background:rgba(0,0,0,.7);color:#fff;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px}
-.pc .tx{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
-.pc h3{margin:0 0 2px;font-size:20px}.pc .city{color:var(--mut);font-size:14px;margin:0 0 8px}.pc p.d{margin:0 0 16px;flex:1}
-.pc .btn{width:100%;font-size:16px}
-.cap{font-size:13px;color:var(--mut);margin:16px 0 0;font-style:italic}
-.alt{background:#f2efe7}
-.price{font-size:38px;font-weight:800;color:var(--a)}.price small{font-size:16px;color:var(--mut);font-weight:600}
-.hl{border:2px solid var(--a)}
-details{background:#fff;border-radius:12px;padding:14px 18px;margin:10px 0}summary{font-weight:700;cursor:pointer}
-.contact{background:var(--a);color:#fff;border-radius:20px;padding:32px 26px}.contact .btn{margin-top:8px}
-footer{background:#111;color:#bbb;padding:30px 0 90px;font-size:14px}footer a{color:#fff}
-.mbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;gap:8px;padding:10px 10px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);box-shadow:0 -2px 14px rgba(0,0,0,.14)}
-.mbar a{flex:1;text-align:center;padding:14px 6px;border-radius:12px;font-weight:800;text-decoration:none;background:#eee;color:var(--ink)}
-.mbar a.main{background:var(--b)}
-@media(min-width:800px){.mbar{display:none}footer{padding-bottom:30px}}
-</style></head>
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+
+/* Sticky dark studio nav */
+.nav{position:sticky;top:0;z-index:50;height:var(--nav-h);background:rgba(18,16,14,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line-dark)}
+.nav-in{max-width:1140px;margin:0 auto;height:100%;padding:0 20px;display:flex;align-items:center;gap:14px}
+.logo{font-family:var(--serif);font-weight:700;font-size:19px;letter-spacing:.08em;color:#fff;text-decoration:none;margin-right:auto;white-space:nowrap}
+.logo span{color:var(--gold);font-weight:500;font-family:var(--sans);font-size:11px;letter-spacing:.18em;text-transform:uppercase;margin-left:8px;vertical-align:2px}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{color:rgba(255,255,255,.80);text-decoration:none;font-size:14px;font-weight:600;padding:8px 11px;border-radius:999px;white-space:nowrap}
+.nav-links a:hover{color:#fff;background:rgba(255,255,255,.08)}
+.nav-cta{background:var(--gold);color:#14110E;text-decoration:none;font-weight:700;font-size:13.5px;padding:9px 16px;border-radius:999px;white-space:nowrap}
+@media(max-width:680px){
+  .nav-in{padding:0 14px;gap:8px}
+  .logo span{display:none}
+  .nav-links a{font-size:13px;padding:7px 7px}
+  .nav-links a.hide-sm{display:none}
+  .nav-cta{padding:8px 13px;font-size:13px}
+}
+@media(max-width:520px){
+  .nav-cta{display:none}
+  .nav-links a{font-size:13.5px;padding:8px 8px}
+}
+@media(max-width:360px){
+  .logo{font-size:16px}
+}
+
+/* Studio Hero */
+.hero{background:radial-gradient(circle at 80% 15%,rgba(200,155,84,.18),transparent 48%),var(--dark);color:#fff;padding:64px 0 72px;border-bottom:1px solid var(--line-dark)}
+.hero-grid{display:grid;gap:36px;grid-template-columns:1.15fr .85fr;align-items:center}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:28px}.hero{padding:44px 0 54px}}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:11.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+.kicker:before{content:"";width:24px;height:1px;background:var(--gold)}
+h1{font-family:var(--serif);font-weight:700;font-size:clamp(36px,6.2vw,62px);line-height:1.05;letter-spacing:-.02em;margin:0 0 18px}
+.lead{font-size:clamp(16px,2.5vw,19px);color:rgba(255,255,255,.80);max-width:560px;margin:0 0 28px;line-height:1.6}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:13px 24px;border-radius:999px;font-weight:700;font-size:15.5px;text-decoration:none;transition:transform .15s}
+.btn:active{transform:scale(.98)}
+.btn-gold{background:var(--gold);color:#14110E}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.35);color:#fff;background:rgba(255,255,255,.04)}
+.btn-dark{background:var(--dark);color:#fff}
+
+/* Hero real-photo collage */
+.collage{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.collage a{position:relative;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.14);display:block;aspect-ratio:4/3}
+.collage a.tall{grid-column:span 2;aspect-ratio:16/9}
+.collage img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.collage a:hover img{transform:scale(1.04)}
+.collage span{position:absolute;left:10px;bottom:10px;background:rgba(18,16,14,.82);backdrop-filter:blur(6px);color:#fff;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px}
+
+/* Sections */
+section{padding:72px 0}
+section.alt{background:var(--cream-2)}
+@media(max-width:600px){section{padding:52px 0}}
+.eyebrow{display:block;font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#9A6E2A;margin-bottom:8px}
+h2{font-family:var(--serif);font-weight:700;font-size:clamp(28px,4.8vw,42px);line-height:1.1;letter-spacing:-.015em;margin:0 0 10px}
+.sub{color:var(--muted);max-width:600px;margin:0 0 30px;font-size:16px}
+
+/* Live Preview Showcase Cards */
+.previews{display:grid;gap:22px;grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){.previews{grid-template-columns:1fr}}
+.pc{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 12px 32px rgba(25,22,20,.05);transition:transform .2s}
+.pc:hover{transform:translateY(-3px)}
+.pc-thumb{position:relative;display:block;aspect-ratio:16/10;overflow:hidden;background:var(--dark)}
+.pc-thumb img{width:100%;height:100%;object-fit:cover}
+.pc-tag{position:absolute;left:12px;top:12px;background:rgba(18,16,14,.82);backdrop-filter:blur(6px);color:#F3D19C;font-size:11.5px;font-weight:700;padding:5px 11px;border-radius:999px}
+.pc-body{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
+.pc-body h3{font-family:var(--serif);font-size:23px;margin:0 0 4px}
+.pc-city{font-size:13.5px;color:var(--muted);margin:0 0 10px;font-weight:500}
+.pc-desc{margin:0 0 18px;font-size:14.5px;color:#3E3934;flex:1}
+.pc-body .btn{width:100%;min-height:46px;font-size:14.5px}
+.note{font-size:13px;color:var(--muted);margin:18px 0 0}
+
+/* 3-col cards */
+.grid3{display:grid;gap:20px;grid-template-columns:repeat(3,1fr)}
+@media(max-width:820px){.grid3{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px 24px}
+.card h3{font-family:var(--serif);font-size:22px;margin:0 0 8px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.step-n{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:999px;background:var(--dark);color:var(--gold);font-family:var(--serif);font-weight:700;font-size:17px;margin-bottom:14px}
+
+/* Pricing */
+.price-one{display:grid;gap:22px;grid-template-columns:1.05fr .95fr;align-items:stretch}
+.own-grid{display:grid;gap:14px;align-content:start}
+.own-grid .btn{justify-self:start}
+@media(max-width:820px){.price-one{grid-template-columns:1fr}}
+.pcard{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px 26px;display:flex;flex-direction:column}
+.pcard.feat{background:var(--dark);color:#fff;border-color:var(--gold)}
+.pcard h3{font-family:var(--serif);font-size:24px;margin:0 0 8px}
+.price{font-family:var(--serif);font-size:44px;font-weight:700;line-height:1.1;margin:6px 0 16px;color:var(--ink)}
+.pcard.feat .price{color:var(--gold)}
+.price small{font-family:var(--sans);font-size:15px;font-weight:500;color:var(--muted)}
+.pcard.feat .price small{color:rgba(255,255,255,.68)}
+.pcard ul{list-style:none;padding:0;margin:0;display:grid;gap:10px;font-size:14.5px}
+.pcard li{padding-left:20px;position:relative;color:var(--muted)}
+.pcard.feat li{color:rgba(255,255,255,.86)}
+.pcard li:before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:700}
+
+/* FAQ */
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:10px 0}
+summary{font-weight:700;cursor:pointer;font-size:15.5px}
+details p{margin:10px 0 0;color:var(--muted);font-size:14.5px}
+
+/* Contact band */
+.cta-band{background:var(--dark);color:#fff;border-radius:24px;padding:40px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.cta-band h2{color:#fff;margin-bottom:8px}
+.cta-band p{color:rgba(255,255,255,.78);margin:0;max-width:520px}
+@media(max-width:600px){.cta-band{padding:30px 22px}}
+
+footer{background:var(--dark);color:rgba(255,255,255,.65);padding:32px 0 104px;font-size:13.5px;border-top:1px solid var(--line-dark)}
+footer p{margin:6px 0}
+
+/* Floating mobile pill bar */
+.mbar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;display:flex;gap:6px;padding:6px;border-radius:999px;background:rgba(18,16,14,.92);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 12px 32px rgba(0,0,0,.32);border:1px solid rgba(255,255,255,.14)}
+.mbar a{flex:1;text-align:center;padding:12px 10px;border-radius:999px;font-size:14px;font-weight:700;text-decoration:none;color:#fff}
+.mbar a.primary{background:var(--gold);color:#14110E}
+@media(min-width:820px){.mbar{display:none}footer{padding-bottom:32px}}
+</style>
+</head>
 <body>
-<nav class="nav" aria-label="Main"><div class="in">
-<a class="logo" href="#top">OUVIA</a>
-<a class="l" href="#previews">Live Previews</a><a class="l" href="#pricing">Pricing</a><a class="l" href="#how">How It Works</a><a class="l" href="#contact">Contact</a>
-</div></nav>
-<header class="hero" id="top"><div class="wrap">
-<span class="kicker">Websites for independent restaurants</span>
-<h1>See your restaurant's new website before you pay a cent.</h1>
-<p class="lead">We build a fast, phone-first site from your real menu, hours and story. You look at it. If you like it, it goes live this week. If you don't, you owe nothing and we take it down.</p>
-<div class="cta"><a class="btn" href="#previews">See Live Previews</a><a class="btn ghost" href="mailto:r7bhfq3f@mail.grokbot.com?subject=Free%20website%20preview">Email to Get Started</a></div>
-</div></header>
+<nav class="nav" aria-label="Main">
+  <div class="nav-in">
+    <a class="logo" href="#top">OUVIA<span>Hospitality Web</span></a>
+    <div class="nav-links">
+      <a href="#previews">Previews</a>
+      <a class="hide-sm" href="#process">Process</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a class="nav-cta" href="mailto:r7bhfq3f@mail.grokbot.com?subject=Free%20website%20preview">Free Preview</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="kicker">Boutique Websites &middot; Illinois Independent Restaurants</span>
+        <h1>See your restaurant's new site before you pay a cent.</h1>
+        <p class="lead">We build a fast, phone-first website using your real photos, hours and menu. You review it on your own phone. Pay only if you want it live; otherwise we take it down.</p>
+        <div class="cta">
+          <a class="btn btn-gold" href="#previews">Explore Live Previews &darr;</a>
+          <a class="btn btn-ghost" href="demos/julios-family-restaurant-kankakee/edit.html">Try the 30-second Owner Editor</a>
+        </div>
+      </div>
+      <div class="collage">
+        <a class="tall" href="demos/the-old-dairy-macomb/"><img src="assets/olddairy-patio.jpg" alt="The Old Dairy outdoor patio in Macomb, IL" width="1400" height="934"><span>The Old Dairy &middot; Macomb</span></a>
+        <a href="demos/julios-family-restaurant-kankakee/"><img src="assets/julios-interior.jpg" alt="Julio's Family Restaurant dining room in Kankakee, IL" width="1400" height="875"><span>Julio's &middot; Kankakee</span></a>
+        <a href="demos/richards-family-restaurant-springfield/"><img src="assets/richards-exterior.jpg" alt="Richard's Family Restaurant in Springfield, IL" width="1400" height="933"><span>Richard's &middot; Springfield</span></a>
+      </div>
+    </div>
+  </div>
+</header>
+
 <main>
-<section id="previews"><div class="wrap"><h2>Live Restaurant Previews</h2><p class="sub">Real Illinois restaurants, rebuilt as free previews. Tap one to open it on your phone.</p>
-<div class="previews">
-<article class="pc"><a class="thumb" href="demos/julios-family-restaurant-kankakee/"><img src="assets/julios-hero.jpg" alt="Julio's Family Restaurant preview" width="1248" height="832" loading="lazy" decoding="async"><span class="tag">No website today</span></a>
-<div class="tx"><h3>Julio's Family Restaurant</h3><p class="city">Kankakee, IL &middot; American diner</p><p class="d">Breakfast skillets, biscuits and gravy, tap-to-call and hours, one tap away.</p><a class="btn dark" href="demos/julios-family-restaurant-kankakee/">Open Live Preview &rarr;</a></div></article>
-<article class="pc"><a class="thumb" href="demos/richards-family-restaurant-springfield/"><img src="assets/richards-hero.jpg" alt="Richard's Family Restaurant preview" width="1248" height="832" loading="lazy" decoding="async"><span class="tag">Only an ordering page</span></a>
-<div class="tx"><h3>Richard's Family Restaurant</h3><p class="city">Springfield, IL &middot; American &amp; Mexican diner</p><p class="d">Horseshoes, chicken and waffles, street tacos, plus an Order Online button.</p><a class="btn dark" href="demos/richards-family-restaurant-springfield/">Open Live Preview &rarr;</a></div></article>
-<article class="pc"><a class="thumb" href="demos/the-old-dairy-macomb/"><img src="assets/olddairy-hero.jpg" alt="The Old Dairy preview" width="1248" height="832" loading="lazy" decoding="async"><span class="tag">Outdated, not mobile</span></a>
-<div class="tx"><h3>The Old Dairy</h3><p class="city">Macomb, IL &middot; Cafe, breakfast &amp; lunch</p><p class="d">All-day breakfast, panini, homemade soups and pies, with the menu as real text.</p><a class="btn dark" href="demos/the-old-dairy-macomb/">Open Live Preview &rarr;</a></div></article>
-</div>
-<p class="cap">Previews are unofficial mockups made from public info. Photos are samples, swapped for each restaurant's real photos at launch.</p>
-</div></section>
-<section class="alt"><div class="wrap"><h2>Why it matters</h2><p class="sub">&nbsp;</p><div class="grid">
-<div class="card"><h3>Guests look you up on their phones</h3><p>A site that doesn't fit a phone, shows "Not secure" or has a scanned PDF menu loses the hungry person standing outside deciding where to eat.</p></div>
-<div class="card"><h3>Facebook isn't a website</h3><p>A page you own, on your own domain, with your hours and menu in text that search engines can read.</p></div>
-<div class="card"><h3>Run by a restaurant person</h3><p>We manage front-of-house ourselves. We build what a busy owner actually needs: call, directions, menu, hours. Done.</p></div>
-</div></div></section>
-<section id="how"><div class="wrap"><h2>How it works</h2><p class="sub">&nbsp;</p><div class="grid">
-<div class="card"><span class="n">1</span><h3>We build first</h3><p>Using your public info, we make a working preview of your new site. Free.</p></div>
-<div class="card"><span class="n">2</span><h3>You review</h3><p>Open the link on your phone. Tell us what to change: photos, prices, wording.</p></div>
-<div class="card"><span class="n">3</span><h3>Go live or walk away</h3><p>Pay only if you want it. We connect your domain and launch, usually within 5 days.</p></div>
-</div></div></section>
-<section class="alt"><div class="wrap"><h2>What you get</h2><div class="card"><ul>
-<li>Mobile-first design that loads fast on bad signal</li><li>Tap-to-call, directions and online ordering buttons</li>
-<li>Your menu as real text (not a PDF), easy to update</li><li>Hours with "today" highlighted</li>
-<li>Search-friendly setup (restaurant schema, titles, descriptions)</li><li>Secure HTTPS hosting</li><li>Your photos, or none. We never pass off sample food photos as yours</li>
-</ul></div></div></section>
-<section id="pricing"><div class="wrap"><h2>Pricing</h2><p class="sub">&nbsp;</p><div class="grid">
-<div class="card hl"><h3>Launch</h3><div class="price">$750 <small>one time</small></div><ul><li>Full site, built and launched</li><li>Domain connected</li><li>2 rounds of changes</li></ul></div>
-<div class="card"><h3>Care plan</h3><div class="price">$149 <small>/ month</small></div><ul><li>Hosting and HTTPS included</li><li>Menu, hours and specials updates within 48 hours</li><li>Holiday hours and seasonal menus</li></ul></div>
-<div class="card"><h3>No money down</h3><div class="price">$249 <small>/ month</small></div><ul><li>Launch and care plan together</li><li>No upfront fee</li><li>6-month minimum, then month to month</li></ul></div>
-</div></div></section>
-<section class="alt"><div class="wrap"><h2>Straight answers</h2>
-<details><summary>Is the preview really free?</summary><p>Yes. If you don't want it, you pay nothing and the preview comes down.</p></details>
-<details><summary>Do I need a domain already?</summary><p>No. We can use your existing one or help you register one in your name. You own it.</p></details>
-<details><summary>Can I cancel the monthly plan?</summary><p>Care plan: any time. No-money-down plan: after the 6-month minimum.</p></details>
-<details><summary>Do you have client reviews?</summary><p>We're new and won't fake them. That's why we build first: you judge the work itself.</p></details>
-</div></section>
-<section id="contact"><div class="wrap"><div class="contact"><h2>Get your free preview</h2>
-<p>Send your restaurant name and city. We'll reply with a preview link, usually within 48 hours.</p>
-<p><a class="btn" href="mailto:r7bhfq3f@mail.grokbot.com?subject=Free%20website%20preview">Email r7bhfq3f@mail.grokbot.com</a></p>
-</div></div></section>
+  <section id="previews">
+    <div class="wrap">
+      <span class="eyebrow">Live Work</span>
+      <h2>Three Illinois Restaurant Previews</h2>
+      <p class="sub">Each preview was built from publicly posted photos, real hours and real menu items. Tap any card to test the mobile experience.</p>
+      <div class="previews">
+        <article class="pc">
+          <a class="pc-thumb" href="demos/julios-family-restaurant-kankakee/"><img src="assets/julios-interior.jpg" alt="Julio's Family Restaurant in Kankakee, IL" width="1400" height="875"><span class="pc-tag">No website today</span></a>
+          <div class="pc-body">
+            <h3>Julio's Family Restaurant</h3>
+            <p class="pc-city">Kankakee, IL &middot; American diner</p>
+            <p class="pc-desc">Warm hearth palette, real interior and dish gallery, one-tap call and directions.</p>
+            <a class="btn btn-dark" href="demos/julios-family-restaurant-kankakee/">Open Live Preview &rarr;</a>
+          </div>
+        </article>
+        <article class="pc">
+          <a class="pc-thumb" href="demos/richards-family-restaurant-springfield/"><img src="assets/richards-exterior.jpg" alt="Richard's Family Restaurant in Springfield, IL" width="1400" height="933"><span class="pc-tag">Ordering page only</span></a>
+          <div class="pc-body">
+            <h3>Richard's Family Restaurant</h3>
+            <p class="pc-city">Springfield, IL &middot; American &amp; Mexican diner</p>
+            <p class="pc-desc">Real exterior hero, verified menu prices, hours highlight and direct Order Online button.</p>
+            <a class="btn btn-dark" href="demos/richards-family-restaurant-springfield/">Open Live Preview &rarr;</a>
+          </div>
+        </article>
+        <article class="pc">
+          <a class="pc-thumb" href="demos/the-old-dairy-macomb/"><img src="assets/olddairy-patio.jpg" alt="The Old Dairy in Macomb, IL" width="1400" height="934"><span class="pc-tag">Outdated, non-mobile</span></a>
+          <div class="pc-body">
+            <h3>The Old Dairy</h3>
+            <p class="pc-city">Macomb, IL &middot; Cafe, breakfast &amp; lunch</p>
+            <p class="pc-desc">Heritage green palette, real patio &amp; food gallery, and searchable menu text instead of a scanned PDF.</p>
+            <a class="btn btn-dark" href="demos/the-old-dairy-macomb/">Open Live Preview &rarr;</a>
+          </div>
+        </article>
+      </div>
+      <p class="note">All previews are unofficial mockups built for each owner's private review, unpublished and not indexed by search engines.</p>
+    </div>
+  </section>
+
+  <section id="process" class="alt">
+    <div class="wrap">
+      <span class="eyebrow">How It Works</span>
+      <h2>Zero Upfront Risk</h2>
+      <p class="sub">Built by someone who runs front-of-house shifts and knows what hungry guests look for on their phone.</p>
+      <div class="grid3">
+        <div class="card"><span class="step-n">1</span><h3>We build first</h3><p>Using your real public photos, hours and menu, we build a working preview site for free.</p></div>
+        <div class="card"><span class="step-n">2</span><h3>You review on your phone</h3><p>Tap through it like a guest. Send any changes to photos, prices, specials or wording.</p></div>
+        <div class="card"><span class="step-n">3</span><h3>Launch or walk away</h3><p>Pay only if you want it live. We connect your domain and launch, usually within 5 days.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="wrap">
+      <span class="eyebrow">One-Time Price</span>
+      <h2>Pay once. Own it forever.</h2>
+      <p class="sub">No plans to manage, no recurring bill. One payment and the site is yours.</p>
+      <div class="price-one">
+        <div class="pcard feat">
+          <h3>One-Time Build</h3>
+          <div class="price">$750 <small>one-time &middot; $0 hosting</small></div>
+          <ul>
+            <li><strong>You own 100% of the site forever</strong>, every file included</li>
+            <li><strong>$0 hosting</strong> on free static hosting (GitHub Pages, Cloudflare Pages or Netlify) with automatic HTTPS</li>
+            <li>Runs itself: no server, database or plugins to maintain or update</li>
+            <li>Built-in Owner Editor: change hours, specials, menu, prices and photo captions with no code</li>
+            <li>Your own domain connected, real text menu, your real photos</li>
+            <li>2 rounds of revisions before handoff, plus the 5-Minute Setup &amp; Ownership Guide</li>
+          </ul>
+          <a class="btn btn-gold" href="mailto:r7bhfq3f@mail.grokbot.com?subject=One-time%20website%20%24750" style="margin-top:22px">Get started for $750</a>
+        </div>
+        <div class="own-grid">
+          <div class="card"><h3>Runs itself</h3><p>Plain files on free hosting. Nothing to patch, renew plugins for, or pay for on a recurring basis.</p></div>
+          <div class="card"><h3>Easy to change</h3><p>Whoever takes ownership opens the Owner Editor, edits, and publishes. No code, no developer needed.</p></div>
+          <div class="card"><h3>Yours to keep</h3><p>Your site, your domain, your content. Move it to any host whenever you want.</p></div>
+          <a class="btn btn-dark" href="demos/julios-family-restaurant-kankakee/edit.html">Try the 30-second Owner Editor &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <span class="eyebrow">Straight Answers</span>
+      <h2>Common Questions</h2>
+      <details><summary>Is the preview really free?</summary><p>Yes. If you don't want it, you owe nothing and we take the preview down.</p></details>
+      <details><summary>Are there recurring fees?</summary><p>No. It's $750 one time. Hosting on free static hosting costs $0, and you own the site.</p></details>
+      <details><summary>Who updates the site after handoff?</summary><p>You do, in seconds, with the built-in Owner Editor. No code needed.</p></details>
+      <details><summary>Do I own my domain?</summary><p>Always. We connect your existing domain or help you register one in your own name.</p></details>
+      <details><summary>Do you have client testimonials?</summary><p>We're a new studio and won't invent fake reviews. That's why we build your preview first so you can judge the work yourself.</p></details>
+      <details><summary>Where do the photos come from?</summary><p>Only your own real photos. We never pass off stock or AI food photos as your kitchen's dishes.</p></details>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>Want a free preview for your spot?</h2>
+          <p>Email your restaurant name and city. We'll reply with a private preview link, usually within 48 hours.</p>
+        </div>
+        <a class="btn btn-gold" href="mailto:r7bhfq3f@mail.grokbot.com?subject=Free%20website%20preview">Email r7bhfq3f@mail.grokbot.com</a>
+      </div>
+    </div>
+  </section>
 </main>
-<footer><div class="wrap"><p>OUVIA &middot; Illinois</p><p>Previews of other businesses' sites are unofficial mockups until the owner approves them.</p></div></footer>
-<div class="mbar" aria-label="Quick actions"><a class="main" href="#previews">See Previews</a><a href="mailto:r7bhfq3f@mail.grokbot.com?subject=Free%20website%20preview">Email Us</a></div>
-</body></html>
+
+<footer>
+  <div class="wrap">
+    <p><strong>OUVIA</strong> &middot; Hospitality Web Studio &middot; Illinois</p>
+    <p>Restaurant previews are unofficial mockups for owner review only and are not indexed by search engines.</p>
+  </div>
+</footer>
+
+<div class="mbar" aria-label="Quick mobile actions">
+  <a class="primary" href="#previews">Live Previews</a>
+  <a href="mailto:r7bhfq3f@mail.grokbot.com?subject=Free%20website%20preview">Email Studio</a>
+</div>
+</body>
+</html>
