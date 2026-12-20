@@ -1,0 +1,157 @@
+{
+  "name": "Richard's Family Restaurant",
+  "slug": "richards-family-restaurant-springfield",
+  "cuisine": "American & Mexican diner",
+  "tagline": "Breakfast all morning, dinner four nights a week. Horseshoes, waffles, omelettes, street tacos and fajitas on North 9th.",
+  "about": "Richard's Family Restaurant opened in 2026 in the former Homestyle Cafe space on North 9th Street near North Grand Avenue. The menu runs from diner classics like the Breakfast Horseshoe and Belgian waffles to Mexican plates like street tacos and fajitas.",
+  "announcement": "",
+  "phone": "(217) 572-1346",
+  "email": "",
+  "facebook": "https://www.facebook.com/RichardsFamilyRestau",
+  "order_url": "https://richardsfamily.kwickmenu.com/",
+  "address": {
+    "street": "1144 North 9th Street",
+    "city": "Springfield",
+    "state": "IL",
+    "zip": "62702"
+  },
+  "hours": [
+    [
+      "Sunday",
+      "6 AM - 2 PM"
+    ],
+    [
+      "Monday",
+      "6 AM - 2 PM"
+    ],
+    [
+      "Tuesday",
+      "6 AM - 2 PM"
+    ],
+    [
+      "Wednesday",
+      "6 AM - 8 PM"
+    ],
+    [
+      "Thursday",
+      "6 AM - 8 PM"
+    ],
+    [
+      "Friday",
+      "6 AM - 8 PM"
+    ],
+    [
+      "Saturday",
+      "6 AM - 8 PM"
+    ]
+  ],
+  "chips": [
+    "Breakfast, lunch & dinner",
+    "Order online"
+  ],
+  "menu": [
+    {
+      "section": "Breakfast favorites",
+      "note": "",
+      "items": [
+        {
+          "name": "Breakfast Horseshoe",
+          "desc": "",
+          "price": "$10.29"
+        },
+        {
+          "name": "The Richard's Favorite",
+          "desc": "",
+          "price": "$10.99"
+        },
+        {
+          "name": "Ribeye Steak and Eggs (12 oz)",
+          "desc": "",
+          "price": "$17.50"
+        },
+        {
+          "name": "Chicken and Waffle",
+          "desc": "",
+          "price": "$11.69"
+        }
+      ]
+    },
+    {
+      "section": "Pancakes & omelettes",
+      "note": "",
+      "items": [
+        {
+          "name": "Pecan Pancakes",
+          "desc": "",
+          "price": "$9.99"
+        },
+        {
+          "name": "Very Berry Cinnamon French Toast",
+          "desc": "",
+          "price": "$9.29"
+        },
+        {
+          "name": "Richards Omelette",
+          "desc": "",
+          "price": "$11.50"
+        },
+        {
+          "name": "Denver Omelette",
+          "desc": "",
+          "price": "$10.49"
+        }
+      ]
+    },
+    {
+      "section": "Mexican plates",
+      "note": "",
+      "items": [
+        {
+          "name": "Street Tacos (Steak)",
+          "desc": "",
+          "price": "$11.99"
+        },
+        {
+          "name": "Tacos Al Pastor",
+          "desc": "",
+          "price": "$11.00"
+        },
+        {
+          "name": "Springfield Fajita Brava",
+          "desc": "",
+          "price": "$17.00"
+        },
+        {
+          "name": "Chicken Quesadilla Deluxe",
+          "desc": "",
+          "price": "$11.50"
+        }
+      ]
+    }
+  ],
+  "menu_note": "Prices copied from the restaurant's own online menu on Dec 17, 2026. They may change.",
+  "hero_image": "richards-exterior.jpg",
+  "hero_alt": "Exterior of Richard's Family Restaurant on North 9th Street in Springfield, IL",
+  "gallery": [],
+  "gallery_note": "Only your exterior photo was publicly accessible without a Facebook login. At launch, we drop in your real kitchen & dining room photos — we never use stock food pictures.",
+  "maps": {
+    "apple": "https://maps.apple.com/?q=Richard%27s+Family+Restaurant%2C+1144+North+9th+Street%2C+Springfield%2C+IL+62702",
+    "osm": "https://www.openstreetmap.org/search?query=1144+North+9th+Street%2C+Springfield%2C+IL+62702"
+  },
+  "theme": {
+    "bg": "#F9F8F6",
+    "surface": "#FFFFFF",
+    "surface_alt": "#EFECE6",
+    "ink": "#171C26",
+    "muted": "#5B6270",
+    "accent": "#9E2A2B",
+    "accent_soft": "#F6E2E2",
+    "dark": "#121722"
+  },
+  "photo_source_note": "Public exterior photo via Springfield Business Journal (Photo by Zach Adams)",
+  "sources": [
+    "https://richardsfamily.kwickmenu.com/",
+    "https://www.springfieldbusinessjournal.com/columns/restaurantreview/richards-family-restaurant/"
+  ],
+  "verified_on": "Dec 20, 2026"
+}
