@@ -1,0 +1,207 @@
+{
+  "name": "The Old Dairy",
+  "slug": "the-old-dairy-macomb",
+  "cuisine": "Cafe, breakfast & lunch",
+  "tagline": "Breakfast all day, homemade soups and pies, and a bottomless cup of coffee in downtown Macomb.",
+  "about": "The Old Dairy serves a full breakfast menu all day, plus sandwiches, fresh salads and homemade soups. Pull up an overstuffed chair to relax, study, read or play games with friends. Call ahead and your order will be waiting to dine in or carry out.",
+  "announcement": "",
+  "phone": "(309) 837-6700",
+  "email": "OldDairyInfo@gmail.com",
+  "facebook": "",
+  "order_url": "",
+  "address": {
+    "street": "210 South Lafayette Street",
+    "city": "Macomb",
+    "state": "IL",
+    "zip": "61455"
+  },
+  "hours": [
+    [
+      "Monday",
+      "7 AM - 3 PM"
+    ],
+    [
+      "Tuesday",
+      "7 AM - 3 PM"
+    ],
+    [
+      "Wednesday",
+      "7 AM - 3 PM"
+    ],
+    [
+      "Thursday",
+      "7 AM - 3 PM"
+    ],
+    [
+      "Friday",
+      "7 AM - 3 PM"
+    ],
+    [
+      "Saturday",
+      "7 AM - 3 PM"
+    ],
+    [
+      "Sunday",
+      "Closed"
+    ]
+  ],
+  "chips": [
+    "Breakfast all day",
+    "Homemade pies",
+    "Meeting room"
+  ],
+  "menu": [
+    {
+      "section": "Soup of the day",
+      "note": "Cup, bowl or bread bowl.",
+      "items": [
+        {
+          "name": "Monday",
+          "desc": "Chicken Noodle",
+          "price": ""
+        },
+        {
+          "name": "Tuesday",
+          "desc": "Potato Soup",
+          "price": ""
+        },
+        {
+          "name": "Wednesday",
+          "desc": "Aunt Bunny's Taco Soup",
+          "price": ""
+        },
+        {
+          "name": "Thursday",
+          "desc": "Clam Chowder",
+          "price": ""
+        },
+        {
+          "name": "Friday",
+          "desc": "Vegetable",
+          "price": ""
+        },
+        {
+          "name": "Saturday",
+          "desc": "Chili",
+          "price": ""
+        }
+      ]
+    },
+    {
+      "section": "Salads",
+      "note": "",
+      "items": [
+        {
+          "name": "Spinach Salad",
+          "desc": "Hard boiled eggs, mushrooms, red onion, warm bacon dressing",
+          "price": ""
+        },
+        {
+          "name": "Cajun Chicken Salad",
+          "desc": "Corn and black bean salsa, spicy yogurt dressing",
+          "price": ""
+        },
+        {
+          "name": "Oriental Chicken Salad",
+          "desc": "Almonds, chow mein noodles, homemade dressing",
+          "price": ""
+        }
+      ]
+    },
+    {
+      "section": "Sandwiches & panini",
+      "note": "",
+      "items": [
+        {
+          "name": "Turkey Artichoke Panini",
+          "desc": "Smoked turkey, artichoke spread, caramelized onions on focaccia",
+          "price": ""
+        },
+        {
+          "name": "The Old Dairy Club",
+          "desc": "Ham, turkey, bacon, mozzarella, spicy mustard vinaigrette",
+          "price": ""
+        },
+        {
+          "name": "The Portabella",
+          "desc": "Grilled portabella, caramelized onions, provolone",
+          "price": ""
+        },
+        {
+          "name": "Italian Beef",
+          "desc": "Slow roasted, giardiniera, mozzarella on a kaiser",
+          "price": ""
+        }
+      ]
+    },
+    {
+      "section": "Sweets & coffee",
+      "note": "",
+      "items": [
+        {
+          "name": "Homemade fruit & creme pies",
+          "desc": "By the slice",
+          "price": ""
+        },
+        {
+          "name": "Assorted cookies & brownies",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Made-from-scratch lattes",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Bottomless house-blend coffee",
+          "desc": "",
+          "price": ""
+        }
+      ]
+    }
+  ],
+  "menu_note": "Taken from the menu on olddairymacomb.com, Dec 17, 2026. No prices are listed there.",
+  "hero_image": "olddairy-patio.jpg",
+  "hero_alt": "Outdoor patio and sign at The Old Dairy in Macomb, Illinois",
+  "gallery": [
+    {
+      "img": "olddairy-croissant.jpg",
+      "caption": "Fresh breakfast croissant sandwich"
+    },
+    {
+      "img": "olddairy-lunch.jpg",
+      "caption": "Deli sandwich, kettle chips & homemade pie"
+    },
+    {
+      "img": "olddairy-cinnamon.jpg",
+      "caption": "Homemade cinnamon rolls & morning oatmeal"
+    },
+    {
+      "img": "olddairy-mural.jpg",
+      "caption": "The Old Dairy mural in downtown Macomb"
+    }
+  ],
+  "gallery_note": "",
+  "maps": {
+    "apple": "https://maps.apple.com/?q=The+Old+Dairy%2C+210+South+Lafayette+Street%2C+Macomb%2C+IL+61455",
+    "osm": "https://www.openstreetmap.org/search?query=210+South+Lafayette+Street%2C+Macomb%2C+IL+61455"
+  },
+  "theme": {
+    "bg": "#F6F7F4",
+    "surface": "#FFFFFF",
+    "surface_alt": "#E9EFEA",
+    "ink": "#17201E",
+    "muted": "#52635F",
+    "accent": "#235347",
+    "accent_soft": "#DCEAE4",
+    "dark": "#10211D"
+  },
+  "photo_source_note": "Publicly posted photos via Illinois Country Living & Restaurantji",
+  "sources": [
+    "http://www.olddairymacomb.com/menu.html",
+    "http://www.olddairymacomb.com/contact.html",
+    "http://www.olddairymacomb.com/about.html"
+  ],
+  "verified_on": "Dec 20, 2026"
+}
