@@ -1,0 +1,158 @@
+{
+  "name": "Julio's Family Restaurant",
+  "slug": "julios-family-restaurant-kankakee",
+  "cuisine": "American diner",
+  "tagline": "A friendly corner diner on West Court Street. Skillets, biscuits and gravy, pancakes and lunch plates.",
+  "about": "Julio's is a family diner on West Court Street in Kankakee, run by owner and cook Julio. Breakfast and lunch, seven to two, every day but Tuesday. Guests on public listings single out the breakfast skillets and the stuffed biscuits and gravy.",
+  "announcement": "",
+  "phone": "(815) 523-7696",
+  "email": "",
+  "facebook": "https://www.facebook.com/people/Julios-family-restaurant/100063858751488/",
+  "order_url": "",
+  "address": {
+    "street": "2005 West Court Street",
+    "city": "Kankakee",
+    "state": "IL",
+    "zip": ""
+  },
+  "hours": [
+    [
+      "Monday",
+      "7 AM - 2 PM"
+    ],
+    [
+      "Tuesday",
+      "Closed"
+    ],
+    [
+      "Wednesday",
+      "7 AM - 2 PM"
+    ],
+    [
+      "Thursday",
+      "7 AM - 2 PM"
+    ],
+    [
+      "Friday",
+      "7 AM - 2 PM"
+    ],
+    [
+      "Saturday",
+      "7 AM - 2 PM"
+    ],
+    [
+      "Sunday",
+      "7 AM - 2 PM"
+    ]
+  ],
+  "chips": [
+    "Breakfast & lunch",
+    "Family owned"
+  ],
+  "menu": [
+    {
+      "section": "Breakfast skillets",
+      "note": "",
+      "items": [
+        {
+          "name": "Meat Lovers Skillet",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "New Mexico Skillet",
+          "desc": "",
+          "price": ""
+        }
+      ]
+    },
+    {
+      "section": "Griddle & classics",
+      "note": "",
+      "items": [
+        {
+          "name": "Stuffed Biscuits and Gravy",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Pancakes",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "French Toast",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Omelettes",
+          "desc": "",
+          "price": ""
+        }
+      ]
+    },
+    {
+      "section": "Lunch",
+      "note": "",
+      "items": [
+        {
+          "name": "Fried Chicken Salad",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Sandwiches",
+          "desc": "",
+          "price": ""
+        }
+      ]
+    }
+  ],
+  "menu_note": "Dishes guests mention most on public listings. Prices and the full menu get added once the owner signs off.",
+  "hero_image": "julios-interior.jpg",
+  "hero_alt": "Warm dining room and stone fireplace inside Julio's Family Restaurant in Kankakee",
+  "gallery": [
+    {
+      "img": "julios-skillet.jpg",
+      "caption": "Breakfast skillet with eggs over easy & toast"
+    },
+    {
+      "img": "julios-pancake.jpg",
+      "caption": "Golden griddle pancake with melting butter"
+    },
+    {
+      "img": "julios-sub.jpg",
+      "caption": "Grilled steak & onion sub with fries"
+    },
+    {
+      "img": "julios-omelette.jpg",
+      "caption": "Omelette & hashbrowns with diner coffee"
+    },
+    {
+      "img": "julios-exterior.jpg",
+      "caption": "Julio's on West Court Street in Kankakee"
+    }
+  ],
+  "gallery_note": "",
+  "maps": {
+    "apple": "https://maps.apple.com/?q=Julio%27s+Family+Restaurant%2C+2005+West+Court+Street%2C+Kankakee%2C+IL",
+    "osm": "https://www.openstreetmap.org/search?query=2005+West+Court+Street%2C+Kankakee%2C+IL"
+  },
+  "theme": {
+    "bg": "#FAF6F0",
+    "surface": "#FFFFFF",
+    "surface_alt": "#F2EAE0",
+    "ink": "#1F1814",
+    "muted": "#685B52",
+    "accent": "#A8421B",
+    "accent_soft": "#F7E5DB",
+    "dark": "#1B130F"
+  },
+  "photo_source_note": "Publicly posted restaurant & guest photos via Restaurantji",
+  "sources": [
+    "https://www.restaurantji.com/il/kankakee/julio-s-family-restaurant-/",
+    "https://www.facebook.com/people/Julios-family-restaurant/100063858751488/"
+  ],
+  "verified_on": "Dec 20, 2026"
+}
