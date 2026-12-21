@@ -1,0 +1,140 @@
+{
+  "name": "Charlie Parker's Diner",
+  "slug": "charlie-parkers-diner-springfield",
+  "cuisine": "Breakfast diner",
+  "tagline": "Breakfast diner at 700 North Street in Springfield.",
+  "about": "Charlie Parker's Diner is a breakfast diner at 700 North Street in Springfield, Illinois, open 7 AM to 2 PM every day. The breakfast menu includes Biscuits and Gravy, Homemade Hash, Chicken & Waffles, Stuffed French Toast and The Four Stack of Giant Pancakes.",
+  "announcement": "",
+  "phone": "217-241-2104",
+  "email": "charlieparkersdiner@charlieparkersdiner.net",
+  "facebook": "",
+  "order_url": "",
+  "address": {
+    "street": "700 North Street",
+    "city": "Springfield",
+    "state": "IL",
+    "zip": "62704"
+  },
+  "hours": [
+    [
+      "Monday",
+      "7 AM - 2 PM"
+    ],
+    [
+      "Tuesday",
+      "7 AM - 2 PM"
+    ],
+    [
+      "Wednesday",
+      "7 AM - 2 PM"
+    ],
+    [
+      "Thursday",
+      "7 AM - 2 PM"
+    ],
+    [
+      "Friday",
+      "7 AM - 2 PM"
+    ],
+    [
+      "Saturday",
+      "7 AM - 2 PM"
+    ],
+    [
+      "Sunday",
+      "7 AM - 2 PM"
+    ]
+  ],
+  "chips": [
+    "Breakfast diner",
+    "Open 7 AM - 2 PM daily"
+  ],
+  "menu": [
+    {
+      "section": "Breakfast",
+      "note": "",
+      "items": [
+        {
+          "name": "Biscuits and Gravy",
+          "desc": "",
+          "price": "$5.99"
+        },
+        {
+          "name": "Country Fried Steak Breakfast",
+          "desc": "",
+          "price": "$11.29"
+        },
+        {
+          "name": "Homemade Hash",
+          "desc": "",
+          "price": "$11.49"
+        },
+        {
+          "name": "Chicken & Waffles",
+          "desc": "",
+          "price": "$10.99"
+        },
+        {
+          "name": "The Four Stack of Giant Pancakes",
+          "desc": "",
+          "price": "$32.00"
+        },
+        {
+          "name": "Stuffed French Toast",
+          "desc": "",
+          "price": "$9.29"
+        },
+        {
+          "name": "Breakfast Burrito",
+          "desc": "",
+          "price": "$9.79"
+        }
+      ]
+    }
+  ],
+  "menu_note": "Taken from Charlie Parker's own menu (Charlie_Parkers_Menu.pdf), checked Dec 20, 2026.",
+  "hero_image": "charlieparkers-dining-room.jpg",
+  "hero_alt": "The Quonset hut exterior of Charlie Parker's Diner in Springfield, Illinois",
+  "gallery": [
+    {
+      "img": "charlieparkers-exterior.jpg",
+      "caption": "Inside the diner"
+    },
+    {
+      "img": "charlieparkers-breakfast-plate.jpg",
+      "caption": "At the counter"
+    },
+    {
+      "img": "charlieparkers-inside.jpg",
+      "caption": "Guests at a table"
+    },
+    {
+      "img": "charlieparkers-pancakes.jpg",
+      "caption": "Pancakes with hash browns"
+    }
+  ],
+  "gallery_note": "",
+  "maps": {
+    "apple": "https://maps.apple.com/?q=Charlie+Parker%27s+Diner%2C+700+North+Street%2C+Springfield%2C+IL+62704",
+    "osm": "https://www.openstreetmap.org/search?query=700+North+Street%2C+Springfield%2C+IL+62704"
+  },
+  "theme": {
+    "bg": "#FBF7F5",
+    "surface": "#FFFFFF",
+    "surface_alt": "#F3E7E3",
+    "ink": "#1E1513",
+    "muted": "#6B5650",
+    "accent": "#A3201E",
+    "accent_soft": "#F8E1DE",
+    "dark": "#1A0F0D"
+  },
+  "photo_source_note": "Charlie Parker's own photo album, charlieparkersdiner.com",
+  "sources": [
+    "https://charlieparkersdiner.com/",
+    "https://charlieparkersdiner.com/ContactUs.aspx.html",
+    "https://charlieparkersdiner.com/PhotoAlbum.aspx.html",
+    "https://charlieparkersdiner.com/pdf/Charlie_Parkers_Menu.pdf",
+    "https://www.restaurantji.com/il/springfield/charlie-parkers-diner-/"
+  ],
+  "verified_on": "Dec 20, 2026"
+}

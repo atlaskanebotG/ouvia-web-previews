@@ -1,0 +1,149 @@
+{
+  "name": "Adamo's Pizza & Catering",
+  "slug": "adamos-pizza-and-catering-naperville",
+  "cuisine": "Pizza & Italian",
+  "tagline": "Pizza and catering at 1550 N Illinois Rte 59 in Naperville.",
+  "about": "Adamo's Pizza & Catering is at 1550 N Illinois Rte 59 #136 in Naperville, Illinois. The menu includes specialty pizzas such as Spicy Meatball Pizza, BBQ Chicken Pizza and Florentine Pizza, plus Italian beef, calzones, Cheese Ravioli and Baked Mostaccioli.",
+  "announcement": "",
+  "phone": "(630) 778-0325",
+  "email": "adamoscatering@hotmail.com",
+  "facebook": "",
+  "order_url": "",
+  "address": {
+    "street": "1550 N Illinois Rte 59 #136",
+    "city": "Naperville",
+    "state": "IL",
+    "zip": "60563"
+  },
+  "hours": [
+    [
+      "Monday",
+      "10 AM - 9 PM"
+    ],
+    [
+      "Tuesday",
+      "10 AM - 9 PM"
+    ],
+    [
+      "Wednesday",
+      "10 AM - 9 PM"
+    ],
+    [
+      "Thursday",
+      "10 AM - 9 PM"
+    ],
+    [
+      "Friday",
+      "10 AM - 10 PM"
+    ],
+    [
+      "Saturday",
+      "12 - 10 PM"
+    ],
+    [
+      "Sunday",
+      "1 - 9 PM"
+    ]
+  ],
+  "chips": [
+    "Pizza & Italian",
+    "Catering"
+  ],
+  "menu": [
+    {
+      "section": "Pizza",
+      "note": "",
+      "items": [
+        {
+          "name": "Spicy Meatball Pizza",
+          "desc": "",
+          "price": "$12.29"
+        },
+        {
+          "name": "That's Greek To Me",
+          "desc": "",
+          "price": "$12.29"
+        },
+        {
+          "name": "Florentine Pizza",
+          "desc": "",
+          "price": "$12.29"
+        },
+        {
+          "name": "BBQ Chicken Pizza",
+          "desc": "",
+          "price": "$12.29"
+        }
+      ]
+    },
+    {
+      "section": "Dinners & sides",
+      "note": "",
+      "items": [
+        {
+          "name": "Cheese Ravioli",
+          "desc": "",
+          "price": "$6.99"
+        },
+        {
+          "name": "Baked Mostaccioli",
+          "desc": "",
+          "price": "$7.49"
+        },
+        {
+          "name": "Jalapeno Poppers (7)",
+          "desc": "",
+          "price": "$5.99"
+        },
+        {
+          "name": "Chicken Caesar Salad",
+          "desc": "",
+          "price": "$7.99"
+        }
+      ]
+    }
+  ],
+  "menu_note": "From a public menu listing (MenuCollectors) dated 2022, checked Dec 20, 2026. Prices may have changed; the owner can update them in the Owner Editor.",
+  "hero_image": "adamos-pepperoni-pizza.jpg",
+  "hero_alt": "Pepperoni pizza from Adamo's Pizza & Catering in Naperville, Illinois",
+  "gallery": [
+    {
+      "img": "adamos-italian-beef.jpg",
+      "caption": "Italian beef sandwich"
+    },
+    {
+      "img": "adamos-italian-beef-peppers.jpg",
+      "caption": "Italian beef with peppers"
+    },
+    {
+      "img": "adamos-white-pizza.jpg",
+      "caption": "White pizza"
+    },
+    {
+      "img": "adamos-calzone.jpg",
+      "caption": "Calzone"
+    }
+  ],
+  "gallery_note": "",
+  "maps": {
+    "apple": "https://maps.apple.com/?q=Adamo%27s+Pizza+%26+Catering%2C+1550+N+Illinois+Rte+59+%23136%2C+Naperville%2C+IL+60563",
+    "osm": "https://www.openstreetmap.org/search?query=1550+N+Illinois+Rte+59+%23136%2C+Naperville%2C+IL+60563"
+  },
+  "theme": {
+    "bg": "#FBF7F5",
+    "surface": "#FFFFFF",
+    "surface_alt": "#F3E7E3",
+    "ink": "#1E1513",
+    "muted": "#6B5650",
+    "accent": "#A3201E",
+    "accent_soft": "#F8E1DE",
+    "dark": "#1A0F0D"
+  },
+  "photo_source_note": "Publicly posted photos via Restaurantji",
+  "sources": [
+    "https://www.allbiz.com/business/adamos-pizza-catering",
+    "https://www.restaurantji.com/il/naperville/adamos-pizza-and-catering-/",
+    "https://menucollectors.com/adamos-pizza-catering-60563-menu/"
+  ],
+  "verified_on": "Dec 20, 2026"
+}

@@ -1,0 +1,131 @@
+{
+  "name": "Puerto Escondido",
+  "slug": "puerto-escondido-joliet",
+  "cuisine": "Mexican",
+  "tagline": "Mexican restaurant at 509 N Chicago St in Joliet.",
+  "about": "Puerto Escondido is a Mexican restaurant at 509 N Chicago St in Joliet, Illinois. Listed favorites include Mexican Style Machaca Eggs, Bistec A la Mexicana, the Taco Plate, Camarones and Guacamole with Chips.",
+  "announcement": "",
+  "phone": "(815) 727-5150",
+  "email": "noeechavarrieta@yahoo.com",
+  "facebook": "",
+  "order_url": "",
+  "address": {
+    "street": "509 N Chicago St",
+    "city": "Joliet",
+    "state": "IL",
+    "zip": "60432"
+  },
+  "hours": [
+    [
+      "Monday",
+      "Closed"
+    ],
+    [
+      "Tuesday",
+      "8 AM - 9 PM"
+    ],
+    [
+      "Wednesday",
+      "8 AM - 9 PM"
+    ],
+    [
+      "Thursday",
+      "8 AM - 9 PM"
+    ],
+    [
+      "Friday",
+      "8 AM - 10 PM"
+    ],
+    [
+      "Saturday",
+      "8 AM - 10 PM"
+    ],
+    [
+      "Sunday",
+      "8 AM - 10 PM"
+    ]
+  ],
+  "chips": [
+    "Mexican"
+  ],
+  "menu": [
+    {
+      "section": "Favorites",
+      "note": "",
+      "items": [
+        {
+          "name": "Mexican Style Machaca Eggs",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Bistec A la Mexicana",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Taco Plate",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Camarones",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Steak",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Guacamole with Chips",
+          "desc": "",
+          "price": ""
+        }
+      ]
+    }
+  ],
+  "menu_note": "Customers' favorites listed on Restaurantji, checked Dec 20, 2026. No prices were published, so none are shown.",
+  "hero_image": "puerto-storefront.jpg",
+  "hero_alt": "The Puerto Escondido storefront in Joliet, Illinois",
+  "gallery": [
+    {
+      "img": "puerto-bar.jpg",
+      "caption": "Bar and dining room"
+    },
+    {
+      "img": "puerto-mexican-plate.jpg",
+      "caption": "Mexican plate"
+    },
+    {
+      "img": "puerto-rice-beans.jpg",
+      "caption": "Rice, beans and grilled meat"
+    },
+    {
+      "img": "puerto-camarones.jpg",
+      "caption": "Camarones plate"
+    }
+  ],
+  "gallery_note": "",
+  "maps": {
+    "apple": "https://maps.apple.com/?q=Puerto+Escondido%2C+509+N+Chicago+St%2C+Joliet%2C+IL+60432",
+    "osm": "https://www.openstreetmap.org/search?query=509+N+Chicago+St%2C+Joliet%2C+IL+60432"
+  },
+  "theme": {
+    "bg": "#F5F8F3",
+    "surface": "#FFFFFF",
+    "surface_alt": "#E6EFE3",
+    "ink": "#16201A",
+    "muted": "#52635A",
+    "accent": "#2E6B3E",
+    "accent_soft": "#DDEEDD",
+    "dark": "#0F1D14"
+  },
+  "photo_source_note": "Publicly posted photos via Restaurantji",
+  "sources": [
+    "https://www.allbiz.com/business/puerto-escondido_6J-815-727-5150",
+    "https://www.restaurantji.com/il/joliet/puerto-escondido-/"
+  ],
+  "verified_on": "Dec 20, 2026"
+}

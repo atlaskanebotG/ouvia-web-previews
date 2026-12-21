@@ -1,0 +1,145 @@
+{
+  "name": "Nature's Best Cafe",
+  "slug": "natures-best-cafe-naperville",
+  "cuisine": "Healthy cafe, sandwiches & smoothies",
+  "tagline": "Cafe at 1904 Brookdale Rd in Naperville: smoothies, salads, wraps, sandwiches and pizzas.",
+  "about": "Nature's Best Cafe is at 1904 Brookdale Rd #104 in Naperville, Illinois. The menu includes the Chocanana Smoothie, Berry Blast Smoothie, Chopped Salad, Mango Salad, the Roaster Sandwich, Verde Pizza and Veggie Delight Pizza.",
+  "announcement": "",
+  "phone": "(630) 778-1081",
+  "email": "simitrio@naturesbcafe.com",
+  "facebook": "",
+  "order_url": "",
+  "address": {
+    "street": "1904 Brookdale Rd #104",
+    "city": "Naperville",
+    "state": "IL",
+    "zip": "60563"
+  },
+  "hours": [
+    [
+      "Monday",
+      "7 AM - 7 PM"
+    ],
+    [
+      "Tuesday",
+      "7 AM - 7 PM"
+    ],
+    [
+      "Wednesday",
+      "7 AM - 7 PM"
+    ],
+    [
+      "Thursday",
+      "7 AM - 7 PM"
+    ],
+    [
+      "Friday",
+      "7 AM - 7 PM"
+    ],
+    [
+      "Saturday",
+      "8 AM - 7 PM"
+    ],
+    [
+      "Sunday",
+      "Not listed"
+    ]
+  ],
+  "chips": [
+    "Healthy cafe",
+    "Smoothies & sandwiches"
+  ],
+  "menu": [
+    {
+      "section": "Smoothies & salads",
+      "note": "",
+      "items": [
+        {
+          "name": "Chocanana Smoothie",
+          "desc": "",
+          "price": "$5.00"
+        },
+        {
+          "name": "Berry Blast Smoothie",
+          "desc": "",
+          "price": "$5.00"
+        },
+        {
+          "name": "Chopped Salad",
+          "desc": "",
+          "price": "$7.00"
+        },
+        {
+          "name": "Mango Salad",
+          "desc": "",
+          "price": "$7.00"
+        }
+      ]
+    },
+    {
+      "section": "Wraps, sandwiches & pizzas",
+      "note": "",
+      "items": [
+        {
+          "name": "TAG",
+          "desc": "",
+          "price": "$8.00"
+        },
+        {
+          "name": "The Roaster Sandwich",
+          "desc": "",
+          "price": "$8.50"
+        },
+        {
+          "name": "Verde Pizza",
+          "desc": "",
+          "price": "$8.00"
+        },
+        {
+          "name": "Veggie Delight Pizza",
+          "desc": "",
+          "price": "$9.00"
+        }
+      ]
+    }
+  ],
+  "menu_note": "From a public menu listing (MenuCollectors) dated 2023, checked Dec 20, 2026. Prices may have changed; the owner can update them in the Owner Editor.",
+  "hero_image": "naturesbest-exterior.jpg",
+  "hero_alt": "The Nature's Best Cafe exterior in Naperville, Illinois",
+  "gallery": [
+    {
+      "img": "naturesbest-interior.jpg",
+      "caption": "Cafe interior"
+    },
+    {
+      "img": "naturesbest-dining-room.jpg",
+      "caption": "Dining room"
+    },
+    {
+      "img": "naturesbest-sandwich.jpg",
+      "caption": "Sandwich"
+    }
+  ],
+  "gallery_note": "",
+  "maps": {
+    "apple": "https://maps.apple.com/?q=Nature%27s+Best+Cafe%2C+1904+Brookdale+Rd+%23104%2C+Naperville%2C+IL+60563",
+    "osm": "https://www.openstreetmap.org/search?query=1904+Brookdale+Rd+%23104%2C+Naperville%2C+IL+60563"
+  },
+  "theme": {
+    "bg": "#F5F8F3",
+    "surface": "#FFFFFF",
+    "surface_alt": "#E6EFE3",
+    "ink": "#16201A",
+    "muted": "#52635A",
+    "accent": "#2E6B3E",
+    "accent_soft": "#DDEEDD",
+    "dark": "#0F1D14"
+  },
+  "photo_source_note": "Publicly posted photos via Restaurantji",
+  "sources": [
+    "https://www.allbiz.com/business/natures-best-cafe_1k-630-778-1081",
+    "https://www.restaurantji.com/il/naperville/natures-best-cafe-/",
+    "https://menucollectors.com/natures-best-cafe-60563-menu/"
+  ],
+  "verified_on": "Dec 20, 2026"
+}

@@ -1,0 +1,156 @@
+{
+  "name": "Ace Drive-In",
+  "slug": "ace-drive-in-joliet",
+  "cuisine": "Classic drive-in, burgers & dogs",
+  "tagline": "A classic Joliet drive-in at 1207 Plainfield Rd: steakburgers, poorboy sandwiches, dogs and rootbeer.",
+  "about": "Ace Drive-In is a classic drive-in at 1207 Plainfield Rd in Joliet, Illinois, with outdoor picnic tables. The menu lists steakburgers, the Sliced Beef Poorboy, Beef Barbecue, Pork Tenderloin, French Fries, Onion Rings and Rootbeer.",
+  "announcement": "",
+  "phone": "(815) 726-7741",
+  "email": "r.pierson@acedrivein.com",
+  "facebook": "",
+  "order_url": "",
+  "address": {
+    "street": "1207 Plainfield Rd",
+    "city": "Joliet",
+    "state": "IL",
+    "zip": "60435"
+  },
+  "hours": [
+    [
+      "Monday",
+      "11 AM - 8 PM"
+    ],
+    [
+      "Tuesday",
+      "11 AM - 8 PM"
+    ],
+    [
+      "Wednesday",
+      "11 AM - 8 PM"
+    ],
+    [
+      "Thursday",
+      "11 AM - 8 PM"
+    ],
+    [
+      "Friday",
+      "11 AM - 8 PM"
+    ],
+    [
+      "Saturday",
+      "11 AM - 8 PM"
+    ],
+    [
+      "Sunday",
+      "12 - 8 PM"
+    ]
+  ],
+  "chips": [
+    "Drive-in",
+    "Outdoor picnic tables"
+  ],
+  "menu": [
+    {
+      "section": "Sandwiches",
+      "note": "",
+      "items": [
+        {
+          "name": "Sliced Beef Poorboy",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Beef Barbecue",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Steakburger",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Double Cheeseburger",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Triple Steakburger",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Pork Tenderloin",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Grilled Turkey Club with Bacon",
+          "desc": "",
+          "price": ""
+        }
+      ]
+    },
+    {
+      "section": "Sides & drinks",
+      "note": "",
+      "items": [
+        {
+          "name": "French Fries",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Onion Rings",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Rootbeer",
+          "desc": "",
+          "price": ""
+        }
+      ]
+    }
+  ],
+  "menu_note": "Menu items from public menu listings (MenuCollectors), checked Dec 20, 2026. No prices were published, so none are shown.",
+  "hero_image": "ace-stand.jpg",
+  "hero_alt": "The Ace Drive-In stand in Joliet, Illinois",
+  "gallery": [
+    {
+      "img": "ace-picnic-tables.jpg",
+      "caption": "Outdoor picnic tables"
+    },
+    {
+      "img": "ace-building.jpg",
+      "caption": "Rootbeer"
+    },
+    {
+      "img": "ace-hotdog.jpg",
+      "caption": "Hot dog and fries"
+    }
+  ],
+  "gallery_note": "",
+  "maps": {
+    "apple": "https://maps.apple.com/?q=Ace+Drive-In%2C+1207+Plainfield+Rd%2C+Joliet%2C+IL+60435",
+    "osm": "https://www.openstreetmap.org/search?query=1207+Plainfield+Rd%2C+Joliet%2C+IL+60435"
+  },
+  "theme": {
+    "bg": "#FAF6F0",
+    "surface": "#FFFFFF",
+    "surface_alt": "#F2EAE0",
+    "ink": "#1F1814",
+    "muted": "#685B52",
+    "accent": "#A8421B",
+    "accent_soft": "#F7E5DB",
+    "dark": "#1B130F"
+  },
+  "photo_source_note": "Publicly posted photos via Restaurantji",
+  "sources": [
+    "https://www.allbiz.com/business/ace-drive-in-815-726-7741",
+    "https://www.restaurantji.com/il/joliet/ace-drive-in-/",
+    "https://menucollectors.com/ace-drive-in-60435-menu/",
+    "http://acedrivein.com"
+  ],
+  "verified_on": "Dec 20, 2026"
+}

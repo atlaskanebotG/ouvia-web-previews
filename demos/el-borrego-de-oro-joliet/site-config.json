@@ -1,0 +1,132 @@
+{
+  "name": "El Borrego De Oro",
+  "slug": "el-borrego-de-oro-joliet",
+  "cuisine": "Mexican, barbacoa",
+  "tagline": "Barbacoa, consomé and tacos at 926 Plainfield Rd in Joliet.",
+  "about": "El Borrego De Oro is at 926 Plainfield Rd in Joliet, Illinois. Dishes shown in the restaurant's own posted photos include barbacoa plates, consomé, tacos, tostadas, quesadillas and enchiladas.",
+  "announcement": "",
+  "phone": "(815) 774-9401",
+  "email": "borregodeorojoliet@outlook.com",
+  "facebook": "",
+  "order_url": "",
+  "address": {
+    "street": "926 Plainfield Rd",
+    "city": "Joliet",
+    "state": "IL",
+    "zip": "60435"
+  },
+  "hours": [
+    [
+      "Monday",
+      "9 AM - 8 PM"
+    ],
+    [
+      "Tuesday",
+      "9 AM - 8 PM"
+    ],
+    [
+      "Wednesday",
+      "9 AM - 8 PM"
+    ],
+    [
+      "Thursday",
+      "9 AM - 8 PM"
+    ],
+    [
+      "Friday",
+      "9 AM - 8 PM"
+    ],
+    [
+      "Saturday",
+      "8 AM - 8 PM"
+    ],
+    [
+      "Sunday",
+      "8 AM - 7 PM"
+    ]
+  ],
+  "chips": [
+    "Barbacoa",
+    "Tacos"
+  ],
+  "menu": [
+    {
+      "section": "Dishes from the restaurant's photos",
+      "note": "",
+      "items": [
+        {
+          "name": "Barbacoa plate",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Consome",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Tacos",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Tostada",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Quesadilla",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Enchiladas",
+          "desc": "",
+          "price": ""
+        }
+      ]
+    }
+  ],
+  "menu_note": "Dish names read from the restaurant's own posted photos (Restaurantji), checked Dec 20, 2026. No prices were published, so none are shown.",
+  "hero_image": "borrego-exterior.jpg",
+  "hero_alt": "The El Borrego De Oro exterior in Joliet, Illinois",
+  "gallery": [
+    {
+      "img": "borrego-dining-room.jpg",
+      "caption": "Dining room"
+    },
+    {
+      "img": "borrego-tacos.jpg",
+      "caption": "Tacos"
+    },
+    {
+      "img": "borrego-barbacoa.jpg",
+      "caption": "Barbacoa plate"
+    },
+    {
+      "img": "borrego-consome.jpg",
+      "caption": "Consomé"
+    }
+  ],
+  "gallery_note": "",
+  "maps": {
+    "apple": "https://maps.apple.com/?q=El+Borrego+De+Oro%2C+926+Plainfield+Rd%2C+Joliet%2C+IL+60435",
+    "osm": "https://www.openstreetmap.org/search?query=926+Plainfield+Rd%2C+Joliet%2C+IL+60435"
+  },
+  "theme": {
+    "bg": "#F6F7FA",
+    "surface": "#FFFFFF",
+    "surface_alt": "#E7EAF1",
+    "ink": "#141A26",
+    "muted": "#56607A",
+    "accent": "#23408A",
+    "accent_soft": "#DFE6F6",
+    "dark": "#0E1424"
+  },
+  "photo_source_note": "Publicly posted photos via Restaurantji",
+  "sources": [
+    "https://www.allbiz.com/business/el-borrego-de-oro_8D",
+    "https://www.restaurantji.com/il/joliet/el-borrego-de-oro-/"
+  ],
+  "verified_on": "Dec 20, 2026"
+}

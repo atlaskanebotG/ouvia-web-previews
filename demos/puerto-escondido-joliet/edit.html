@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'unsafe-inline'; connect-src 'self' https://api.github.com; base-uri 'self'; form-action 'none'; object-src 'none';">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<title>Puerto Escondido — Owner Editor</title>
+<style>
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: italic;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../../assets/fonts/playfair-0.woff2) format('woff2'); 
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../../assets/fonts/playfair-1.woff2) format('woff2'); 
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../../assets/fonts/playfair-2.woff2) format('woff2'); 
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../../assets/fonts/playfair-3.woff2) format('woff2'); 
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../../assets/fonts/jakarta-0.woff2) format('woff2'); 
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../../assets/fonts/jakarta-1.woff2) format('woff2'); 
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../../assets/fonts/jakarta-2.woff2) format('woff2'); 
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../../assets/fonts/jakarta-3.woff2) format('woff2'); 
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+:root{--bg:#F5F8F3;--surface:#fff;--ink:#16201A;--muted:#52635A;--accent:#2E6B3E;--accent-soft:#2E6B3E_soft;--dark:#0F1D14;--line:rgba(28,24,20,.12);
+--serif:'Playfair Display',Georgia,serif;--sans:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top-in{max-width:1180px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.top .btn{white-space:nowrap}
+@media(max-width:520px){.top h1{flex:1 1 100%;margin-right:0}}
+.top h1{font-family:var(--serif);font-size:19px;margin:0;margin-right:auto;line-height:1.2}
+.top h1 small{display:block;font-family:var(--sans);font-size:12px;color:var(--muted);font-weight:500}
+.wrap{max-width:1180px;margin:0 auto;padding:18px 16px 120px;display:grid;gap:18px;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);align-items:start}
+@media(max-width:900px){.wrap{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 16px;margin-bottom:14px}
+.card h2{font-family:var(--serif);font-size:21px;margin:0 0 4px}
+.hint{color:var(--muted);font-size:13.5px;margin:0 0 12px}
+label{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:10px 0 4px}
+input[type=text],input[type=url],input[type=password],textarea,select{width:100%;font:inherit;font-size:16px;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+textarea{min-height:72px;resize:vertical}
+.row2{display:grid;gap:10px;grid-template-columns:1fr 1fr}
+.row4{display:grid;gap:10px;grid-template-columns:2fr 1.4fr .7fr .9fr}
+@media(max-width:560px){.row4{grid-template-columns:1fr 1fr}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:9px 16px;border-radius:999px;border:1px solid transparent;font:inherit;font-weight:700;font-size:14.5px;cursor:pointer;text-decoration:none}
+.btn-accent{background:var(--accent);color:#fff}.btn-dark{background:var(--dark);color:#fff}
+.btn-soft{background:var(--accent-soft);color:var(--accent)}
+button.btn-soft{border:0;background:var(--accent-soft)}
+.btn-line{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-sm{min-height:36px;padding:6px 11px;font-size:13px;border-radius:9px}
+.btn-danger{background:#fff;color:#a3201f;border-color:#e7c4c3}
+.hrow{display:grid;grid-template-columns:110px 1fr;gap:10px;align-items:center;margin:6px 0}
+.hrow span{font-weight:600}
+.msec{border:1px solid var(--line);border-radius:14px;padding:12px;margin:12px 0;background:rgba(0,0,0,.015)}
+.msec-head{display:flex;gap:8px;align-items:center}
+.msec-head input{font-weight:700}
+.irow{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1.6fr) 84px auto;gap:8px;margin-top:8px;align-items:start}
+.irow .acts,.msec-head .acts,.prow .acts{display:flex;gap:4px}
+@media(max-width:640px){.msec-head,.prow{flex-wrap:wrap}.msec-head{display:flex;flex-wrap:wrap}.msec-head input{flex:1 1 100%}.msec-head .acts{margin-left:auto}.prow{grid-template-columns:72px minmax(0,1fr)}.prow .acts{grid-column:1 / -1;justify-content:flex-end}}
+@media(max-width:640px){.irow{grid-template-columns:1fr 76px;}.irow .idesc{grid-column:1 / -1}.irow .acts{grid-column:1 / -1;justify-content:flex-end}}
+.prow{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:10px;align-items:center;margin:8px 0}
+.prow img{width:72px;height:54px;object-fit:cover;border-radius:8px;background:#ddd}
+.status{font-size:13.5px;margin:10px 0 0;min-height:20px}
+.status.ok{color:#1f6b3a}.status.err{color:#a3201f}
+.preview{position:sticky;top:78px}
+@media(max-width:900px){.preview{position:static}}
+.pv-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.pv-head{padding:10px 14px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:700;color:var(--muted)}
+iframe{width:100%;height:640px;border:0;display:block;background:#fff}
+@media(max-width:900px){iframe{height:560px}}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+details.guide{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-bottom:14px}
+details.guide summary{font-family:var(--serif);font-size:20px;font-weight:700;cursor:pointer}
+details.guide h3{font-size:15px;margin:14px 0 4px}
+details.guide ol,details.guide ul{padding-left:20px;margin:4px 0}
+details.guide li{margin:4px 0;font-size:14.5px}
+.bar{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:30;display:flex;gap:8px;padding:8px;border-radius:999px;background:rgba(20,17,15,.92);box-shadow:0 12px 32px rgba(0,0,0,.3)}
+.bar .btn{flex:1;white-space:nowrap}
+.bar .btn-line{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
+@media(max-width:420px){.bar .lbl-long{display:none}}
+@media(min-width:901px){.bar{display:none}}
+.dirty{color:#b45309;font-weight:700}
+code{background:rgba(0,0,0,.06);padding:1px 5px;border-radius:5px;font-size:13px}
+</style>
+</head>
+<body>
+<div class="top"><div class="top-in">
+  <h1>Owner Editor <small><span id="site-name">Puerto Escondido</span> &middot; <span id="dirty-flag">All changes saved in this browser</span></small></h1>
+  <a class="btn btn-line" href="./" target="_blank" rel="noopener">View live site</a>
+  <button class="btn btn-accent" id="btn-download" type="button">Download<span class="lbl-long">&nbsp;site-config.json</span></button>
+</div></div>
+
+<div class="wrap">
+  <div>
+    <div class="card">
+      <h2>Basics</h2>
+      <p class="hint">Name, tagline, story, phone and address. Changes show in the preview right away.</p>
+      <label for="f-name">Restaurant name</label><input type="text" id="f-name">
+      <label for="f-tagline">Tagline</label><input type="text" id="f-tagline">
+      <label for="f-about">About</label><textarea id="f-about"></textarea>
+      <div class="row2">
+        <div><label for="f-phone">Phone</label><input type="text" id="f-phone" inputmode="tel"></div>
+        <div><label for="f-order">Online ordering link (optional)</label><input type="url" id="f-order"></div>
+      </div>
+      <div class="row4">
+        <div><label for="f-street">Street</label><input type="text" id="f-street"></div>
+        <div><label for="f-city">City</label><input type="text" id="f-city"></div>
+        <div><label for="f-state">State</label><input type="text" id="f-state"></div>
+        <div><label for="f-zip">ZIP</label><input type="text" id="f-zip" inputmode="numeric"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Announcement &amp; daily specials</h2>
+      <p class="hint">Shows as a banner at the top of the site. Leave it empty to hide the banner.</p>
+      <label for="f-announce">Banner text</label><input type="text" id="f-announce" placeholder="e.g. Today: Chicken &amp; Dumplings, 10 AM - 2 PM">
+    </div>
+
+    <div class="card">
+      <h2>Hours</h2>
+      <p class="hint">Type hours like "7 AM - 2 PM", or "Closed".</p>
+      <div id="hours-edit"></div>
+    </div>
+
+    <div class="card">
+      <h2>Menu</h2>
+      <p class="hint">Add, edit, reorder or delete sections and dishes. Leave price empty to hide it.</p>
+      <div id="menu-edit"></div>
+      <button class="btn btn-soft" id="btn-add-section" type="button">+ Add menu section</button>
+      <label for="f-menunote">Menu note (small print under the menu)</label><textarea id="f-menunote"></textarea>
+    </div>
+
+    <div class="card">
+      <h2>Photos</h2>
+      <p class="hint">Edit captions, reorder or remove photos. To use a new photo, put the image file in the site's <code>assets</code> folder and type its file name.</p>
+      <label for="f-hero">Main (hero) photo file</label><input type="text" id="f-hero">
+      <div id="photos-edit"></div>
+      <button class="btn btn-soft" id="btn-add-photo" type="button">+ Add photo</button>
+    </div>
+
+    <div class="card">
+      <h2>Map links</h2>
+      <p class="hint">Leave blank to build the links automatically from the address.</p>
+      <label for="f-apple">Apple Maps link</label><input type="url" id="f-apple">
+      <label for="f-osm">OpenStreetMap link</label><input type="url" id="f-osm">
+    </div>
+
+    <div class="card">
+      <h2>Save &amp; publish</h2>
+      <p class="hint">Download the updated <code>site-config.json</code> and upload it to your site folder, replacing the old one. Or publish straight to your own GitHub repo below.</p>
+      <div class="actions">
+        <button class="btn btn-accent" id="btn-download-2" type="button">Download site-config.json</button>
+        <button class="btn btn-line" id="btn-reset" type="button">Undo my edits</button>
+      </div>
+      <p class="status" id="save-status"></p>
+      <details style="margin-top:14px">
+        <summary style="cursor:pointer;font-weight:700">Publish to my GitHub repo (optional)</summary>
+        <p class="hint" style="margin-top:8px">Your token is saved only in this browser (localStorage) and is sent only to GitHub. Use a fine-grained token limited to this one repo with "Contents: Read and write".</p>
+        <div class="row2">
+          <div><label for="gh-owner">GitHub owner</label><input type="text" id="gh-owner" autocapitalize="off"></div>
+          <div><label for="gh-repo">Repository</label><input type="text" id="gh-repo" autocapitalize="off"></div>
+        </div>
+        <div class="row2">
+          <div><label for="gh-branch">Branch</label><input type="text" id="gh-branch" value="main"></div>
+          <div><label for="gh-path">Path to site-config.json in the repo</label><input type="text" id="gh-path" value="demos/puerto-escondido-joliet/site-config.json"></div>
+        </div>
+        <label for="gh-token">GitHub token</label><input type="password" id="gh-token" autocomplete="off">
+        <div class="actions">
+          <button class="btn btn-dark" id="btn-publish" type="button">Publish changes live</button>
+          <button class="btn btn-line" id="btn-forget" type="button">Forget token</button>
+        </div>
+        <p class="status" id="gh-status"></p>
+      </details>
+    </div>
+
+    <details class="guide" id="guide">
+      <summary>5-Minute Setup &amp; Ownership Guide</summary>
+      <h3>1. Put the site online for free (about 2 minutes)</h3>
+      <ol>
+        <li>Create a free account on GitHub Pages, Cloudflare Pages or Netlify.</li>
+        <li>Upload this site folder (it contains <code>index.html</code>, <code>site-config.json</code>, <code>edit.html</code> and the <code>assets</code> folder).</li>
+        <li>The host gives you a web address with free automatic HTTPS. There is no server, database or plugin to maintain or update.</li>
+      </ol>
+      <h3>2. Connect your own domain</h3>
+      <ol>
+        <li>In the host's settings, add your domain (for example <code>yourrestaurant.com</code>).</li>
+        <li>At your domain registrar, add the DNS record the host shows you. HTTPS turns on automatically.</li>
+      </ol>
+      <h3>3. Make changes any time</h3>
+      <ol>
+        <li>Open <code>edit.html</code> on your site (bookmark it).</li>
+        <li>Edit hours, phone, the specials banner, menu items, prices or photo captions. Check the preview.</li>
+        <li>Click <strong>Download site-config.json</strong> and upload it to your site folder, or use <strong>Publish changes live</strong> with your own GitHub token.</li>
+      </ol>
+      <h3>Security &amp; Anti-Hijack Protection</h3>
+      <ul>
+        <li><strong>Small attack surface:</strong> the site is plain files. There is no server code, database, admin login or plugin to exploit or keep patched. Hosting serves it over automatic HTTPS, and every page carries a strict Content-Security-Policy that only allows files from your own site (the editor may also reach api.github.com, and only when you press Publish).</li>
+        <li><strong>Protect the domain itself:</strong> most "site hijacks", like an expired domain or a domain taken over and pointed at gambling spam, happen at the registrar, not in the site files. At your domain registrar, turn on <strong>Domain Lock</strong> (transfer lock), turn on <strong>Auto-Renew</strong>, keep a current payment card and contact email, and turn on <strong>two-factor authentication (2FA)</strong>.</li>
+        <li><strong>Protect hosting:</strong> turn on 2FA for your GitHub or Cloudflare Pages account, and give any editor access token the smallest scope and an expiry date.</li>
+      </ul>
+      <h3>Why it needs no maintenance</h3>
+      <ul>
+        <li>The site is plain files. Nothing runs on a server, so there are no updates, plugins or databases.</li>
+        <li>Fonts and photos are stored with the site, so nothing breaks if an outside service changes.</li>
+        <li>Hosting on the free plans above costs nothing on a recurring basis. You own every file.</li>
+      </ul>
+    </details>
+  </div>
+
+  <div class="preview">
+    <div class="pv-card">
+      <div class="pv-head"><span>Live preview</span><span id="pv-state">Showing current site</span></div>
+      <iframe id="pv" title="Live preview of your site" src="./"></iframe>
+    </div>
+  </div>
+</div>
+
+<div class="bar">
+  <button class="btn btn-line" id="btn-preview-jump" type="button">Preview</button>
+  <button class="btn btn-accent" id="btn-download-3" type="button">Download<span class="lbl-long">&nbsp;site-config.json</span></button>
+</div>
+
+<script type="application/json" id="embedded-config">{"name": "Puerto Escondido", "slug": "puerto-escondido-joliet", "cuisine": "Mexican", "tagline": "Mexican restaurant at 509 N Chicago St in Joliet.", "about": "Puerto Escondido is a Mexican restaurant at 509 N Chicago St in Joliet, Illinois. Listed favorites include Mexican Style Machaca Eggs, Bistec A la Mexicana, the Taco Plate, Camarones and Guacamole with Chips.", "announcement": "", "phone": "(815) 727-5150", "email": "noeechavarrieta@yahoo.com", "facebook": "", "order_url": "", "address": {"street": "509 N Chicago St", "city": "Joliet", "state": "IL", "zip": "60432"}, "hours": [["Monday", "Closed"], ["Tuesday", "8 AM - 9 PM"], ["Wednesday", "8 AM - 9 PM"], ["Thursday", "8 AM - 9 PM"], ["Friday", "8 AM - 10 PM"], ["Saturday", "8 AM - 10 PM"], ["Sunday", "8 AM - 10 PM"]], "chips": ["Mexican"], "menu": [{"section": "Favorites", "note": "", "items": [{"name": "Mexican Style Machaca Eggs", "desc": "", "price": ""}, {"name": "Bistec A la Mexicana", "desc": "", "price": ""}, {"name": "Taco Plate", "desc": "", "price": ""}, {"name": "Camarones", "desc": "", "price": ""}, {"name": "Steak", "desc": "", "price": ""}, {"name": "Guacamole with Chips", "desc": "", "price": ""}]}], "menu_note": "Customers' favorites listed on Restaurantji, checked Dec 20, 2026. No prices were published, so none are shown.", "hero_image": "puerto-storefront.jpg", "hero_alt": "The Puerto Escondido storefront in Joliet, Illinois", "gallery": [{"img": "puerto-bar.jpg", "caption": "Bar and dining room"}, {"img": "puerto-mexican-plate.jpg", "caption": "Mexican plate"}, {"img": "puerto-rice-beans.jpg", "caption": "Rice, beans and grilled meat"}, {"img": "puerto-camarones.jpg", "caption": "Camarones plate"}], "gallery_note": "", "maps": {"apple": "https://maps.apple.com/?q=Puerto+Escondido%2C+509+N+Chicago+St%2C+Joliet%2C+IL+60432", "osm": "https://www.openstreetmap.org/search?query=509+N+Chicago+St%2C+Joliet%2C+IL+60432"}, "theme": {"bg": "#F5F8F3", "surface": "#FFFFFF", "surface_alt": "#E6EFE3", "ink": "#16201A", "muted": "#52635A", "accent": "#2E6B3E", "accent_soft": "#DDEEDD", "dark": "#0F1D14"}, "photo_source_note": "Publicly posted photos via Restaurantji", "sources": ["https://www.allbiz.com/business/puerto-escondido_6J-815-727-5150", "https://www.restaurantji.com/il/joliet/puerto-escondido-/"], "verified_on": "Dec 20, 2026"}</script>
+<script>
+(function(){
+  var SLUG="puerto-escondido-joliet", DRAFT_KEY="ouvia-draft-"+SLUG, GH_KEY="ouvia-gh-"+SLUG;
+  var cfg=null, original=null, dirty=false;
+  function $(id){return document.getElementById(id);}
+  function clone(o){return JSON.parse(JSON.stringify(o));}
+  function safeImg(n){n=String(n==null?"":n).trim();return /^[A-Za-z0-9][A-Za-z0-9._-]*\.(jpe?g|png|webp)$/i.test(n)&&n.indexOf("..")<0?n:"";}
+  function safeUrl(u){u=String(u==null?"":u).trim();return /^https?:\/\//i.test(u);}
+  function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+  function setStatus(id,msg,cls){var el=$(id);el.textContent=msg;el.className="status "+(cls||"");}
+  function markDirty(){dirty=true;$("dirty-flag").textContent="Unsaved edits (download or publish to keep them)";$("dirty-flag").className="dirty";
+    try{localStorage.setItem(DRAFT_KEY,JSON.stringify(cfg));}catch(e){} updatePreview();}
+  function markClean(msg){dirty=false;$("dirty-flag").textContent=msg||"All changes saved in this browser";$("dirty-flag").className="";}
+
+  function updatePreview(){
+    var f=$("pv");
+    try{ if(f.contentWindow && f.contentWindow.OUVIARender){ f.contentWindow.OUVIARender(clone(cfg)); $("pv-state").textContent=dirty?"Showing your edits (not live yet)":"Showing current site"; } }catch(e){}
+  }
+  $("pv").addEventListener("load",updatePreview);
+
+  function bindText(id,get,set){
+    var el=$(id); el.value=get()||"";
+    el.oninput=function(){ set(el.value); markDirty(); };
+  }
+
+  function renderHours(){
+    var box=$("hours-edit"); box.innerHTML="";
+    (cfg.hours||[]).forEach(function(h,i){
+      var row=document.createElement("div"); row.className="hrow";
+      var sp=document.createElement("span"); sp.textContent=h[0]; row.appendChild(sp);
+      var hi=document.createElement("input"); hi.type="text"; hi.setAttribute("aria-label",h[0]+" hours"); row.appendChild(hi);
+      var inp=row.querySelector("input"); inp.value=h[1];
+      inp.oninput=function(){ cfg.hours[i][1]=inp.value; markDirty(); };
+      box.appendChild(row);
+    });
+  }
+  function move(arr,i,d){ var j=i+d; if(j<0||j>=arr.length) return; var t=arr[i]; arr[i]=arr[j]; arr[j]=t; }
+  function actBtn(label,cls,fn,title){ var b=document.createElement("button"); b.type="button"; b.className="btn btn-sm "+cls; b.textContent=label; if(title) b.title=title; b.onclick=fn; return b; }
+
+  function renderMenu(){
+    var box=$("menu-edit"); box.innerHTML="";
+    (cfg.menu||[]).forEach(function(sec,si){
+      var wrap=document.createElement("div"); wrap.className="msec";
+      var head=document.createElement("div"); head.className="msec-head";
+      var name=document.createElement("input"); name.type="text"; name.value=sec.section||""; name.setAttribute("aria-label","Section name");
+      name.oninput=function(){ sec.section=name.value; markDirty(); };
+      var acts=document.createElement("div"); acts.className="acts";
+      acts.appendChild(actBtn("\u2191","btn-line",function(){ move(cfg.menu,si,-1); markDirty(); renderMenu(); },"Move section up"));
+      acts.appendChild(actBtn("\u2193","btn-line",function(){ move(cfg.menu,si,1); markDirty(); renderMenu(); },"Move section down"));
+      acts.appendChild(actBtn("Delete","btn-danger",function(){ if(confirm("Delete the section \""+(sec.section||"")+"\" and its dishes?")){ cfg.menu.splice(si,1); markDirty(); renderMenu(); } }));
+      head.appendChild(name); head.appendChild(acts); wrap.appendChild(head);
+      (sec.items||[]).forEach(function(it,ii){
+        var row=document.createElement("div"); row.className="irow";
+        var n=document.createElement("input"); n.type="text"; n.placeholder="Dish name"; n.value=it.name||""; n.oninput=function(){ it.name=n.value; markDirty(); };
+        var d=document.createElement("input"); d.type="text"; d.className="idesc"; d.placeholder="Description (optional)"; d.value=it.desc||""; d.oninput=function(){ it.desc=d.value; markDirty(); };
+        var p=document.createElement("input"); p.type="text"; p.placeholder="Price"; p.value=it.price||""; p.oninput=function(){ it.price=p.value; markDirty(); };
+        var a=document.createElement("div"); a.className="acts";
+        a.appendChild(actBtn("\u2191","btn-line",function(){ move(sec.items,ii,-1); markDirty(); renderMenu(); },"Move up"));
+        a.appendChild(actBtn("\u2193","btn-line",function(){ move(sec.items,ii,1); markDirty(); renderMenu(); },"Move down"));
+        a.appendChild(actBtn("\u2715","btn-danger",function(){ sec.items.splice(ii,1); markDirty(); renderMenu(); },"Delete dish"));
+        row.appendChild(n); row.appendChild(d); row.appendChild(p); row.appendChild(a); wrap.appendChild(row);
+      });
+      var add=actBtn("+ Add dish","btn-soft",function(){ sec.items=sec.items||[]; sec.items.push({name:"",desc:"",price:""}); markDirty(); renderMenu(); });
+      add.style.marginTop="10px"; wrap.appendChild(add);
+      box.appendChild(wrap);
+    });
+  }
+  $("btn-add-section").onclick=function(){ cfg.menu=cfg.menu||[]; cfg.menu.push({section:"New section",note:"",items:[]}); markDirty(); renderMenu(); };
+
+  function renderPhotos(){
+    var box=$("photos-edit"); box.innerHTML="";
+    (cfg.gallery||[]).forEach(function(g,i){
+      var row=document.createElement("div"); row.className="prow";
+      var img=document.createElement("img"); if(safeImg(g.img)) img.src="../../assets/"+safeImg(g.img); img.alt="";
+      var fields=document.createElement("div");
+      var f=document.createElement("input"); f.type="text"; f.value=g.img||""; f.placeholder="photo-file.jpg"; f.setAttribute("aria-label","Photo file name");
+      f.oninput=function(){ g.img=f.value.trim(); if(safeImg(g.img)) img.src="../../assets/"+safeImg(g.img); else img.removeAttribute("src"); markDirty(); };
+      var c=document.createElement("input"); c.type="text"; c.value=g.caption||""; c.placeholder="Caption"; c.style.marginTop="6px"; c.setAttribute("aria-label","Photo caption");
+      c.oninput=function(){ g.caption=c.value; markDirty(); };
+      fields.appendChild(f); fields.appendChild(c);
+      var a=document.createElement("div"); a.className="acts";
+      a.appendChild(actBtn("\u2191","btn-line",function(){ move(cfg.gallery,i,-1); markDirty(); renderPhotos(); },"Move up"));
+      a.appendChild(actBtn("\u2193","btn-line",function(){ move(cfg.gallery,i,1); markDirty(); renderPhotos(); },"Move down"));
+      a.appendChild(actBtn("\u2715","btn-danger",function(){ cfg.gallery.splice(i,1); markDirty(); renderPhotos(); },"Remove photo"));
+      row.appendChild(img); row.appendChild(fields); row.appendChild(a); box.appendChild(row);
+    });
+  }
+  $("btn-add-photo").onclick=function(){ cfg.gallery=cfg.gallery||[]; cfg.gallery.push({img:"",caption:""}); markDirty(); renderPhotos(); };
+
+  function fillForm(){
+    cfg.address=cfg.address||{}; cfg.maps=cfg.maps||{};
+    bindText("f-name",function(){return cfg.name;},function(v){cfg.name=v;$("site-name").textContent=v;});
+    bindText("f-tagline",function(){return cfg.tagline;},function(v){cfg.tagline=v;});
+    bindText("f-about",function(){return cfg.about;},function(v){cfg.about=v;});
+    bindText("f-phone",function(){return cfg.phone;},function(v){cfg.phone=v;});
+    bindText("f-order",function(){return cfg.order_url;},function(v){cfg.order_url=v;});
+    bindText("f-street",function(){return cfg.address.street;},function(v){cfg.address.street=v;});
+    bindText("f-city",function(){return cfg.address.city;},function(v){cfg.address.city=v;});
+    bindText("f-state",function(){return cfg.address.state;},function(v){cfg.address.state=v;});
+    bindText("f-zip",function(){return cfg.address.zip;},function(v){cfg.address.zip=v;});
+    bindText("f-announce",function(){return cfg.announcement;},function(v){cfg.announcement=v;});
+    bindText("f-menunote",function(){return cfg.menu_note;},function(v){cfg.menu_note=v;});
+    bindText("f-hero",function(){return cfg.hero_image;},function(v){cfg.hero_image=v.trim();});
+    bindText("f-apple",function(){return cfg.maps.apple;},function(v){cfg.maps.apple=v.trim();});
+    bindText("f-osm",function(){return cfg.maps.osm;},function(v){cfg.maps.osm=v.trim();});
+    $("site-name").textContent=cfg.name||"";
+    renderHours(); renderMenu(); renderPhotos(); updatePreview();
+  }
+
+  function configText(){ return JSON.stringify(cfg,null,2)+"\n"; }
+  function download(){
+    var blob=new Blob([configText()],{type:"application/json"});
+    var a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download="site-config.json";
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    setTimeout(function(){ URL.revokeObjectURL(a.href); },1000);
+    markClean("Downloaded site-config.json. Upload it to your site folder to go live.");
+    setStatus("save-status","Downloaded site-config.json. Upload it to your site folder, replacing the old file.","ok");
+  }
+  ["btn-download","btn-download-2","btn-download-3"].forEach(function(id){ $(id).onclick=download; });
+  $("btn-preview-jump").onclick=function(){ document.querySelector(".preview").scrollIntoView({behavior:"smooth"}); };
+  $("btn-reset").onclick=function(){
+    if(!confirm("Undo all edits and go back to the published site-config.json?")) return;
+    try{ localStorage.removeItem(DRAFT_KEY); }catch(e){}
+    cfg=clone(original); markClean(); fillForm();
+  };
+  window.addEventListener("beforeunload",function(ev){ if(dirty){ ev.preventDefault(); ev.returnValue=""; } });
+
+  // GitHub publishing (token stays in this browser only)
+  function loadGH(){
+    try{ var s=JSON.parse(localStorage.getItem(GH_KEY)||"{}");
+      if(s.owner) $("gh-owner").value=s.owner; if(s.repo) $("gh-repo").value=s.repo;
+      if(s.branch) $("gh-branch").value=s.branch; if(s.path) $("gh-path").value=s.path; if(s.token) $("gh-token").value=s.token;
+    }catch(e){}
+  }
+  function b64(str){ var bytes=new TextEncoder().encode(str), bin=""; for(var i=0;i<bytes.length;i++) bin+=String.fromCharCode(bytes[i]); return btoa(bin); }
+  $("btn-forget").onclick=function(){ try{ localStorage.removeItem(GH_KEY); }catch(e){} $("gh-token").value=""; setStatus("gh-status","Token removed from this browser.","ok"); };
+  $("btn-publish").onclick=function(){
+    var owner=$("gh-owner").value.trim(), repo=$("gh-repo").value.trim(), branch=$("gh-branch").value.trim()||"main";
+    var path=$("gh-path").value.trim().replace(/^\/+/,""), token=$("gh-token").value.trim();
+    if(!owner||!repo||!path||!token){ setStatus("gh-status","Fill in owner, repository, path and token.","err"); return; }
+    try{ localStorage.setItem(GH_KEY,JSON.stringify({owner:owner,repo:repo,branch:branch,path:path,token:token})); }catch(e){}
+    var url="https://api.github.com/repos/"+encodeURIComponent(owner)+"/"+encodeURIComponent(repo)+"/contents/"+path.split("/").map(encodeURIComponent).join("/");
+    var headers={Authorization:"Bearer "+token,Accept:"application/vnd.github+json"};
+    setStatus("gh-status","Publishing...");
+    fetch(url+"?ref="+encodeURIComponent(branch),{headers:headers,cache:"no-store"}).then(function(r){
+      if(r.status===404) return null; if(!r.ok) throw new Error("GitHub said "+r.status+(r.status===401?" (check the token)":"")); return r.json();
+    }).then(function(cur){
+      var body={message:"Update site content from Owner Editor",content:b64(configText()),branch:branch};
+      if(cur && cur.sha) body.sha=cur.sha;
+      return fetch(url,{method:"PUT",headers:headers,body:JSON.stringify(body)});
+    }).then(function(r){
+      if(!r.ok) return r.json().then(function(j){ throw new Error("GitHub said "+r.status+": "+(j.message||"")); });
+      try{ localStorage.removeItem(DRAFT_KEY); }catch(e){}
+      markClean("Published. Your host usually shows the change within a minute.");
+      setStatus("gh-status","Published. Your host usually shows the change within a minute.","ok");
+    }).catch(function(err){ setStatus("gh-status","Could not publish: "+err.message,"err"); });
+  };
+
+  function start(published){
+    original=clone(published); cfg=clone(published);
+    try{ var d=localStorage.getItem(DRAFT_KEY); if(d){ var dd=JSON.parse(d); if(JSON.stringify(dd)!==JSON.stringify(published)){ cfg=dd; dirty=true; } } }catch(e){}
+    fillForm(); loadGH();
+    if(dirty){ $("dirty-flag").textContent="Restored unsaved edits from this browser"; $("dirty-flag").className="dirty"; updatePreview(); }
+  }
+  var embedded=JSON.parse($("embedded-config").textContent);
+  if(window.fetch && location.protocol.indexOf("http")===0){
+    fetch("site-config.json",{cache:"no-cache"}).then(function(r){ if(!r.ok) throw new Error(); return r.json(); }).then(start).catch(function(){ start(embedded); });
+  } else start(embedded);
+})();
+</script>
+<div class="ouvia-claim" id="ouvia-claim" style="max-width:1180px;margin:24px auto;padding:16px;border:1px solid var(--line);border-radius:14px;text-align:center;font-size:14px">
+  <strong>Like this site?</strong> $750 one time, you own 100% of it, hosting is $0.
+  <a id="stripe-checkout" href="https://buy.stripe.com/eVqbJ1ef7aoRgUi1xtbAs00" rel="noopener" style="font-weight:700;color:var(--accent)">Get this site for $750 &rarr;</a>
+  &middot; Questions? <a href="mailto:ouviaweb@outlook.com?subject=Website%20preview" style="color:var(--accent);font-weight:700">ouviaweb@outlook.com</a>
+</div>
+</body>
+</html>

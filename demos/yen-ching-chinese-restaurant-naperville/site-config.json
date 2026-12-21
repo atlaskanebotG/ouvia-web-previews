@@ -1,0 +1,125 @@
+{
+  "name": "Yen Ching Chinese Restaurant",
+  "slug": "yen-ching-chinese-restaurant-naperville",
+  "cuisine": "Chinese",
+  "tagline": "Chinese restaurant at 511 W 87th St in Naperville.",
+  "about": "Yen Ching Chinese Restaurant is at 511 W 87th St in Naperville, Illinois. Its homepage lists dishes such as BBQ Pork With Peapods, Sweet & Sour Shrimp, Mapo Tofu, Sesame Chicken and General Tso Chicken.",
+  "announcement": "",
+  "phone": "(630) 416-1991",
+  "email": "yenchingnaperville@gmail.com",
+  "facebook": "",
+  "order_url": "",
+  "address": {
+    "street": "511 W 87th St",
+    "city": "Naperville",
+    "state": "IL",
+    "zip": "60565"
+  },
+  "hours": [
+    [
+      "Monday",
+      "3 PM - 8:30 PM"
+    ],
+    [
+      "Tuesday",
+      "11 AM - 8:30 PM"
+    ],
+    [
+      "Wednesday",
+      "11 AM - 8:30 PM"
+    ],
+    [
+      "Thursday",
+      "11 AM - 8:30 PM"
+    ],
+    [
+      "Friday",
+      "11 AM - 9:30 PM"
+    ],
+    [
+      "Saturday",
+      "2 PM - 9:30 PM"
+    ],
+    [
+      "Sunday",
+      "2 PM - 8:30 PM"
+    ]
+  ],
+  "chips": [
+    "Chinese restaurant"
+  ],
+  "menu": [
+    {
+      "section": "Menu",
+      "note": "",
+      "items": [
+        {
+          "name": "BBQ Pork With Peapods",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Sweet & Sour Shrimp",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Mapo Tofu",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Sesame Chicken",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "General Tso Chicken",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Chicken Almond Ding",
+          "desc": "",
+          "price": ""
+        }
+      ]
+    }
+  ],
+  "menu_note": "Dishes listed on yenchingrest.com, checked Dec 20, 2026. No prices were published, so none are shown.",
+  "hero_image": "yenching-storefront.jpg",
+  "hero_alt": "The Yen Ching storefront in Naperville, Illinois",
+  "gallery": [
+    {
+      "img": "yenching-fried-rice.jpg",
+      "caption": "Fried rice"
+    },
+    {
+      "img": "yenching-pork.jpg",
+      "caption": "Pork dish"
+    }
+  ],
+  "gallery_note": "",
+  "maps": {
+    "apple": "https://maps.apple.com/?q=Yen+Ching+Chinese+Restaurant%2C+511+W+87th+St%2C+Naperville%2C+IL+60565",
+    "osm": "https://www.openstreetmap.org/search?query=511+W+87th+St%2C+Naperville%2C+IL+60565"
+  },
+  "theme": {
+    "bg": "#FBF7F5",
+    "surface": "#FFFFFF",
+    "surface_alt": "#F3E7E3",
+    "ink": "#1E1513",
+    "muted": "#6B5650",
+    "accent": "#A3201E",
+    "accent_soft": "#F8E1DE",
+    "dark": "#1A0F0D"
+  },
+  "photo_source_note": "Publicly posted photos via Restaurantji",
+  "sources": [
+    "https://www.allbiz.com/business/yen-ching-chinese-restaurant_8f-630-416-1991",
+    "http://www.yenchingrest.com/",
+    "http://www.yenchingrest.com/contact.html",
+    "https://www.restaurantji.com/il/naperville/yen-ching-chinese-restaurant-/"
+  ],
+  "verified_on": "Dec 20, 2026"
+}

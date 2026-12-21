@@ -1,0 +1,146 @@
+{
+  "name": "New China Hut",
+  "slug": "new-china-hut-oswego",
+  "cuisine": "Chinese, Szechwan & Cantonese",
+  "tagline": "Chinese take-out at 1045 Station Dr in Oswego.",
+  "about": "New China Hut is a Chinese restaurant at 1045 Station Dr #B5 in Oswego, Illinois, with a second location in Aurora at 140 S River St. The Oswego menu includes Egg Rolls, Chicken Wings, Sesame Chicken, Orange Beef and Sweet & Sour Chicken.",
+  "announcement": "",
+  "phone": "(630) 554-5757",
+  "email": "l.tan@newchinahut.com",
+  "facebook": "",
+  "order_url": "",
+  "address": {
+    "street": "1045 Station Dr #B5",
+    "city": "Oswego",
+    "state": "IL",
+    "zip": "60543"
+  },
+  "hours": [
+    [
+      "Monday",
+      "Closed"
+    ],
+    [
+      "Tuesday",
+      "11:30 AM - 8:45 PM"
+    ],
+    [
+      "Wednesday",
+      "11:30 AM - 8:45 PM"
+    ],
+    [
+      "Thursday",
+      "11:30 AM - 8:45 PM"
+    ],
+    [
+      "Friday",
+      "11:30 AM - 9:30 PM"
+    ],
+    [
+      "Saturday",
+      "11:30 AM - 9:30 PM"
+    ],
+    [
+      "Sunday",
+      "1 - 9 PM"
+    ]
+  ],
+  "chips": [
+    "Szechwan & Cantonese",
+    "Oswego location"
+  ],
+  "menu": [
+    {
+      "section": "Appetizers",
+      "note": "",
+      "items": [
+        {
+          "name": "Egg Rolls (2)",
+          "desc": "",
+          "price": "$5.55"
+        },
+        {
+          "name": "Chicken Teriyaki Sticks (5)",
+          "desc": "",
+          "price": "$9.25"
+        },
+        {
+          "name": "Chicken Wings (6)",
+          "desc": "",
+          "price": "$10.25"
+        }
+      ]
+    },
+    {
+      "section": "Entrees",
+      "note": "",
+      "items": [
+        {
+          "name": "Sesame Chicken",
+          "desc": "",
+          "price": "$12.45 (sm) / $15.45 (lg)"
+        },
+        {
+          "name": "Orange Beef",
+          "desc": "",
+          "price": "$13.45 (sm) / $16.75 (lg)"
+        },
+        {
+          "name": "Mongolian Beef",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Sweet & Sour Chicken",
+          "desc": "",
+          "price": "$12.65 (sm) / $15.55 (lg)"
+        },
+        {
+          "name": "Jumbo Shrimp Fried Rice",
+          "desc": "",
+          "price": ""
+        }
+      ]
+    }
+  ],
+  "menu_note": "Taken from the Oswego location menu image on newchinahut.com, checked Dec 20, 2026. Items without a listed price are shown without one.",
+  "hero_image": "newchinahut-inside.jpg",
+  "hero_alt": "Inside New China Hut in Oswego, Illinois",
+  "gallery": [
+    {
+      "img": "newchinahut-counter.jpg",
+      "caption": "Counter and menu board"
+    },
+    {
+      "img": "newchinahut-dumplings.jpg",
+      "caption": "Dumplings"
+    },
+    {
+      "img": "newchinahut-sweet-sour.jpg",
+      "caption": "Sweet and sour dish"
+    }
+  ],
+  "gallery_note": "",
+  "maps": {
+    "apple": "https://maps.apple.com/?q=New+China+Hut%2C+1045+Station+Dr+%23B5%2C+Oswego%2C+IL+60543",
+    "osm": "https://www.openstreetmap.org/search?query=1045+Station+Dr+%23B5%2C+Oswego%2C+IL+60543"
+  },
+  "theme": {
+    "bg": "#FBF8F2",
+    "surface": "#FFFFFF",
+    "surface_alt": "#F1EBDD",
+    "ink": "#1D1912",
+    "muted": "#665E50",
+    "accent": "#8A5A12",
+    "accent_soft": "#F5E8CF",
+    "dark": "#1A150C"
+  },
+  "photo_source_note": "Publicly posted photos via Restaurantji",
+  "sources": [
+    "https://www.allbiz.com/business/new-china-hut-630-554-5757",
+    "http://newchinahut.com",
+    "http://newchinahut.com/no3menu.html",
+    "https://www.restaurantji.com/il/oswego/new-china-hut-/"
+  ],
+  "verified_on": "Dec 20, 2026"
+}
