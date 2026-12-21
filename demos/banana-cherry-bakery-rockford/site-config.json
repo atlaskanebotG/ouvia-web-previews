@@ -1,0 +1,148 @@
+{
+  "name": "Banana Cherry Bakery",
+  "slug": "banana-cherry-bakery-rockford",
+  "cuisine": "Bakery & pastries",
+  "tagline": "Croissants, cinnamon rolls, pastries and muffins at 1274 S Alpine Rd in Rockford.",
+  "about": "Banana Cherry Bakery is a bakery at 1274 South Alpine Road in Rockford, Illinois. Customer favorites include croissants, almond croissants, ham and cheese croissants, cinnamon walnut rolls, chocolate chip cookies and biscuits and gravy.",
+  "announcement": "",
+  "phone": "(815) 977-4547",
+  "email": "bananacherrybakery@gmail.com",
+  "facebook": "",
+  "order_url": "",
+  "address": {
+    "street": "1274 S Alpine Rd",
+    "city": "Rockford",
+    "state": "IL",
+    "zip": "61108"
+  },
+  "hours": [
+    [
+      "Monday",
+      "Closed"
+    ],
+    [
+      "Tuesday",
+      "Closed"
+    ],
+    [
+      "Wednesday",
+      "Closed"
+    ],
+    [
+      "Thursday",
+      "7:30 AM - 1 PM"
+    ],
+    [
+      "Friday",
+      "7:30 AM - 1 PM"
+    ],
+    [
+      "Saturday",
+      "9 AM - 2 PM"
+    ],
+    [
+      "Sunday",
+      "Closed"
+    ]
+  ],
+  "chips": [
+    "Croissants",
+    "Pastries",
+    "Bakery"
+  ],
+  "menu": [
+    {
+      "section": "Customer favorites",
+      "note": "",
+      "items": [
+        {
+          "name": "Almond Chocolate Croissant",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Ham & Cheese Croissant",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Bacon Cheddar Croissant",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Almond Maple Croissant",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Morning Bun",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Chocolate Croissant",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Cinnamon Walnut Roll",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Chocolate Chip Cookie",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Biscuits and Gravy",
+          "desc": "",
+          "price": ""
+        }
+      ]
+    }
+  ],
+  "menu_note": "Menu highlights from the restaurant's public Restaurantji listing (Customers' Favorites), checked Dec 21, 2026. No prices were published, so none are shown.",
+  "hero_image": "bananacherry-exterior.jpg",
+  "hero_alt": "The Banana Cherry Bakery building in Rockford",
+  "gallery": [
+    {
+      "img": "bananacherry-pastries.jpg",
+      "caption": "Powdered pastries"
+    },
+    {
+      "img": "bananacherry-cinnamon-rolls.jpg",
+      "caption": "Cinnamon rolls"
+    },
+    {
+      "img": "bananacherry-almond-croissant.jpg",
+      "caption": "Almond croissant"
+    },
+    {
+      "img": "bananacherry-interior.jpg",
+      "caption": "Inside the bakery"
+    }
+  ],
+  "gallery_note": "",
+  "maps": {
+    "apple": "https://maps.apple.com/?q=Banana+Cherry+Bakery%2C+1274+S+Alpine+Rd%2C+Rockford%2C+IL+61108",
+    "osm": "https://www.openstreetmap.org/search?query=1274+S+Alpine+Rd%2C+Rockford%2C+IL+61108"
+  },
+  "theme": {
+    "bg": "#FBF8F2",
+    "surface": "#FFFFFF",
+    "surface_alt": "#F1EBDD",
+    "ink": "#1D1912",
+    "muted": "#665E50",
+    "accent": "#8A5A12",
+    "accent_soft": "#F5E8CF",
+    "dark": "#1A150C"
+  },
+  "photo_source_note": "Publicly posted photos via Restaurantji",
+  "sources": [
+    "https://www.gorockford.com/listing/banana-cherry-bakery/934/",
+    "https://www.restaurantji.com/il/rockford/banana-cherry-bakery-/"
+  ],
+  "verified_on": "Dec 21, 2026"
+}

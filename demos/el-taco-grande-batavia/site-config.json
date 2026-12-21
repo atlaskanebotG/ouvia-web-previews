@@ -1,0 +1,148 @@
+{
+  "name": "El Taco Grande",
+  "slug": "el-taco-grande-batavia",
+  "cuisine": "Mexican restaurant & tequila bar",
+  "tagline": "Regional Mexican dishes, big burritos and a tequila bar at 6 N River St in Batavia.",
+  "about": "El Taco Grande is a Mexican restaurant at 6 North River Street in Batavia, Illinois, with a tequila bar and an outdoor patio. Its listing mentions regional recipes, massive burritos such as the Diablo Burrito, the tamale dinner and the Oaxaca Steak dinner.",
+  "announcement": "",
+  "phone": "(630) 454-4073",
+  "email": "info@eltacograndebatavia.com",
+  "facebook": "",
+  "order_url": "",
+  "address": {
+    "street": "6 N River St",
+    "city": "Batavia",
+    "state": "IL",
+    "zip": "60510"
+  },
+  "hours": [
+    [
+      "Monday",
+      "Closed"
+    ],
+    [
+      "Tuesday",
+      "11 AM - 9 PM"
+    ],
+    [
+      "Wednesday",
+      "11 AM - 9 PM"
+    ],
+    [
+      "Thursday",
+      "11 AM - 9 PM"
+    ],
+    [
+      "Friday",
+      "11 AM - 9:30 PM"
+    ],
+    [
+      "Saturday",
+      "11 AM - 9:30 PM"
+    ],
+    [
+      "Sunday",
+      "11 AM - 8 PM"
+    ]
+  ],
+  "chips": [
+    "Tequila bar",
+    "Outdoor patio",
+    "Regional Mexican"
+  ],
+  "menu": [
+    {
+      "section": "Customer favorites",
+      "note": "",
+      "items": [
+        {
+          "name": "Enchiladas De Mole",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Diablo Burrito",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Zapata Dinner",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Queso Poblano",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Steak Tacos",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Carne Asada",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Taco Grande",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Steak Taco Dinner",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Chips and Salsa",
+          "desc": "",
+          "price": ""
+        }
+      ]
+    }
+  ],
+  "menu_note": "Menu highlights from the restaurant's public Restaurantji listing (Customers' Favorites), checked Dec 21, 2026. No prices were published, so none are shown.",
+  "hero_image": "taco-grande-patio.jpg",
+  "hero_alt": "The El Taco Grande patio with string lights in Batavia",
+  "gallery": [
+    {
+      "img": "taco-grande-front.jpg",
+      "caption": "Front of El Taco Grande"
+    },
+    {
+      "img": "taco-grande-bar.jpg",
+      "caption": "The bar"
+    },
+    {
+      "img": "taco-grande-tacos.jpg",
+      "caption": "Tacos"
+    },
+    {
+      "img": "taco-grande-plate.jpg",
+      "caption": "Plated dish"
+    }
+  ],
+  "gallery_note": "",
+  "maps": {
+    "apple": "https://maps.apple.com/?q=El+Taco+Grande%2C+6+N+River+St%2C+Batavia%2C+IL+60510",
+    "osm": "https://www.openstreetmap.org/search?query=6+N+River+St%2C+Batavia%2C+IL+60510"
+  },
+  "theme": {
+    "bg": "#FAF6F0",
+    "surface": "#FFFFFF",
+    "surface_alt": "#F2EAE0",
+    "ink": "#1F1814",
+    "muted": "#685B52",
+    "accent": "#A8421B",
+    "accent_soft": "#F7E5DB",
+    "dark": "#1B130F"
+  },
+  "photo_source_note": "Publicly posted photos via Restaurantji",
+  "sources": [
+    "https://www.enjoyaurora.com/listing/el-taco-grande/434/",
+    "https://www.restaurantji.com/il/batavia/el-taco-grande-/"
+  ],
+  "verified_on": "Dec 21, 2026"
+}

@@ -1,0 +1,148 @@
+{
+  "name": "Taqueria El Sazon",
+  "slug": "taqueria-el-sazon-batavia",
+  "cuisine": "Mexican taqueria",
+  "tagline": "Tacos, tortas, burritos and tostadas at 8 N Island Ave in downtown Batavia.",
+  "about": "Taqueria El Sazon is a Mexican restaurant at 8 North Island Avenue in Batavia, Illinois, near the downtown riverwalk, with outdoor seating. The menu features tacos, tortas, burritos, tostadas and ceviche.",
+  "announcement": "",
+  "phone": "(630) 454-4526",
+  "email": "info@taqueriaelsazon.net",
+  "facebook": "",
+  "order_url": "",
+  "address": {
+    "street": "8 N Island Ave",
+    "city": "Batavia",
+    "state": "IL",
+    "zip": "60510"
+  },
+  "hours": [
+    [
+      "Monday",
+      "Closed"
+    ],
+    [
+      "Tuesday",
+      "10 AM - 10 PM"
+    ],
+    [
+      "Wednesday",
+      "10 AM - 10 PM"
+    ],
+    [
+      "Thursday",
+      "10 AM - 10 PM"
+    ],
+    [
+      "Friday",
+      "10 AM - 10 PM"
+    ],
+    [
+      "Saturday",
+      "10 AM - 10 PM"
+    ],
+    [
+      "Sunday",
+      "11 AM - 9 PM"
+    ]
+  ],
+  "chips": [
+    "Tacos",
+    "Tortas",
+    "Outdoor seating"
+  ],
+  "menu": [
+    {
+      "section": "Customer favorites",
+      "note": "",
+      "items": [
+        {
+          "name": "Tacos De Carne Asada",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Chorizo Tacos Al Pastor",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Marinated Steak Torta",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Steak Tacos and Cheese",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Carne A la Tampiqueña",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Pastor Tostada",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Tostada Mexicana",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Huevos A la Mexicana",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Guacamole with Chips",
+          "desc": "",
+          "price": ""
+        }
+      ]
+    }
+  ],
+  "menu_note": "Menu highlights from the restaurant's public Restaurantji listing (Customers' Favorites), checked Dec 21, 2026. No prices were published, so none are shown.",
+  "hero_image": "sazon-storefront.jpg",
+  "hero_alt": "Taqueria El Sazon storefront in Batavia",
+  "gallery": [
+    {
+      "img": "sazon-tacos.jpg",
+      "caption": "Tacos with rice and beans"
+    },
+    {
+      "img": "sazon-torta.jpg",
+      "caption": "Torta cut in half"
+    },
+    {
+      "img": "sazon-taco-tray.jpg",
+      "caption": "Taco tray"
+    },
+    {
+      "img": "sazon-storefront-parking.jpg",
+      "caption": "Storefront and parking lot"
+    }
+  ],
+  "gallery_note": "",
+  "maps": {
+    "apple": "https://maps.apple.com/?q=Taqueria+El+Sazon%2C+8+N+Island+Ave%2C+Batavia%2C+IL+60510",
+    "osm": "https://www.openstreetmap.org/search?query=8+N+Island+Ave%2C+Batavia%2C+IL+60510"
+  },
+  "theme": {
+    "bg": "#F5F8F3",
+    "surface": "#FFFFFF",
+    "surface_alt": "#E6EFE3",
+    "ink": "#16201A",
+    "muted": "#52635A",
+    "accent": "#2E6B3E",
+    "accent_soft": "#DDEEDD",
+    "dark": "#0F1D14"
+  },
+  "photo_source_note": "Publicly posted photos via Restaurantji",
+  "sources": [
+    "https://www.enjoyaurora.com/listing/taqueria-el-sazon/464/",
+    "https://www.restaurantji.com/il/batavia/taqueria-el-sazon-/"
+  ],
+  "verified_on": "Dec 21, 2026"
+}

@@ -1,0 +1,148 @@
+{
+  "name": "Tortacos Soto",
+  "slug": "tortacos-soto-rockford",
+  "cuisine": "Mexican, flautas & tacos",
+  "tagline": "Flautas, tacos, tortas and enchiladas at 1138 Broadway in Rockford.",
+  "about": "Tortacos Soto is a Mexican restaurant at 1138 Broadway in Rockford, Illinois. Customer favorites include chicken flautas, flautas in green sauce, enchiladas verdes, mole enchiladas, beef head tacos, tacos de tripas and steak burritos.",
+  "announcement": "",
+  "phone": "(815) 963-6558",
+  "email": "tortacos.soto1138@gmail.com",
+  "facebook": "",
+  "order_url": "",
+  "address": {
+    "street": "1138 Broadway",
+    "city": "Rockford",
+    "state": "IL",
+    "zip": "61104"
+  },
+  "hours": [
+    [
+      "Monday",
+      "8 AM - 8 PM"
+    ],
+    [
+      "Tuesday",
+      "8 AM - 8 PM"
+    ],
+    [
+      "Wednesday",
+      "8 AM - 8 PM"
+    ],
+    [
+      "Thursday",
+      "8 AM - 8 PM"
+    ],
+    [
+      "Friday",
+      "8 AM - 8 PM"
+    ],
+    [
+      "Saturday",
+      "8 AM - 8 PM"
+    ],
+    [
+      "Sunday",
+      "8 AM - 8 PM"
+    ]
+  ],
+  "chips": [
+    "Flautas",
+    "Tacos",
+    "Tortas"
+  ],
+  "menu": [
+    {
+      "section": "Customer favorites",
+      "note": "",
+      "items": [
+        {
+          "name": "Chicken Flautas",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Wet Flautas on Green Sauce",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Enchiladas Verdes",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Mole Enchiladas",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Beef Head Tacos",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Tacos De Tripas",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Steak Burrito",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Chips and Salsa",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Guacamole",
+          "desc": "",
+          "price": ""
+        }
+      ]
+    }
+  ],
+  "menu_note": "Menu highlights from the restaurant's public Restaurantji listing (Customers' Favorites), checked Dec 21, 2026. No prices were published, so none are shown.",
+  "hero_image": "tortacos-storefront.jpg",
+  "hero_alt": "The Tortacos Soto storefront on Broadway in Rockford",
+  "gallery": [
+    {
+      "img": "tortacos-tacos.jpg",
+      "caption": "Tacos with lime"
+    },
+    {
+      "img": "tortacos-tacos-plate.jpg",
+      "caption": "Three tacos on a plate"
+    },
+    {
+      "img": "tortacos-stew.jpg",
+      "caption": "Stew"
+    },
+    {
+      "img": "tortacos-dining-room.jpg",
+      "caption": "Dining room"
+    }
+  ],
+  "gallery_note": "",
+  "maps": {
+    "apple": "https://maps.apple.com/?q=Tortacos+Soto%2C+1138+Broadway%2C+Rockford%2C+IL+61104",
+    "osm": "https://www.openstreetmap.org/search?query=1138+Broadway%2C+Rockford%2C+IL+61104"
+  },
+  "theme": {
+    "bg": "#FAF6F0",
+    "surface": "#FFFFFF",
+    "surface_alt": "#F2EAE0",
+    "ink": "#1F1814",
+    "muted": "#685B52",
+    "accent": "#A8421B",
+    "accent_soft": "#F7E5DB",
+    "dark": "#1B130F"
+  },
+  "photo_source_note": "Publicly posted photos via Restaurantji",
+  "sources": [
+    "https://www.gorockford.com/listing/tortacos-soto/216/",
+    "https://www.restaurantji.com/il/rockford/tortacos-soto-/"
+  ],
+  "verified_on": "Dec 21, 2026"
+}

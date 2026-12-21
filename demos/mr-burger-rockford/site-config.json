@@ -1,0 +1,133 @@
+{
+  "name": "Mr. Burger",
+  "slug": "mr-burger-rockford",
+  "cuisine": "Burgers, wings, gyros & tacos",
+  "tagline": "Burgers, wings, gyros and tacos at 605 W State St in Rockford.",
+  "about": "Mr. Burger is at 605 West State Street in Rockford, Illinois. Its storefront lists burgers, Maxwell Polish, wings and gyros, and customer favorites include the bacon cheeseburger meal, jerk salmon over rice, chicken tacos and gyros.",
+  "announcement": "",
+  "phone": "(815) 904-6102",
+  "email": "mrburger605@gmail.com",
+  "facebook": "",
+  "order_url": "",
+  "address": {
+    "street": "605 W State St",
+    "city": "Rockford",
+    "state": "IL",
+    "zip": "61102"
+  },
+  "hours": [
+    [
+      "Monday",
+      "10 AM - 6 PM"
+    ],
+    [
+      "Tuesday",
+      "10 AM - 6 PM"
+    ],
+    [
+      "Wednesday",
+      "10 AM - 6 PM"
+    ],
+    [
+      "Thursday",
+      "10 AM - 6 PM"
+    ],
+    [
+      "Friday",
+      "10 AM - 6 PM"
+    ],
+    [
+      "Saturday",
+      "Closed"
+    ],
+    [
+      "Sunday",
+      "Closed"
+    ]
+  ],
+  "chips": [
+    "Burgers",
+    "Wings",
+    "Gyros"
+  ],
+  "menu": [
+    {
+      "section": "Customer favorites",
+      "note": "",
+      "items": [
+        {
+          "name": "Bacon Cheeseburger Meal",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "7 Ounce Bacon & Cheese Burger with Fries",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Jerk Salmon over Rice",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Chicken Tacos",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Gyro",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "French Fries",
+          "desc": "",
+          "price": ""
+        }
+      ]
+    }
+  ],
+  "menu_note": "Menu highlights from the restaurant's public Restaurantji listing (Customers' Favorites), checked Dec 21, 2026. No prices were published, so none are shown.",
+  "hero_image": "mrburger-storefront.jpg",
+  "hero_alt": "The Mr. Burger storefront at 605 W State St in Rockford",
+  "gallery": [
+    {
+      "img": "mrburger-cheeseburger.jpg",
+      "caption": "Cheeseburger with bacon"
+    },
+    {
+      "img": "mrburger-burger-fries.jpg",
+      "caption": "Burger and fries"
+    },
+    {
+      "img": "mrburger-burger-basket.jpg",
+      "caption": "Burger basket with fries"
+    },
+    {
+      "img": "mrburger-tacos.jpg",
+      "caption": "Tacos"
+    }
+  ],
+  "gallery_note": "",
+  "maps": {
+    "apple": "https://maps.apple.com/?q=Mr.+Burger%2C+605+W+State+St%2C+Rockford%2C+IL+61102",
+    "osm": "https://www.openstreetmap.org/search?query=605+W+State+St%2C+Rockford%2C+IL+61102"
+  },
+  "theme": {
+    "bg": "#FBF7F5",
+    "surface": "#FFFFFF",
+    "surface_alt": "#F3E7E3",
+    "ink": "#1E1513",
+    "muted": "#6B5650",
+    "accent": "#A3201E",
+    "accent_soft": "#F8E1DE",
+    "dark": "#1A0F0D"
+  },
+  "photo_source_note": "Publicly posted photos via Restaurantji",
+  "sources": [
+    "https://www.gorockford.com/listing/mr-burger/3048/",
+    "https://www.restaurantji.com/il/rockford/mr-burger-/"
+  ],
+  "verified_on": "Dec 21, 2026"
+}

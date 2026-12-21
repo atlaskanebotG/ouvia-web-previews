@@ -1,0 +1,148 @@
+{
+  "name": "Batavia Diner 2",
+  "slug": "batavia-diner-2-batavia",
+  "cuisine": "Family diner, breakfast & lunch",
+  "tagline": "Family-run breakfast and lunch at 1055 Paramount Pkwy in Batavia: skillets, chilaquiles, tacos and gyros.",
+  "about": "Batavia Diner 2 is a family-owned, family-run diner at 1055 Paramount Parkway in Batavia, Illinois, serving breakfast and lunch. Customer favorites include the Gypsy Skillet, chorizo skillet, chilaquiles con huevo, tacos de carne asada, Philly cheese steak and gyros.",
+  "announcement": "",
+  "phone": "(630) 406-8224",
+  "email": "catering@bataviadiner2.com",
+  "facebook": "",
+  "order_url": "",
+  "address": {
+    "street": "1055 Paramount Pkwy",
+    "city": "Batavia",
+    "state": "IL",
+    "zip": "60510"
+  },
+  "hours": [
+    [
+      "Monday",
+      "7:30 AM - 2 PM"
+    ],
+    [
+      "Tuesday",
+      "7:30 AM - 2 PM"
+    ],
+    [
+      "Wednesday",
+      "7 AM - 2 PM"
+    ],
+    [
+      "Thursday",
+      "7 AM - 2 PM"
+    ],
+    [
+      "Friday",
+      "8 AM - 2 PM"
+    ],
+    [
+      "Saturday",
+      "Closed"
+    ],
+    [
+      "Sunday",
+      "Closed"
+    ]
+  ],
+  "chips": [
+    "Breakfast & lunch",
+    "Skillets",
+    "Family-run"
+  ],
+  "menu": [
+    {
+      "section": "Customer favorites",
+      "note": "",
+      "items": [
+        {
+          "name": "Gypsy Skillet",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Chorizo Skillet",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Chilaquiles Con Huevo",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Steak Chilaquiles",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Tacos De Carne Asada",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Philly Cheese Steak",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Topochico Burger",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Vienna Chicago Style Hot Dog",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Homemade Soups",
+          "desc": "",
+          "price": ""
+        }
+      ]
+    }
+  ],
+  "menu_note": "Menu highlights from the restaurant's public Restaurantji listing (Customers' Favorites), checked Dec 21, 2026. No prices were published, so none are shown.",
+  "hero_image": "bd2-dining-room.jpg",
+  "hero_alt": "Inside Batavia Diner 2",
+  "gallery": [
+    {
+      "img": "bd2-dining-room-booths.jpg",
+      "caption": "Dining room booths"
+    },
+    {
+      "img": "bd2-breakfast-plate.jpg",
+      "caption": "Breakfast plate with eggs and toast"
+    },
+    {
+      "img": "bd2-tacos.jpg",
+      "caption": "Tacos with cilantro, onion and lime"
+    },
+    {
+      "img": "bd2-french-toast-breakfast.jpg",
+      "caption": "French toast breakfast"
+    }
+  ],
+  "gallery_note": "",
+  "maps": {
+    "apple": "https://maps.apple.com/?q=Batavia+Diner+2%2C+1055+Paramount+Pkwy%2C+Batavia%2C+IL+60510",
+    "osm": "https://www.openstreetmap.org/search?query=1055+Paramount+Pkwy%2C+Batavia%2C+IL+60510"
+  },
+  "theme": {
+    "bg": "#FAF6F0",
+    "surface": "#FFFFFF",
+    "surface_alt": "#F2EAE0",
+    "ink": "#1F1814",
+    "muted": "#685B52",
+    "accent": "#A8421B",
+    "accent_soft": "#F7E5DB",
+    "dark": "#1B130F"
+  },
+  "photo_source_note": "Publicly posted photos via Restaurantji",
+  "sources": [
+    "https://www.enjoyaurora.com/listing/batavia-diner-2/714/",
+    "https://www.restaurantji.com/il/batavia/batavia-diner-/"
+  ],
+  "verified_on": "Dec 21, 2026"
+}

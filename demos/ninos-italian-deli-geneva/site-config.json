@@ -1,0 +1,130 @@
+{
+  "name": "Nino's Italian Deli",
+  "slug": "ninos-italian-deli-geneva",
+  "cuisine": "New York-style Italian deli",
+  "tagline": "New York-style Italian sandwiches on fresh bread at 17 N 4th St in downtown Geneva.",
+  "about": "Nino's Italian Deli is a New York-style Italian deli at 17 North 4th Street in Geneva, Illinois, serving fresh made bread and mozzarella with imported and local meats. Customer favorites include the Chicken Parm, Italian Hero, Tom Pickens, The Bambino, The Judge and My Hero.",
+  "announcement": "",
+  "phone": "(630) 402-0374",
+  "email": "ninossandwich@gmail.com",
+  "facebook": "",
+  "order_url": "",
+  "address": {
+    "street": "17 N 4th St",
+    "city": "Geneva",
+    "state": "IL",
+    "zip": "60134"
+  },
+  "hours": [
+    [
+      "Monday",
+      "10:30 AM - 7 PM"
+    ],
+    [
+      "Tuesday",
+      "10:30 AM - 7 PM"
+    ],
+    [
+      "Wednesday",
+      "10:30 AM - 7 PM"
+    ],
+    [
+      "Thursday",
+      "10:30 AM - 7 PM"
+    ],
+    [
+      "Friday",
+      "10:30 AM - 7 PM"
+    ],
+    [
+      "Saturday",
+      "10:30 AM - 5 PM"
+    ],
+    [
+      "Sunday",
+      "Closed"
+    ]
+  ],
+  "chips": [
+    "Italian deli",
+    "Fresh bread",
+    "Sandwiches"
+  ],
+  "menu": [
+    {
+      "section": "Customer favorites",
+      "note": "",
+      "items": [
+        {
+          "name": "Chicken Parm",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Italian Hero",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Tom Pickens",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "The Bambino",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Arthur Ave",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "The Judge",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "My Hero",
+          "desc": "",
+          "price": ""
+        }
+      ]
+    }
+  ],
+  "menu_note": "Menu highlights from the restaurant's public Restaurantji listing (Customers' Favorites), checked Dec 21, 2026. No prices were published, so none are shown.",
+  "hero_image": "ninos-storefront.jpg",
+  "hero_alt": "The Nino's Italian Deli storefront at 17 N 4th St in Geneva",
+  "gallery": [
+    {
+      "img": "ninos-sandwich.jpg",
+      "caption": "Italian sandwich in front of Nino's"
+    },
+    {
+      "img": "ninos-meatball-sandwich.jpg",
+      "caption": "Meatball sandwiches with melted cheese and sesame rolls"
+    }
+  ],
+  "gallery_note": "",
+  "maps": {
+    "apple": "https://maps.apple.com/?q=Nino%27s+Italian+Deli%2C+17+N+4th+St%2C+Geneva%2C+IL+60134",
+    "osm": "https://www.openstreetmap.org/search?query=17+N+4th+St%2C+Geneva%2C+IL+60134"
+  },
+  "theme": {
+    "bg": "#FBF7F5",
+    "surface": "#FFFFFF",
+    "surface_alt": "#F3E7E3",
+    "ink": "#1E1513",
+    "muted": "#6B5650",
+    "accent": "#A3201E",
+    "accent_soft": "#F8E1DE",
+    "dark": "#1A0F0D"
+  },
+  "photo_source_note": "Publicly posted photos via Restaurantji and the enjoyaurora.com listing",
+  "sources": [
+    "https://www.enjoyaurora.com/listing/ninos-italian-deli/1514/",
+    "https://www.restaurantji.com/il/geneva/nino-s-italian-deli-/"
+  ],
+  "verified_on": "Dec 21, 2026"
+}

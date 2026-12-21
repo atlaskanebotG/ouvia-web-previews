@@ -1,0 +1,144 @@
+{
+  "name": "Lao Kitchen",
+  "slug": "lao-kitchen-rockford",
+  "cuisine": "Laotian & Asian",
+  "tagline": "Laotian and Asian dishes at 1137 Broadway in Rockford: pho, larb, pad krapow and spring rolls.",
+  "about": "Lao Kitchen is a family-owned Laotian restaurant at 1137 Broadway in Rockford, Illinois. Customer favorites include pho, beef larb salad, pad krapow, fresh spring rolls, fried rice and chicken wings.",
+  "announcement": "",
+  "phone": "(779) 774-3043",
+  "email": "laokitchen815@gmail.com",
+  "facebook": "",
+  "order_url": "",
+  "address": {
+    "street": "1137 Broadway",
+    "city": "Rockford",
+    "state": "IL",
+    "zip": "61104"
+  },
+  "hours": [
+    [
+      "Monday",
+      "11 AM - 7 PM"
+    ],
+    [
+      "Tuesday",
+      "11 AM - 7 PM"
+    ],
+    [
+      "Wednesday",
+      "Closed"
+    ],
+    [
+      "Thursday",
+      "11 AM - 7 PM"
+    ],
+    [
+      "Friday",
+      "11 AM - 7 PM"
+    ],
+    [
+      "Saturday",
+      "11 AM - 7 PM"
+    ],
+    [
+      "Sunday",
+      "11 AM - 7 PM"
+    ]
+  ],
+  "chips": [
+    "Laotian",
+    "Pho",
+    "Family-owned"
+  ],
+  "menu": [
+    {
+      "section": "Customer favorites",
+      "note": "",
+      "items": [
+        {
+          "name": "Pho Beef",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Beef Larb Salad",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Pad Krapow",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Fresh Spring Rolls",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Fried Rice Chicken",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Fried Rice Shrimp",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Chicken Wings with Tomato Sauce",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Beef Jerky",
+          "desc": "",
+          "price": ""
+        }
+      ]
+    }
+  ],
+  "menu_note": "Menu highlights from the restaurant's public Restaurantji listing (Customers' Favorites), checked Dec 21, 2026. No prices were published, so none are shown.",
+  "hero_image": "lao-storefront.jpg",
+  "hero_alt": "The Lao Kitchen storefront on Broadway in Rockford",
+  "gallery": [
+    {
+      "img": "lao-noodles.jpg",
+      "caption": "Noodle stir-fry"
+    },
+    {
+      "img": "lao-grilled-meat.jpg",
+      "caption": "Grilled meat platter with dipping sauce"
+    },
+    {
+      "img": "lao-sausage.jpg",
+      "caption": "Sausage plate"
+    },
+    {
+      "img": "lao-spring-rolls.jpg",
+      "caption": "Spring rolls with dipping sauce"
+    }
+  ],
+  "gallery_note": "",
+  "maps": {
+    "apple": "https://maps.apple.com/?q=Lao+Kitchen%2C+1137+Broadway%2C+Rockford%2C+IL+61104",
+    "osm": "https://www.openstreetmap.org/search?query=1137+Broadway%2C+Rockford%2C+IL+61104"
+  },
+  "theme": {
+    "bg": "#F5F8F3",
+    "surface": "#FFFFFF",
+    "surface_alt": "#E6EFE3",
+    "ink": "#16201A",
+    "muted": "#52635A",
+    "accent": "#2E6B3E",
+    "accent_soft": "#DDEEDD",
+    "dark": "#0F1D14"
+  },
+  "photo_source_note": "Publicly posted photos via Restaurantji",
+  "sources": [
+    "https://www.gorockford.com/listing/lao-kitchen/1456/",
+    "https://www.restaurantji.com/il/rockford/lao-kitchen-/",
+    "https://www.restaurantji.com/il/rockford/lao-kitchen-/"
+  ],
+  "verified_on": "Dec 21, 2026"
+}

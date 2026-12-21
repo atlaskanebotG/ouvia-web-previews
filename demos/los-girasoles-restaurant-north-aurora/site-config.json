@@ -1,0 +1,124 @@
+{
+  "name": "Los Girasoles Restaurant",
+  "slug": "los-girasoles-restaurant-north-aurora",
+  "cuisine": "Mexican restaurant & tequila bar",
+  "tagline": "Mexican food, tortas and tacos at 19 S Randall Rd in North Aurora.",
+  "about": "Los Girasoles is a Mexican restaurant and tequila bar at 19 S Randall Rd in North Aurora, Illinois. Its public photos show tortas, tacos, tostadas de tinga and pozole, and the dining room and bar.",
+  "announcement": "",
+  "phone": "(630) 340-4154",
+  "email": "Losgirasolestequila@gmail.com",
+  "facebook": "",
+  "order_url": "",
+  "address": {
+    "street": "19 S Randall Rd",
+    "city": "North Aurora",
+    "state": "IL",
+    "zip": "60542"
+  },
+  "hours": [
+    [
+      "Monday",
+      "10 AM - 10 PM"
+    ],
+    [
+      "Tuesday",
+      "10 AM - 10 PM"
+    ],
+    [
+      "Wednesday",
+      "10 AM - 10 PM"
+    ],
+    [
+      "Thursday",
+      "10 AM - 10 PM"
+    ],
+    [
+      "Friday",
+      "10 AM - 12 AM"
+    ],
+    [
+      "Saturday",
+      "10 AM - 12 AM"
+    ],
+    [
+      "Sunday",
+      "10 AM - 10 PM"
+    ]
+  ],
+  "chips": [
+    "Mexican",
+    "Tequila bar",
+    "Tortas & tacos"
+  ],
+  "menu": [
+    {
+      "section": "Dishes seen in the restaurant's public photos",
+      "note": "",
+      "items": [
+        {
+          "name": "Torta",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Tacos",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Tostadas de tinga",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Pozole",
+          "desc": "",
+          "price": ""
+        }
+      ]
+    }
+  ],
+  "menu_note": "Dish names read from the restaurant's publicly posted photos (Restaurantji), checked Dec 21, 2026. No prices were published, so none are shown.",
+  "hero_image": "girasoles-exterior.jpg",
+  "hero_alt": "The Los Girasoles storefront in North Aurora",
+  "gallery": [
+    {
+      "img": "girasoles-dining-room.jpg",
+      "caption": "Dining room"
+    },
+    {
+      "img": "girasoles-torta.jpg",
+      "caption": "Torta"
+    },
+    {
+      "img": "girasoles-tacos.jpg",
+      "caption": "Tacos"
+    },
+    {
+      "img": "girasoles-bar.jpg",
+      "caption": "Bar and dining area"
+    }
+  ],
+  "gallery_note": "",
+  "maps": {
+    "apple": "https://maps.apple.com/?q=Los+Girasoles+Restaurant%2C+19+S+Randall+Rd%2C+North+Aurora%2C+IL+60542",
+    "osm": "https://www.openstreetmap.org/search?query=19+S+Randall+Rd%2C+North+Aurora%2C+IL+60542"
+  },
+  "theme": {
+    "bg": "#FBF8F2",
+    "surface": "#FFFFFF",
+    "surface_alt": "#F1EBDD",
+    "ink": "#1D1912",
+    "muted": "#665E50",
+    "accent": "#8A5A12",
+    "accent_soft": "#F5E8CF",
+    "dark": "#1A150C"
+  },
+  "photo_source_note": "Publicly posted photos via Restaurantji",
+  "sources": [
+    "https://www.enjoyaurora.com/listing/los-girasoles-restaurant/1064/",
+    "https://www.restaurantji.com/il/north-aurora/los-girasoles-restaurant-/",
+    "https://usarestaurants.info/explore/united-states/illinois/kane-county/aurora-township/north-aurora/los-girasoles-restaurant-630-340-4154.htm"
+  ],
+  "verified_on": "Dec 21, 2026"
+}

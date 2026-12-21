@@ -1,0 +1,118 @@
+{
+  "name": "La France Bakery",
+  "slug": "la-france-bakery-aurora",
+  "cuisine": "Bakery & custom cakes",
+  "tagline": "Custom cakes, tres leches and pastries at 118 E Galena Blvd in downtown Aurora.",
+  "about": "La France Bakery is a bakery at 118 East Galena Boulevard in downtown Aurora, Illinois, making custom cakes and pastries. Customer favorites include tres leches cake with fresh fruit, tres leches de fresa and birthday cakes.",
+  "announcement": "",
+  "phone": "(630) 892-1900",
+  "email": "lafrancebakerywest@hotmail.com",
+  "facebook": "",
+  "order_url": "",
+  "address": {
+    "street": "118 E Galena Blvd",
+    "city": "Aurora",
+    "state": "IL",
+    "zip": "60505"
+  },
+  "hours": [
+    [
+      "Monday",
+      "6 AM - 9 PM"
+    ],
+    [
+      "Tuesday",
+      "6 AM - 9 PM"
+    ],
+    [
+      "Wednesday",
+      "6 AM - 9 PM"
+    ],
+    [
+      "Thursday",
+      "6 AM - 9 PM"
+    ],
+    [
+      "Friday",
+      "6 AM - 9 PM"
+    ],
+    [
+      "Saturday",
+      "6 AM - 9 PM"
+    ],
+    [
+      "Sunday",
+      "6 AM - 9 PM"
+    ]
+  ],
+  "chips": [
+    "Custom cakes",
+    "Tres leches",
+    "Downtown Aurora"
+  ],
+  "menu": [
+    {
+      "section": "Customer favorites",
+      "note": "",
+      "items": [
+        {
+          "name": "Tres Leches Cake with Fresh Fruit",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Tres Leches De Fresa",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Birthday Cake",
+          "desc": "",
+          "price": ""
+        }
+      ]
+    }
+  ],
+  "menu_note": "Menu highlights from the restaurant's public Restaurantji listing (Customers' Favorites), checked Dec 21, 2026. No prices were published, so none are shown.",
+  "hero_image": "lafrance-interior.jpg",
+  "hero_alt": "Inside La France Bakery in Aurora",
+  "gallery": [
+    {
+      "img": "lafrance-cases.jpg",
+      "caption": "Cake display cases"
+    },
+    {
+      "img": "lafrance-pastry-case.jpg",
+      "caption": "Pastry case"
+    },
+    {
+      "img": "lafrance-decorated-cake.jpg",
+      "caption": "Decorated tiered cake"
+    },
+    {
+      "img": "lafrance-cake-cases.jpg",
+      "caption": "Display cases and seating"
+    }
+  ],
+  "gallery_note": "",
+  "maps": {
+    "apple": "https://maps.apple.com/?q=La+France+Bakery%2C+118+E+Galena+Blvd%2C+Aurora%2C+IL+60505",
+    "osm": "https://www.openstreetmap.org/search?query=118+E+Galena+Blvd%2C+Aurora%2C+IL+60505"
+  },
+  "theme": {
+    "bg": "#F6F7FA",
+    "surface": "#FFFFFF",
+    "surface_alt": "#E7EAF1",
+    "ink": "#141A26",
+    "muted": "#56607A",
+    "accent": "#23408A",
+    "accent_soft": "#DFE6F6",
+    "dark": "#0E1424"
+  },
+  "photo_source_note": "Publicly posted photos via Restaurantji",
+  "sources": [
+    "https://www.enjoyaurora.com/listing/la-france-bakery/330/",
+    "https://www.restaurantji.com/il/aurora/la-france-bakery-/"
+  ],
+  "verified_on": "Dec 21, 2026"
+}

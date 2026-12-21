@@ -1,0 +1,118 @@
+{
+  "name": "Exquisite Skillet Pancake House",
+  "slug": "exquisite-skillet-pancake-house-aurora",
+  "cuisine": "Breakfast & brunch, pancake house",
+  "tagline": "Breakfast and brunch at 1250 N Farnsworth Ave in Aurora: skillets, pancakes, French toast and chilaquiles.",
+  "about": "Exquisite Skillet Pancake House is a family restaurant at 1250 North Farnsworth Avenue in Aurora, Illinois. Its public listing highlights egg Benedict, the Western skillet, French toast, burgers, stuffed French toast and chilaquiles.",
+  "announcement": "",
+  "phone": "(331) 287-3470",
+  "email": "exquisiteskilletpancakehouse25@gmail.com",
+  "facebook": "",
+  "order_url": "",
+  "address": {
+    "street": "1250 N Farnsworth Ave",
+    "city": "Aurora",
+    "state": "IL",
+    "zip": "60505"
+  },
+  "hours": [
+    [
+      "Monday",
+      "7 AM - 3 PM"
+    ],
+    [
+      "Tuesday",
+      "7 AM - 3 PM"
+    ],
+    [
+      "Wednesday",
+      "7 AM - 3 PM"
+    ],
+    [
+      "Thursday",
+      "7 AM - 3 PM"
+    ],
+    [
+      "Friday",
+      "7 AM - 3 PM"
+    ],
+    [
+      "Saturday",
+      "7 AM - 3 PM"
+    ],
+    [
+      "Sunday",
+      "7 AM - 3 PM"
+    ]
+  ],
+  "chips": [
+    "Breakfast & brunch",
+    "Skillets",
+    "Pancakes"
+  ],
+  "menu": [
+    {
+      "section": "Customer favorites",
+      "note": "",
+      "items": [
+        {
+          "name": "Stuffed French Toast",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Chilaquiles Skillet",
+          "desc": "",
+          "price": ""
+        },
+        {
+          "name": "Chilaquiles w Cecina",
+          "desc": "",
+          "price": ""
+        }
+      ]
+    }
+  ],
+  "menu_note": "Menu highlights from the restaurant's public Restaurantji listing (Customers' Favorites), checked Dec 21, 2026. No prices were published, so none are shown.",
+  "hero_image": "exquisite-exterior.jpg",
+  "hero_alt": "The Exquisite Skillet Pancake House storefront in Aurora",
+  "gallery": [
+    {
+      "img": "exquisite-pancakes.jpg",
+      "caption": "Pancakes with strawberries, bananas and whipped cream"
+    },
+    {
+      "img": "exquisite-breakfast-plate.jpg",
+      "caption": "Breakfast plate with eggs, steak and potatoes"
+    },
+    {
+      "img": "exquisite-french-toast.jpg",
+      "caption": "French toast"
+    },
+    {
+      "img": "exquisite-strawberry-pancakes.jpg",
+      "caption": "Strawberry pancakes"
+    }
+  ],
+  "gallery_note": "",
+  "maps": {
+    "apple": "https://maps.apple.com/?q=Exquisite+Skillet+Pancake+House%2C+1250+N+Farnsworth+Ave%2C+Aurora%2C+IL+60505",
+    "osm": "https://www.openstreetmap.org/search?query=1250+N+Farnsworth+Ave%2C+Aurora%2C+IL+60505"
+  },
+  "theme": {
+    "bg": "#FAF6F0",
+    "surface": "#FFFFFF",
+    "surface_alt": "#F2EAE0",
+    "ink": "#1F1814",
+    "muted": "#685B52",
+    "accent": "#A8421B",
+    "accent_soft": "#F7E5DB",
+    "dark": "#1B130F"
+  },
+  "photo_source_note": "Publicly posted photos via Restaurantji",
+  "sources": [
+    "https://www.enjoyaurora.com/listing/exquisite-skillet-pancake-house/1302/",
+    "https://www.restaurantji.com/il/aurora/exquisite-skillet-pancake-house-/"
+  ],
+  "verified_on": "Dec 21, 2026"
+}
