@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'unsafe-inline'; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none';">
+<meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex, nofollow">
 <title>Julio&#x27;s Family Restaurant — American diner in Kankakee, IL (Preview)</title>
 <meta name="description" content="Julio&#x27;s Family Restaurant in Kankakee, IL. Menu highlights, hours, phone and directions.">
@@ -231,6 +233,9 @@ footer p{margin:6px 0}
 .mbar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;display:flex;gap:6px;padding:6px;border-radius:999px;background:rgba(20,17,15,.90);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 12px 32px rgba(0,0,0,.32);border:1px solid rgba(255,255,255,.12)}
 .mbar a{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:8px 10px;border-radius:999px;font-size:13.5px;font-weight:700;text-decoration:none;color:rgba(255,255,255,.92)}
 .mbar a.primary{background:var(--accent);color:#fff}
+.claim{background:var(--accent-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:40px 0;text-align:center}
+.claim h2{margin:0 0 8px;font-size:26px}.claim p{margin:0 auto 18px;max-width:620px;color:var(--muted)}
+.claim .claim-note{margin:14px auto 0;font-size:13.5px}.claim a.claim-mail{color:var(--accent);font-weight:700}
 @media(min-width:820px){.mbar{display:none}footer{padding-bottom:34px}}
 </style>
 </head>
@@ -342,6 +347,15 @@ footer p{margin:6px 0}
   </section>
 </main>
 
+<section class="claim" id="claim-site" aria-label="Get this website">
+  <div class="wrap">
+    <h2>Want this website for <span data-f="name">Julio&#x27;s Family Restaurant</span>?</h2>
+    <p>$750 one time. You own 100% of the site forever, hosting is $0, and the built-in Owner Editor lets you change hours, menu and specials yourself.</p>
+    <a class="btn btn-accent" id="stripe-checkout" href="https://buy.stripe.com/eVqbJ1ef7aoRgUi1xtbAs00" rel="noopener">Get this site for $750 &rarr;</a>
+    <p class="claim-note">Secure checkout by Stripe. Questions first? Email <a class="claim-mail" href="mailto:ouviaweb@outlook.com?subject=Website%20preview%20for%20Julio&#x27;s Family Restaurant">ouviaweb@outlook.com</a></p>
+  </div>
+</section>
+
 <footer>
   <div class="wrap">
     <p><strong>Preview built using your publicly posted photos for your review only &mdash; unpublished and not indexed.</strong></p>
@@ -363,13 +377,16 @@ footer p{margin:6px 0}
   var DAYS=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
   function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
   function tel(p){return "+1"+String(p||"").replace(/\D/g,"").slice(-10);}
+  function safeUrl(u){u=String(u==null?"":u).trim();return /^https?:\/\//i.test(u)?u:"";}
+  function safeImg(n){n=String(n==null?"":n).trim();return /^[A-Za-z0-9][A-Za-z0-9._-]*\.(jpe?g|png|webp)$/i.test(n)&&n.indexOf("..")<0?n:"";}
+  function el(tag,cls,txt){var x=document.createElement(tag);if(cls)x.className=cls;if(txt!=null)x.textContent=txt;return x;}
   function fullAddr(c){var a=c.address||{};return [a.street,a.city,a.state,a.zip].filter(Boolean).join(", ");}
   function shortAddr(c){var a=c.address||{};return [a.street,a.city,(a.state||"")+(a.zip?" "+a.zip:"")].filter(Boolean).join(", ");}
   function maps(c){
     var m=c.maps||{}, full=fullAddr(c);
     return {
-      apple: m.apple || ("https://maps.apple.com/?q="+encodeURIComponent((c.name||"")+", "+full)),
-      osm: m.osm || ("https://www.openstreetmap.org/search?query="+encodeURIComponent(full))
+      apple: safeUrl(m.apple) || ("https://maps.apple.com/?q="+encodeURIComponent((c.name||"")+", "+full)),
+      osm: safeUrl(m.osm) || ("https://www.openstreetmap.org/search?query="+encodeURIComponent(full))
     };
   }
   function hoursSummary(hours){
@@ -404,29 +421,44 @@ footer p{margin:6px 0}
     var an=document.getElementById("announce");
     if(an){ var txt=(c.announcement||"").trim(); an.hidden=!txt; an.querySelector("[data-announce-text]").textContent=txt; }
     var hero=document.querySelector(".hero-img");
-    if(hero && c.hero_image){ hero.setAttribute("src","../../assets/"+c.hero_image); if(c.hero_alt) hero.setAttribute("alt",c.hero_alt); }
+    if(hero && safeImg(c.hero_image)){ hero.setAttribute("src","../../assets/"+safeImg(c.hero_image)); if(c.hero_alt) hero.setAttribute("alt",c.hero_alt); }
     var gal=document.getElementById("gallery-items");
     if(gal && c.gallery){
       var n=c.gallery.length;
-      gal.innerHTML=c.gallery.map(function(g,i){
+      gal.textContent="";
+      c.gallery.forEach(function(g,i){
         var cls="gcard"+((n===4||n===5)&&i<2?" wide":"");
-        return '<figure class="'+cls+'"><img src="../../assets/'+esc(g.img)+'" alt="'+esc(g.caption)+'" width="1000" height="750" decoding="async"><figcaption>'+esc(g.caption)+'</figcaption></figure>';
-      }).join("");
+        var fig=el("figure",cls);
+        var im=el("img"); var fn=safeImg(g.img);
+        if(fn) im.setAttribute("src","../../assets/"+fn);
+        im.setAttribute("alt",g.caption||""); im.setAttribute("width","1000"); im.setAttribute("height","750"); im.setAttribute("decoding","async");
+        fig.appendChild(im); fig.appendChild(el("figcaption","",g.caption||""));
+        gal.appendChild(fig);
+      });
     }
     var menu=document.getElementById("menu-items");
     if(menu && c.menu){
-      menu.innerHTML=c.menu.map(function(sec){
-        var items=(sec.items||[]).map(function(it){
-          return '<div class="mitem"><div class="mtop"><span class="mname">'+esc(it.name)+'</span>'+(it.price?'<span class="mprice">'+esc(it.price)+'</span>':'')+'</div>'+(it.desc?'<span class="mdesc">'+esc(it.desc)+'</span>':'')+'</div>';
-        }).join("");
-        return '<div class="mcard"><h3>'+esc(sec.section)+'</h3>'+items+(sec.note?'<p class="mnote">'+esc(sec.note)+'</p>':'')+'</div>';
-      }).join("");
+      menu.textContent="";
+      c.menu.forEach(function(sec){
+        var card=el("div","mcard"); card.appendChild(el("h3","",sec.section||""));
+        (sec.items||[]).forEach(function(it){
+          var d=el("div","mitem"), top=el("div","mtop");
+          top.appendChild(el("span","mname",it.name||""));
+          if(it.price) top.appendChild(el("span","mprice",it.price));
+          d.appendChild(top);
+          if(it.desc) d.appendChild(el("span","mdesc",it.desc));
+          card.appendChild(d);
+        });
+        if(sec.note) card.appendChild(el("p","mnote",sec.note));
+        menu.appendChild(card);
+      });
     }
     var hb=document.getElementById("hours-body");
     if(hb && c.hours){
-      hb.innerHTML=c.hours.map(function(h){ return '<tr data-day="'+esc(h[0])+'"><td>'+esc(h[0])+'</td><td>'+esc(h[1])+'</td></tr>'; }).join("");
+      hb.textContent="";
+      c.hours.forEach(function(h){ var tr=el("tr"); tr.setAttribute("data-day",h[0]||""); tr.appendChild(el("td","",h[0]||"")); tr.appendChild(el("td","",h[1]||"")); hb.appendChild(tr); });
     }
-    if(c.order_url){ setAll("[data-order]",function(el){ el.setAttribute("href",c.order_url); }); }
+    if(safeUrl(c.order_url)){ setAll("[data-order]",function(a){ a.setAttribute("href",safeUrl(c.order_url)); }); }
     if(c.name) document.title=c.name+" \u2014 "+(c.cuisine||"")+" in "+(a.city||"")+", "+(a.state||"")+" (Preview)";
     markToday();
   }

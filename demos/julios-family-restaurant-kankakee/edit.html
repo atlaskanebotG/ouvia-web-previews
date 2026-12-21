@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'unsafe-inline'; connect-src 'self' https://api.github.com; base-uri 'self'; form-action 'none'; object-src 'none';">
+<meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex, nofollow">
 <title>Julio&#x27;s Family Restaurant — Owner Editor</title>
 <style>
@@ -250,6 +252,12 @@ code{background:rgba(0,0,0,.06);padding:1px 5px;border-radius:5px;font-size:13px
         <li>Edit hours, phone, the specials banner, menu items, prices or photo captions. Check the preview.</li>
         <li>Click <strong>Download site-config.json</strong> and upload it to your site folder, or use <strong>Publish changes live</strong> with your own GitHub token.</li>
       </ol>
+      <h3>Security &amp; Anti-Hijack Protection</h3>
+      <ul>
+        <li><strong>Small attack surface:</strong> the site is plain files. There is no server code, database, admin login or plugin to exploit or keep patched. Hosting serves it over automatic HTTPS, and every page carries a strict Content-Security-Policy that only allows files from your own site (the editor may also reach api.github.com, and only when you press Publish).</li>
+        <li><strong>Protect the domain itself:</strong> most "site hijacks", like an expired domain or a domain taken over and pointed at gambling spam, happen at the registrar, not in the site files. At your domain registrar, turn on <strong>Domain Lock</strong> (transfer lock), turn on <strong>Auto-Renew</strong>, keep a current payment card and contact email, and turn on <strong>two-factor authentication (2FA)</strong>.</li>
+        <li><strong>Protect hosting:</strong> turn on 2FA for your GitHub or Cloudflare Pages account, and give any editor access token the smallest scope and an expiry date.</li>
+      </ul>
       <h3>Why it needs no maintenance</h3>
       <ul>
         <li>The site is plain files. Nothing runs on a server, so there are no updates, plugins or databases.</li>
@@ -279,6 +287,8 @@ code{background:rgba(0,0,0,.06);padding:1px 5px;border-radius:5px;font-size:13px
   var cfg=null, original=null, dirty=false;
   function $(id){return document.getElementById(id);}
   function clone(o){return JSON.parse(JSON.stringify(o));}
+  function safeImg(n){n=String(n==null?"":n).trim();return /^[A-Za-z0-9][A-Za-z0-9._-]*\.(jpe?g|png|webp)$/i.test(n)&&n.indexOf("..")<0?n:"";}
+  function safeUrl(u){u=String(u==null?"":u).trim();return /^https?:\/\//i.test(u);}
   function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
   function setStatus(id,msg,cls){var el=$(id);el.textContent=msg;el.className="status "+(cls||"");}
   function markDirty(){dirty=true;$("dirty-flag").textContent="Unsaved edits (download or publish to keep them)";$("dirty-flag").className="dirty";
@@ -300,7 +310,8 @@ code{background:rgba(0,0,0,.06);padding:1px 5px;border-radius:5px;font-size:13px
     var box=$("hours-edit"); box.innerHTML="";
     (cfg.hours||[]).forEach(function(h,i){
       var row=document.createElement("div"); row.className="hrow";
-      row.innerHTML='<span>'+esc(h[0])+'</span><input type="text" aria-label="'+esc(h[0])+' hours">';
+      var sp=document.createElement("span"); sp.textContent=h[0]; row.appendChild(sp);
+      var hi=document.createElement("input"); hi.type="text"; hi.setAttribute("aria-label",h[0]+" hours"); row.appendChild(hi);
       var inp=row.querySelector("input"); inp.value=h[1];
       inp.oninput=function(){ cfg.hours[i][1]=inp.value; markDirty(); };
       box.appendChild(row);
@@ -343,10 +354,10 @@ code{background:rgba(0,0,0,.06);padding:1px 5px;border-radius:5px;font-size:13px
     var box=$("photos-edit"); box.innerHTML="";
     (cfg.gallery||[]).forEach(function(g,i){
       var row=document.createElement("div"); row.className="prow";
-      var img=document.createElement("img"); img.src="../../assets/"+g.img; img.alt="";
+      var img=document.createElement("img"); if(safeImg(g.img)) img.src="../../assets/"+safeImg(g.img); img.alt="";
       var fields=document.createElement("div");
       var f=document.createElement("input"); f.type="text"; f.value=g.img||""; f.placeholder="photo-file.jpg"; f.setAttribute("aria-label","Photo file name");
-      f.oninput=function(){ g.img=f.value.trim(); img.src="../../assets/"+g.img; markDirty(); };
+      f.oninput=function(){ g.img=f.value.trim(); if(safeImg(g.img)) img.src="../../assets/"+safeImg(g.img); else img.removeAttribute("src"); markDirty(); };
       var c=document.createElement("input"); c.type="text"; c.value=g.caption||""; c.placeholder="Caption"; c.style.marginTop="6px"; c.setAttribute("aria-label","Photo caption");
       c.oninput=function(){ g.caption=c.value; markDirty(); };
       fields.appendChild(f); fields.appendChild(c);
