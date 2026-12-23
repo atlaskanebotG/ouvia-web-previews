@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; base-uri 'self'; form-action 'none'; object-src 'none'; frame-src 'self'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<title>Owner Editor | Caldwell Plumbing Co. (Preview)</title>
+<link rel="stylesheet" href="edit.css">
+</head>
+<body>
+<header class="ed-top"><div class="wrap ed-top-in"><div><p class="ed-k">Owner Editor preview</p><h1 id="site-name">Caldwell Plumbing Co.</h1></div><a class="btn" href="index.html" id="btn-preview-jump">View preview page</a></div></header>
+<main class="wrap ed-main">
+  <p class="note">Unofficial preview by OUVIA Web. Edit the text below and watch the live preview update. Download the updated <code>site-config.json</code> to keep your changes. Nothing is uploaded unless you choose to publish to your own repository.</p>
+  <div class="ed-grid">
+    <form class="ed-form" id="ed-form" autocomplete="off">
+      <fieldset><legend>Business</legend>
+        <label>Business name<input id="f-name" data-key="name"></label>
+        <label>Headline<input id="f-headline" data-key="headline"></label>
+        <label>Intro<textarea id="f-intro" data-key="intro" rows="3"></textarea></label>
+        <label>Second button text<input id="f-cta" data-key="cta_secondary"></label>
+        <label>Announcement banner (leave blank to hide)<input id="f-announce" data-key="announcement"></label>
+      </fieldset>
+      <fieldset><legend>Contact</legend>
+        <label>Phone<input id="f-phone" data-key="phone" type="tel"></label>
+        <label>Email<input id="f-email" data-key="email" type="email"></label>
+        <label>Street<input id="f-street" data-addr="street"></label>
+        <div class="row3"><label>City<input id="f-city" data-addr="city"></label><label>State<input id="f-state" data-addr="state"></label><label>ZIP<input id="f-zip" data-addr="zip"></label></div>
+      </fieldset>
+      <fieldset><legend>Services</legend><div id="services-edit"></div></fieldset>
+      <fieldset><legend>Hours</legend><div id="hours-edit"></div><p class="fine" id="hours-empty" hidden>No hours are published for this business yet. Add them here once confirmed.</p></fieldset>
+      <fieldset><legend>Service area</legend><label>One place per line<textarea id="areas-edit" rows="3"></textarea></label></fieldset>
+      <fieldset><legend>Quick answers</legend><div id="faq-edit"></div></fieldset>
+      <fieldset><legend>Photos</legend><div id="photos-edit"></div></fieldset>
+      <div class="ed-actions">
+        <button type="button" class="btn btn-primary" id="btn-download">Download site-config.json</button>
+        <button type="button" class="btn" id="btn-reset">Reset to preview</button>
+        <span id="dirty-flag" class="fine"></span>
+      </div>
+      <p id="save-status" class="fine" role="status"></p>
+      <details class="guide" id="guide"><summary>How publishing works</summary>
+        <p>1. Download <code>site-config.json</code>. 2. Upload it next to <code>index.html</code> on your own hosting. The page reads it and shows your changes. Optional: publish straight to your own GitHub repository below. The token stays only in this browser.</p>
+        <div class="row3"><label>Owner<input id="gh-owner" placeholder="your-account"></label><label>Repository<input id="gh-repo" placeholder="your-site"></label><label>Branch<input id="gh-branch" value="main"></label></div>
+        <label>Folder path<input id="gh-path" placeholder="(root)"></label>
+        <label>Access token (kept in this browser only)<input id="gh-token" type="password" autocomplete="off"></label>
+        <div class="ed-actions"><button type="button" class="btn" id="btn-publish">Publish to my repository</button><button type="button" class="btn" id="btn-forget">Forget token</button></div>
+        <p id="gh-status" class="fine" role="status"></p>
+      </details>
+    </form>
+    <div class="ed-preview"><p class="fine" id="pv-state">Live preview</p><iframe id="pv" title="Live preview of the page" src="index.html"></iframe></div>
+  </div>
+</main>
+<script type="application/json" id="embedded-config">{"name": "Caldwell Plumbing Co.", "slug": "caldwell-plumbing-wheaton", "trade": "Plumbing", "schema_type": "Plumber", "headline": "Commercial plumbing contractor in Wheaton, IL", "tagline": "Plumbing installation and repair", "intro": "Caldwell Plumbing Co. is a commercial plumbing contractor based at 821 Childs St in Wheaton, Illinois.", "phone": "(630) 588-8900", "phone_tel": "+16305888900", "fax": "(630) 588-8953", "email": "info@caldwellplumbing.net", "address": {"street": "821 Childs St", "city": "Wheaton", "state": "IL", "zip": "60187"}, "proof": ["Commercial plumbing contractor", "In business since 1986"], "cta_secondary": "Request service", "announcement": "", "services": [{"name": "Plumbing installation", "summary": "Plumbing installation by a commercial plumbing contractor in Wheaton.", "bullets": ["Plumbing installation"]}, {"name": "Plumbing repair", "summary": "Plumbing repair by a commercial plumbing contractor in Wheaton.", "bullets": ["Plumbing repair"]}], "sectors_title": "Market sectors", "sectors": ["Commercial", "Healthcare", "Industrial and Energy", "Infrastructure", "Institutional", "Residential"], "equipment_title": "", "equipment": [], "sheet_metal": "", "area_intro": "Based at 821 Childs St, Wheaton, IL 60187.", "areas": ["Wheaton, IL"], "hours": [["Monday", "8:00 AM - 5:00 PM"], ["Tuesday", "8:00 AM - 5:00 PM"], ["Wednesday", "8:00 AM - 5:00 PM"], ["Thursday", "8:00 AM - 5:00 PM"], ["Friday", "8:00 AM - 5:00 PM"], ["Saturday", "Closed"], ["Sunday", "Closed"]], "hours_note": "Hours as listed on the company's public directory profile.", "faq": [{"q": "What type of plumbing contractor is Caldwell Plumbing Co.?", "a": "Caldwell Plumbing Co. is a commercial plumbing contractor in Wheaton, IL, handling plumbing installation and repair."}, {"q": "Where is Caldwell Plumbing Co. located?", "a": "Caldwell Plumbing Co. is located at 821 Childs St, Wheaton, IL 60187."}, {"q": "How do I contact Caldwell Plumbing Co.?", "a": "Call (630) 588-8900 or email info@caldwellplumbing.net."}], "hero_image": "", "hero_alt": "", "logo": "", "gallery": [], "request_types": ["Plumbing installation", "Plumbing repair", "Something else"], "sources": ["https://www.allbiz.com/business/caldwell-plumbing-co-630-588-8900", "https://network.procore.com/p/caldwell-plumbing-wheaton"], "verified_on": "2026-12-23"}</script>
+<script src="edit.js" defer></script>
+</body>
+</html>

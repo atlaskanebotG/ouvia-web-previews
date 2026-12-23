@@ -1,0 +1,116 @@
+{
+  "name": "Caldwell Plumbing Co.",
+  "slug": "caldwell-plumbing-wheaton",
+  "trade": "Plumbing",
+  "schema_type": "Plumber",
+  "headline": "Commercial plumbing contractor in Wheaton, IL",
+  "tagline": "Plumbing installation and repair",
+  "intro": "Caldwell Plumbing Co. is a commercial plumbing contractor based at 821 Childs St in Wheaton, Illinois.",
+  "phone": "(630) 588-8900",
+  "phone_tel": "+16305888900",
+  "fax": "(630) 588-8953",
+  "email": "info@caldwellplumbing.net",
+  "address": {
+    "street": "821 Childs St",
+    "city": "Wheaton",
+    "state": "IL",
+    "zip": "60187"
+  },
+  "proof": [
+    "Commercial plumbing contractor",
+    "In business since 1986"
+  ],
+  "cta_secondary": "Request service",
+  "announcement": "",
+  "services": [
+    {
+      "name": "Plumbing installation",
+      "summary": "Plumbing installation by a commercial plumbing contractor in Wheaton.",
+      "bullets": [
+        "Plumbing installation"
+      ]
+    },
+    {
+      "name": "Plumbing repair",
+      "summary": "Plumbing repair by a commercial plumbing contractor in Wheaton.",
+      "bullets": [
+        "Plumbing repair"
+      ]
+    }
+  ],
+  "sectors_title": "Market sectors",
+  "sectors": [
+    "Commercial",
+    "Healthcare",
+    "Industrial and Energy",
+    "Infrastructure",
+    "Institutional",
+    "Residential"
+  ],
+  "equipment_title": "",
+  "equipment": [],
+  "sheet_metal": "",
+  "area_intro": "Based at 821 Childs St, Wheaton, IL 60187.",
+  "areas": [
+    "Wheaton, IL"
+  ],
+  "hours": [
+    [
+      "Monday",
+      "8:00 AM - 5:00 PM"
+    ],
+    [
+      "Tuesday",
+      "8:00 AM - 5:00 PM"
+    ],
+    [
+      "Wednesday",
+      "8:00 AM - 5:00 PM"
+    ],
+    [
+      "Thursday",
+      "8:00 AM - 5:00 PM"
+    ],
+    [
+      "Friday",
+      "8:00 AM - 5:00 PM"
+    ],
+    [
+      "Saturday",
+      "Closed"
+    ],
+    [
+      "Sunday",
+      "Closed"
+    ]
+  ],
+  "hours_note": "Hours as listed on the company's public directory profile.",
+  "faq": [
+    {
+      "q": "What type of plumbing contractor is Caldwell Plumbing Co.?",
+      "a": "Caldwell Plumbing Co. is a commercial plumbing contractor in Wheaton, IL, handling plumbing installation and repair."
+    },
+    {
+      "q": "Where is Caldwell Plumbing Co. located?",
+      "a": "Caldwell Plumbing Co. is located at 821 Childs St, Wheaton, IL 60187."
+    },
+    {
+      "q": "How do I contact Caldwell Plumbing Co.?",
+      "a": "Call (630) 588-8900 or email info@caldwellplumbing.net."
+    }
+  ],
+  "hero_image": "",
+  "hero_alt": "",
+  "logo": "",
+  "gallery": [],
+  "request_types": [
+    "Plumbing installation",
+    "Plumbing repair",
+    "Something else"
+  ],
+  "sources": [
+    "https://www.allbiz.com/business/caldwell-plumbing-co-630-588-8900",
+    "https://network.procore.com/p/caldwell-plumbing-wheaton"
+  ],
+  "verified_on": "2026-12-23"
+}

@@ -1,0 +1,106 @@
+{
+  "name": "Prism Mechanical",
+  "slug": "prism-mechanical-oswego",
+  "trade": "HVAC",
+  "schema_type": "HVACBusiness",
+  "headline": "HVAC service & sheet metal fabrication in Oswego, IL",
+  "tagline": "Family-owned sheet metal fabricator and contractor",
+  "intro": "Prism Mechanical Corporation is a family-owned sheet metal fabricator and contractor with over four generations of experience, serving commercial and residential HVAC customers in Oswego and surrounding communities.",
+  "phone": "(630) 554-6073",
+  "phone_tel": "+16305546073",
+  "fax": "(630) 554-6076",
+  "email": "prismmechanical@sbcglobal.net",
+  "address": {
+    "street": "66 Stone Hill Rd",
+    "city": "Oswego",
+    "state": "IL",
+    "zip": "60543"
+  },
+  "proof": [
+    "Family-owned",
+    "Over four generations of experience",
+    "Founded 2006"
+  ],
+  "cta_secondary": "Request service",
+  "announcement": "",
+  "services": [
+    {
+      "name": "HVAC service & repair",
+      "summary": "Commercial and residential HVAC service and repair for Oswego and surrounding communities.",
+      "bullets": [
+        "Commercial HVAC service and repair",
+        "Residential HVAC service and repair"
+      ]
+    },
+    {
+      "name": "Sheet metal fabrication",
+      "summary": "Prism Mechanical is a sheet metal fabricator and contractor.",
+      "bullets": [
+        "Sheet metal fabrication",
+        "Sheet metal contracting"
+      ]
+    }
+  ],
+  "equipment_title": "",
+  "equipment": [],
+  "sheet_metal": "",
+  "area_intro": "Based at 66 Stone Hill Rd in Oswego, Illinois. Prism Mechanical provides HVAC commercial and residential service and repair for surrounding communities.",
+  "areas": [
+    "Oswego, IL",
+    "Surrounding communities"
+  ],
+  "hours": [
+    [
+      "Monday",
+      "9:00 AM - 5:00 PM"
+    ],
+    [
+      "Tuesday",
+      "9:00 AM - 5:00 PM"
+    ],
+    [
+      "Wednesday",
+      "9:00 AM - 5:00 PM"
+    ],
+    [
+      "Thursday",
+      "9:00 AM - 5:00 PM"
+    ],
+    [
+      "Friday",
+      "9:00 AM - 5:00 PM"
+    ]
+  ],
+  "hours_note": "Hours as listed on the company's public directory profile.",
+  "faq": [
+    {
+      "q": "What does Prism Mechanical do?",
+      "a": "Prism Mechanical Corporation is a family-owned sheet metal fabricator and contractor in Oswego, IL. It specializes in sheet metal fabrication and commercial and residential HVAC service and repair."
+    },
+    {
+      "q": "Does Prism Mechanical serve homes and businesses?",
+      "a": "Yes. Prism Mechanical provides HVAC commercial and residential service and repair for Oswego and surrounding communities."
+    },
+    {
+      "q": "Where is Prism Mechanical located?",
+      "a": "Prism Mechanical is located at 66 Stone Hill Rd, Oswego, IL 60543."
+    },
+    {
+      "q": "How do I reach Prism Mechanical?",
+      "a": "Call (630) 554-6073 or email prismmechanical@sbcglobal.net."
+    }
+  ],
+  "hero_image": "",
+  "hero_alt": "",
+  "logo": "",
+  "gallery": [],
+  "request_types": [
+    "HVAC service or repair",
+    "Sheet metal fabrication",
+    "Something else"
+  ],
+  "sources": [
+    "https://www.allbiz.com/business/prism-mechanical-630-554-6073"
+  ],
+  "verified_on": "2026-12-23"
+}

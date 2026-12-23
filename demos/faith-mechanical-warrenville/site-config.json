@@ -1,0 +1,148 @@
+{
+  "name": "Faith Mechanical, Inc.",
+  "slug": "faith-mechanical-warrenville",
+  "trade": "HVAC",
+  "schema_type": "HVACBusiness",
+  "headline": "Commercial HVAC & refrigeration service in Warrenville, IL",
+  "tagline": "Faster, More Reliable",
+  "intro": "Faith Mechanical services and installs HVAC and refrigeration equipment for Chicagoland's gas stations, liquor stores, convenience stores and restaurants.",
+  "phone": "(630) 365-1760",
+  "phone_tel": "+16303651760",
+  "fax": "(630) 791-9069",
+  "email": "info@faithmechanical.com",
+  "address": {
+    "street": "30W260 Butterfield Rd., Unit 217",
+    "city": "Warrenville",
+    "state": "IL",
+    "zip": "60555"
+  },
+  "proof": [
+    "Serving Chicagoland businesses since 2001",
+    "Union technicians",
+    "Free estimates"
+  ],
+  "cta_secondary": "Call for a free estimate",
+  "announcement": "",
+  "services": [
+    {
+      "name": "Routine maintenance",
+      "summary": "Our full service maintenance program is second to none. Our goal is to eliminate problems BEFORE they happen.",
+      "bullets": [
+        "Full service maintenance program",
+        "Planned to eliminate problems before they happen",
+        "Call for a free estimate"
+      ]
+    },
+    {
+      "name": "General service & repair",
+      "summary": "Faith keeps their trucks stocked with the most common parts, so most repairs are fixed on the first call.",
+      "bullets": [
+        "Trucks stocked with the most common parts",
+        "Down refrigerators and HVAC systems hurt a business financially and its reputation",
+        "Quick diagnosis by skilled technicians"
+      ]
+    },
+    {
+      "name": "Installation",
+      "summary": "Faith Mechanical can install any HVAC or refrigeration equipment with the exception of ammonia based systems.",
+      "bullets": [
+        "HVAC equipment installation",
+        "Refrigeration equipment installation",
+        "Design and fabrication of ductwork, ventilation and controls systems"
+      ]
+    }
+  ],
+  "equipment_title": "Equipment we work on",
+  "equipment": [
+    "Furnaces",
+    "Roof top units",
+    "Air curtains",
+    "Duct work and distribution",
+    "Radiant heaters",
+    "Boilers and ice melt systems",
+    "Car wash gas pipe and heating",
+    "Walk in coolers/freezers",
+    "Reach in coolers",
+    "Deli cases",
+    "Display doors/frames and lighting",
+    "Exhaust systems",
+    "Ice machines",
+    "Soda dispensers",
+    "Cappuccino machines",
+    "Roller grills"
+  ],
+  "sheet_metal": "We provide a complete line of sheet metal fabrication and installation. We install and sell all types of stainless steel hoods, exhaust fans, welded duct, specialty exhaust systems and stainless steel wall panels for kitchen applications.",
+  "area_intro": "Based in Warrenville, Illinois. Faith Mechanical has been servicing Chicagoland's gas stations, liquor stores, convenience stores and restaurants since 2001, and also provides services in parts of Northwest Indiana and Southern Wisconsin.",
+  "areas": [
+    "Chicagoland",
+    "Northwest Indiana (parts)",
+    "Southern Wisconsin (parts)"
+  ],
+  "hours": [],
+  "hours_note": "",
+  "faq": [
+    {
+      "q": "What equipment does Faith Mechanical work on?",
+      "a": "Furnaces, roof top units, air curtains, duct work, radiant heaters, boilers and ice melt systems, walk-in coolers and freezers, reach-in coolers, deli cases, exhaust systems, ice machines, soda dispensers, cappuccino machines and roller grills."
+    },
+    {
+      "q": "Does Faith Mechanical install HVAC and refrigeration equipment?",
+      "a": "Yes. Faith Mechanical can install any HVAC or refrigeration equipment except ammonia based systems, and can design and fabricate ductwork, ventilation and controls systems."
+    },
+    {
+      "q": "What kinds of businesses does Faith Mechanical serve?",
+      "a": "Faith Mechanical has been servicing Chicagoland's gas stations, liquor stores, convenience stores and restaurants since 2001, and also works in parts of Northwest Indiana and Southern Wisconsin."
+    },
+    {
+      "q": "How do I get an estimate from Faith Mechanical?",
+      "a": "Call Faith Mechanical at (630) 365-1760 and ask for a free estimate, or email info@faithmechanical.com."
+    }
+  ],
+  "hero_image": "assets/img/faith-rooftop-unit-crew.jpg",
+  "hero_alt": "Two technicians positioning a rooftop HVAC unit on a crane lift",
+  "logo": "assets/img/faith-logo.jpg",
+  "gallery": [
+    {
+      "img": "assets/img/faith-york-rooftop-unit.jpg",
+      "alt": "Rooftop unit on a roof curb"
+    },
+    {
+      "img": "assets/img/faith-rooftop-ductwork.jpg",
+      "alt": "Ductwork runs across a commercial roof"
+    },
+    {
+      "img": "assets/img/faith-rooftop-units-row.jpg",
+      "alt": "Row of rooftop units on a flat commercial roof"
+    },
+    {
+      "img": "assets/img/faith-walk-in-cooler-door.jpg",
+      "alt": "Walk-in cooler door"
+    },
+    {
+      "img": "assets/img/faith-cooler-evaporator-fans.jpg",
+      "alt": "Evaporator fans inside a walk-in cooler"
+    },
+    {
+      "img": "assets/img/faith-kitchen-exhaust-hood.jpg",
+      "alt": "Stainless steel kitchen exhaust hood"
+    },
+    {
+      "img": "assets/img/faith-overhead-ductwork.jpg",
+      "alt": "Overhead ductwork in an open ceiling"
+    }
+  ],
+  "request_types": [
+    "Routine maintenance",
+    "Service or repair",
+    "Installation",
+    "Sheet metal / exhaust hoods",
+    "Something else"
+  ],
+  "sources": [
+    "http://faithmechanical.com/",
+    "http://faithmechanical.com/services.htm",
+    "http://faithmechanical.com/gallery.html",
+    "https://www.allbiz.com/business/faith-mechanical-inc_170-630-365-1760"
+  ],
+  "verified_on": "2026-12-23"
+}

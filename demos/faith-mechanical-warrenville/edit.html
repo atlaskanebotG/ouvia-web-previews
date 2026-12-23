@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; base-uri 'self'; form-action 'none'; object-src 'none'; frame-src 'self'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<title>Owner Editor | Faith Mechanical, Inc. (Preview)</title>
+<link rel="stylesheet" href="edit.css">
+</head>
+<body>
+<header class="ed-top"><div class="wrap ed-top-in"><div><p class="ed-k">Owner Editor preview</p><h1 id="site-name">Faith Mechanical, Inc.</h1></div><a class="btn" href="index.html" id="btn-preview-jump">View preview page</a></div></header>
+<main class="wrap ed-main">
+  <p class="note">Unofficial preview by OUVIA Web. Edit the text below and watch the live preview update. Download the updated <code>site-config.json</code> to keep your changes. Nothing is uploaded unless you choose to publish to your own repository.</p>
+  <div class="ed-grid">
+    <form class="ed-form" id="ed-form" autocomplete="off">
+      <fieldset><legend>Business</legend>
+        <label>Business name<input id="f-name" data-key="name"></label>
+        <label>Headline<input id="f-headline" data-key="headline"></label>
+        <label>Intro<textarea id="f-intro" data-key="intro" rows="3"></textarea></label>
+        <label>Second button text<input id="f-cta" data-key="cta_secondary"></label>
+        <label>Announcement banner (leave blank to hide)<input id="f-announce" data-key="announcement"></label>
+      </fieldset>
+      <fieldset><legend>Contact</legend>
+        <label>Phone<input id="f-phone" data-key="phone" type="tel"></label>
+        <label>Email<input id="f-email" data-key="email" type="email"></label>
+        <label>Street<input id="f-street" data-addr="street"></label>
+        <div class="row3"><label>City<input id="f-city" data-addr="city"></label><label>State<input id="f-state" data-addr="state"></label><label>ZIP<input id="f-zip" data-addr="zip"></label></div>
+      </fieldset>
+      <fieldset><legend>Services</legend><div id="services-edit"></div></fieldset>
+      <fieldset><legend>Hours</legend><div id="hours-edit"></div><p class="fine" id="hours-empty" hidden>No hours are published for this business yet. Add them here once confirmed.</p></fieldset>
+      <fieldset><legend>Service area</legend><label>One place per line<textarea id="areas-edit" rows="3"></textarea></label></fieldset>
+      <fieldset><legend>Quick answers</legend><div id="faq-edit"></div></fieldset>
+      <fieldset><legend>Photos</legend><div id="photos-edit"></div></fieldset>
+      <div class="ed-actions">
+        <button type="button" class="btn btn-primary" id="btn-download">Download site-config.json</button>
+        <button type="button" class="btn" id="btn-reset">Reset to preview</button>
+        <span id="dirty-flag" class="fine"></span>
+      </div>
+      <p id="save-status" class="fine" role="status"></p>
+      <details class="guide" id="guide"><summary>How publishing works</summary>
+        <p>1. Download <code>site-config.json</code>. 2. Upload it next to <code>index.html</code> on your own hosting. The page reads it and shows your changes. Optional: publish straight to your own GitHub repository below. The token stays only in this browser.</p>
+        <div class="row3"><label>Owner<input id="gh-owner" placeholder="your-account"></label><label>Repository<input id="gh-repo" placeholder="your-site"></label><label>Branch<input id="gh-branch" value="main"></label></div>
+        <label>Folder path<input id="gh-path" placeholder="(root)"></label>
+        <label>Access token (kept in this browser only)<input id="gh-token" type="password" autocomplete="off"></label>
+        <div class="ed-actions"><button type="button" class="btn" id="btn-publish">Publish to my repository</button><button type="button" class="btn" id="btn-forget">Forget token</button></div>
+        <p id="gh-status" class="fine" role="status"></p>
+      </details>
+    </form>
+    <div class="ed-preview"><p class="fine" id="pv-state">Live preview</p><iframe id="pv" title="Live preview of the page" src="index.html"></iframe></div>
+  </div>
+</main>
+<script type="application/json" id="embedded-config">{"name": "Faith Mechanical, Inc.", "slug": "faith-mechanical-warrenville", "trade": "HVAC", "schema_type": "HVACBusiness", "headline": "Commercial HVAC & refrigeration service in Warrenville, IL", "tagline": "Faster, More Reliable", "intro": "Faith Mechanical services and installs HVAC and refrigeration equipment for Chicagoland's gas stations, liquor stores, convenience stores and restaurants.", "phone": "(630) 365-1760", "phone_tel": "+16303651760", "fax": "(630) 791-9069", "email": "info@faithmechanical.com", "address": {"street": "30W260 Butterfield Rd., Unit 217", "city": "Warrenville", "state": "IL", "zip": "60555"}, "proof": ["Serving Chicagoland businesses since 2001", "Union technicians", "Free estimates"], "cta_secondary": "Call for a free estimate", "announcement": "", "services": [{"name": "Routine maintenance", "summary": "Our full service maintenance program is second to none. Our goal is to eliminate problems BEFORE they happen.", "bullets": ["Full service maintenance program", "Planned to eliminate problems before they happen", "Call for a free estimate"]}, {"name": "General service & repair", "summary": "Faith keeps their trucks stocked with the most common parts, so most repairs are fixed on the first call.", "bullets": ["Trucks stocked with the most common parts", "Down refrigerators and HVAC systems hurt a business financially and its reputation", "Quick diagnosis by skilled technicians"]}, {"name": "Installation", "summary": "Faith Mechanical can install any HVAC or refrigeration equipment with the exception of ammonia based systems.", "bullets": ["HVAC equipment installation", "Refrigeration equipment installation", "Design and fabrication of ductwork, ventilation and controls systems"]}], "equipment_title": "Equipment we work on", "equipment": ["Furnaces", "Roof top units", "Air curtains", "Duct work and distribution", "Radiant heaters", "Boilers and ice melt systems", "Car wash gas pipe and heating", "Walk in coolers/freezers", "Reach in coolers", "Deli cases", "Display doors/frames and lighting", "Exhaust systems", "Ice machines", "Soda dispensers", "Cappuccino machines", "Roller grills"], "sheet_metal": "We provide a complete line of sheet metal fabrication and installation. We install and sell all types of stainless steel hoods, exhaust fans, welded duct, specialty exhaust systems and stainless steel wall panels for kitchen applications.", "area_intro": "Based in Warrenville, Illinois. Faith Mechanical has been servicing Chicagoland's gas stations, liquor stores, convenience stores and restaurants since 2001, and also provides services in parts of Northwest Indiana and Southern Wisconsin.", "areas": ["Chicagoland", "Northwest Indiana (parts)", "Southern Wisconsin (parts)"], "hours": [], "hours_note": "", "faq": [{"q": "What equipment does Faith Mechanical work on?", "a": "Furnaces, roof top units, air curtains, duct work, radiant heaters, boilers and ice melt systems, walk-in coolers and freezers, reach-in coolers, deli cases, exhaust systems, ice machines, soda dispensers, cappuccino machines and roller grills."}, {"q": "Does Faith Mechanical install HVAC and refrigeration equipment?", "a": "Yes. Faith Mechanical can install any HVAC or refrigeration equipment except ammonia based systems, and can design and fabricate ductwork, ventilation and controls systems."}, {"q": "What kinds of businesses does Faith Mechanical serve?", "a": "Faith Mechanical has been servicing Chicagoland's gas stations, liquor stores, convenience stores and restaurants since 2001, and also works in parts of Northwest Indiana and Southern Wisconsin."}, {"q": "How do I get an estimate from Faith Mechanical?", "a": "Call Faith Mechanical at (630) 365-1760 and ask for a free estimate, or email info@faithmechanical.com."}], "hero_image": "assets/img/faith-rooftop-unit-crew.jpg", "hero_alt": "Two technicians positioning a rooftop HVAC unit on a crane lift", "logo": "assets/img/faith-logo.jpg", "gallery": [{"img": "assets/img/faith-york-rooftop-unit.jpg", "alt": "Rooftop unit on a roof curb"}, {"img": "assets/img/faith-rooftop-ductwork.jpg", "alt": "Ductwork runs across a commercial roof"}, {"img": "assets/img/faith-rooftop-units-row.jpg", "alt": "Row of rooftop units on a flat commercial roof"}, {"img": "assets/img/faith-walk-in-cooler-door.jpg", "alt": "Walk-in cooler door"}, {"img": "assets/img/faith-cooler-evaporator-fans.jpg", "alt": "Evaporator fans inside a walk-in cooler"}, {"img": "assets/img/faith-kitchen-exhaust-hood.jpg", "alt": "Stainless steel kitchen exhaust hood"}, {"img": "assets/img/faith-overhead-ductwork.jpg", "alt": "Overhead ductwork in an open ceiling"}], "request_types": ["Routine maintenance", "Service or repair", "Installation", "Sheet metal / exhaust hoods", "Something else"], "sources": ["http://faithmechanical.com/", "http://faithmechanical.com/services.htm", "http://faithmechanical.com/gallery.html", "https://www.allbiz.com/business/faith-mechanical-inc_170-630-365-1760"], "verified_on": "2026-12-23"}</script>
+<script src="edit.js" defer></script>
+</body>
+</html>
